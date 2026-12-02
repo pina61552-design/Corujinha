@@ -1,0 +1,102 @@
+{
+  "video_id": "quiz_009",
+  "tipo": "logotipo-personagem",
+  "titulo": "Que Marca É Esta? - Quiz de Logotipos",
+  "tema": "Marcas e Personagens",
+  "modelo": 9,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "misterio",
+  "musica_db": -18,
+  "gancho": 2,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "imagem": "assets/logos/nike.png",
+      "blur": [
+        18,
+        8,
+        0
+      ],
+      "resposta": "Nike",
+      "opcoes": [
+        "Adidas",
+        "Puma",
+        "Nike"
+      ],
+      "correta": "C",
+      "tempo": 5,
+      "narracao": "Que marca ou personagem é esta? A, Adidas. B, Puma. C, Nike."
+    },
+    {
+      "imagem": "assets/logos/mcdonalds.png",
+      "blur": [
+        18,
+        8,
+        0
+      ],
+      "resposta": "McDonald's",
+      "opcoes": [
+        "Burger King",
+        "KFC",
+        "McDonald's"
+      ],
+      "correta": "C",
+      "tempo": 5,
+      "narracao": "Que marca ou personagem é esta? A, Burger King. B, KFC. C, McDonald's."
+    },
+    {
+      "imagem": "assets/logos/mickey.png",
+      "blur": [
+        18,
+        8,
+        0
+      ],
+      "resposta": "Mickey Mouse",
+      "opcoes": [
+        "Pateta",
+        "Mickey Mouse",
+        "Donald"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "Que marca ou personagem é esta? A, Pateta. B, Mickey Mouse. C, Donald."
+    },
+    {
+      "imagem": "assets/logos/nike.png",
+      "blur": [
+        18,
+        8,
+        0
+      ],
+      "resposta": "Nike",
+      "opcoes": [
+        "Adidas",
+        "Puma",
+        "Nike"
+      ],
+      "correta": "C",
+      "tempo": 5,
+      "narracao": "Que marca ou personagem é esta? A, Adidas. B, Puma. C, Nike."
+    }
+  ],
+  "capa": {
+    "texto": "QUE MARCA?",
+    "imagem": "assets/capas/quiz_009.png",
+    "cor": "#3b82f6"
+  },
+  "publicacao": {
+    "titulo_youtube": "Que Marca É Esta? 🔎 | Quiz de Logotipos",
+    "descricao": "Que Marca É Esta? - Quiz de Logotipos. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

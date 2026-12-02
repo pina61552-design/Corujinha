@@ -1,0 +1,90 @@
+{
+  "video_id": "quiz_007",
+  "tipo": "bandeiras",
+  "titulo": "Que País É Este? - Quiz de Bandeiras",
+  "tema": "Bandeiras",
+  "modelo": 7,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "curiosidade-leve",
+  "musica_db": -18,
+  "gancho": 3,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "imagem": "assets/bandeiras/angola.png",
+      "pais": "Angola",
+      "capital": "Luanda",
+      "curiosidade": "A bandeira tem uma catana, meia roda dentada e uma estrela.",
+      "opcoes": [
+        "Angola",
+        "Quénia",
+        "Zâmbia"
+      ],
+      "correta": "A",
+      "tempo": 5,
+      "narracao": "De que país é esta bandeira? A, Angola. B, Quénia. C, Zâmbia."
+    },
+    {
+      "imagem": "assets/bandeiras/brasil.png",
+      "pais": "Brasil",
+      "capital": "Brasília",
+      "curiosidade": "A bandeira tem 27 estrelas, uma por cada estado e o Distrito Federal.",
+      "opcoes": [
+        "Argentina",
+        "Brasil",
+        "Portugal"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "De que país é esta bandeira? A, Argentina. B, Brasil. C, Portugal."
+    },
+    {
+      "imagem": "assets/bandeiras/portugal.png",
+      "pais": "Portugal",
+      "capital": "Lisboa",
+      "curiosidade": "A esfera armilar no centro lembra os navegadores portugueses.",
+      "opcoes": [
+        "Espanha",
+        "Itália",
+        "Portugal"
+      ],
+      "correta": "C",
+      "tempo": 5,
+      "narracao": "De que país é esta bandeira? A, Espanha. B, Itália. C, Portugal."
+    },
+    {
+      "imagem": "assets/bandeiras/mocambique.png",
+      "pais": "Moçambique",
+      "capital": "Maputo",
+      "curiosidade": "É a única bandeira do mundo com uma arma moderna desenhada.",
+      "opcoes": [
+        "Tanzânia",
+        "Moçambique",
+        "Malawi"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "De que país é esta bandeira? A, Tanzânia. B, Moçambique. C, Malawi."
+    }
+  ],
+  "capa": {
+    "texto": "QUE PAÍS?",
+    "imagem": "assets/capas/quiz_007.png",
+    "cor": "#ef4444"
+  },
+  "publicacao": {
+    "titulo_youtube": "Conheces Estas Bandeiras? 🚩 | Quiz de Bandeiras",
+    "descricao": "Que País É Este? - Quiz de Bandeiras. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

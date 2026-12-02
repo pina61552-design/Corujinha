@@ -1,0 +1,94 @@
+{
+  "video_id": "quiz_006",
+  "tipo": "zoom",
+  "titulo": "O Que É Isto? - Quiz de Zoom",
+  "tema": "Objetos",
+  "modelo": 6,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "misterio",
+  "musica_db": -18,
+  "gancho": 2,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "imagem": "assets/zoom/maca.png",
+      "foco": {
+        "x": 0.22,
+        "y": 0.28
+      },
+      "zoom": [
+        3,
+        1.8,
+        1
+      ],
+      "resposta": "Maçã",
+      "tempo": 5,
+      "narracao": "O que é isto? Olha bem para o detalhe. Vou abrir um pouco mais. Já sabes? É uma maçã!"
+    },
+    {
+      "imagem": "assets/zoom/olho_gato.png",
+      "foco": {
+        "x": 0.7,
+        "y": 0.3
+      },
+      "zoom": [
+        3,
+        1.8,
+        1
+      ],
+      "resposta": "Gato",
+      "tempo": 5,
+      "narracao": "O que é isto? Olha bem para o detalhe. Vou abrir um pouco mais. Já sabes? É um gato!"
+    },
+    {
+      "imagem": "assets/zoom/roda.png",
+      "foco": {
+        "x": 0.18,
+        "y": 0.78
+      },
+      "zoom": [
+        3,
+        1.8,
+        1
+      ],
+      "resposta": "Carro",
+      "tempo": 5,
+      "narracao": "O que é isto? Olha bem para o detalhe. Vou abrir um pouco mais. Já sabes? É um carro!"
+    },
+    {
+      "imagem": "assets/zoom/borboleta.png",
+      "foco": {
+        "x": 0.8,
+        "y": 0.25
+      },
+      "zoom": [
+        3,
+        1.8,
+        1
+      ],
+      "resposta": "Borboleta",
+      "tempo": 5,
+      "narracao": "O que é isto? Olha bem para o detalhe. Vou abrir um pouco mais. Já sabes? É uma borboleta!"
+    }
+  ],
+  "capa": {
+    "texto": "O QUE É?",
+    "imagem": "assets/capas/quiz_006.png",
+    "cor": "#06b6d4"
+  },
+  "publicacao": {
+    "titulo_youtube": "O Que É Isto? 🔍 | Quiz de Zoom",
+    "descricao": "O Que É Isto? - Quiz de Zoom. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "video_id": "quiz_001",
+  "tipo": "multipla",
+  "titulo": "Só 1% Acerta Tudo - Quiz de Cultura Geral",
+  "tema": "Cultura Geral",
+  "modelo": 1,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "curiosidade-leve",
+  "musica_db": -18,
+  "gancho": 1,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "pergunta": "Capital de Angola?",
+      "opcoes": [
+        "Luanda",
+        "Benguela",
+        "Huambo"
+      ],
+      "correta": "A",
+      "tempo": 5,
+      "narracao": "Capital de Angola? A, Luanda. B, Benguela. C, Huambo.",
+      "explicacao": "Luanda é também a maior cidade de Angola."
+    },
+    {
+      "pergunta": "Maior oceano do mundo?",
+      "opcoes": [
+        "Atlântico",
+        "Índico",
+        "Pacífico"
+      ],
+      "correta": "C",
+      "tempo": 5,
+      "narracao": "Maior oceano do mundo? A, Atlântico. B, Índico. C, Pacífico.",
+      "explicacao": "O Pacífico cobre cerca de um terço da superfície da Terra."
+    },
+    {
+      "pergunta": "Planeta vermelho?",
+      "opcoes": [
+        "Vénus",
+        "Marte",
+        "Júpiter"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "Planeta vermelho? A, Vénus. B, Marte. C, Júpiter.",
+      "explicacao": "Marte parece vermelho por causa do óxido de ferro no solo."
+    },
+    {
+      "pergunta": "Pintor da Mona Lisa?",
+      "opcoes": [
+        "Picasso",
+        "Da Vinci",
+        "Van Gogh"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "Pintor da Mona Lisa? A, Picasso. B, Da Vinci. C, Van Gogh.",
+      "explicacao": "Leonardo da Vinci pintou-a há mais de quinhentos anos."
+    }
+  ],
+  "capa": {
+    "texto": "SÓ 1% ACERTA",
+    "imagem": "assets/capas/quiz_001.png",
+    "cor": "#facc15"
+  },
+  "publicacao": {
+    "titulo_youtube": "Só 1% Acerta Tudo 🤯 | Quiz de Cultura Geral",
+    "descricao": "Só 1% Acerta Tudo - Quiz de Cultura Geral. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

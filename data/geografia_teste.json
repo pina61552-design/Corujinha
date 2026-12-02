@@ -1,0 +1,37 @@
+{
+  "video_id": "quiz_002",
+  "tipo": "multipla",
+  "titulo": "Geografia do Mundo - Quiz Teste",
+  "tema": "Geografia do Mundo",
+  "modelo": 1,
+  "formato": ["9:16"],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "curiosidade-leve",
+  "musica_db": -18,
+  "gancho": 1,
+  "total_perguntas": 4,
+  "imagem_fundo": "assets/temas/geografia.jpg",
+  "conteudo": [
+    {"pergunta": "Capital da Austrália?", "opcoes": ["Sydney", "Melbourne", "Camberra"], "correta": "C", "tempo": 5,
+     "narracao": "Capital da Austrália? A, Sydney. B, Melbourne. C, Camberra.",
+     "explicacao": "Muita gente pensa que é Sydney, mas a capital é Camberra."},
+    {"pergunta": "Maior país de África?", "opcoes": ["Argélia", "Angola", "Nigéria"], "correta": "A", "tempo": 5,
+     "narracao": "Maior país de África? A, Argélia. B, Angola. C, Nigéria.",
+     "explicacao": "A Argélia é o maior país de África em área."},
+    {"pergunta": "Rio mais longo de África?", "opcoes": ["Congo", "Nilo", "Níger"], "correta": "B", "tempo": 5,
+     "narracao": "Rio mais longo de África? A, Congo. B, Nilo. C, Níger.",
+     "explicacao": "O Nilo tem cerca de seis mil e seiscentos quilómetros."},
+    {"pergunta": "Maior oceano do mundo?", "opcoes": ["Atlântico", "Índico", "Pacífico"], "correta": "C", "tempo": 5,
+     "narracao": "Maior oceano do mundo? A, Atlântico. B, Índico. C, Pacífico.",
+     "explicacao": "O Pacífico cobre cerca de um terço da superfície da Terra."}
+  ],
+  "capa": {"texto": "SÓ 1% ACERTA", "imagem": "assets/capas/quiz_001.jpg", "cor": "#facc15"},
+  "publicacao": {
+    "titulo_youtube": "Só 1% Acerta Tudo 🌍 | Quiz de Geografia",
+    "descricao": "Quiz de Geografia do Mundo. Quantas consegues acertar? Comenta a tua pontuação, segue o perfil e desafia um amigo!",
+    "hashtags": ["#quiz", "#geografia", "#culturageral"]
+  }
+}

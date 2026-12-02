@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="UTF-8"><title>Modelo 1 · Múltipla escolha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../components/base.css"><link rel="stylesheet" href="../../components/header.css">
+<link rel="stylesheet" href="../../components/timer.css"><link rel="stylesheet" href="../../components/options.css">
+<link rel="stylesheet" href="../../components/reveal.css"><link rel="stylesheet" href="../../components/progress.css">
+<link rel="stylesheet" href="../../components/cenas.css">
+</head><body>
+<!--CORUJINHA_SPRITE-->
+<div class="stage" id="stage" data-formato="16x9">
+  <div class="fundo-vivo"></div><div class="fundo-tema"></div><div class="particulas"></div><div class="vinheta"></div>
+  <div class="corujinha-canto" id="coruja"><img class="cj" src="../../../assets/marca/corujinha3d.png" alt=""></div>
+  <div class="boa" id="boa">Boa!</div>
+  <div class="layout" id="layout">
+    <div class="area-header header-quiz vidro">
+      <span class="canal">Teste o Seu Conhecimento</span><span class="chip-tema" id="chip"></span><span class="contador" id="contador"></span>
+    </div>
+    <div class="area-pergunta cartao-pergunta vidro" id="cartao"><div class="texto" id="ptexto"></div></div>
+    <div class="area-lado">
+      <div class="timer" id="timer"><div class="timer-relogio"><div class="timer-mostrador">
+        <svg class="timer-anel" viewBox="0 0 200 200"><circle class="trilho" cx="100" cy="100" r="88"/><circle class="arco" cx="100" cy="100" r="88" pathLength="100"/></svg>
+        <span class="timer-num"></span><span class="timer-rotulo">segundos</span></div></div>
+        <div class="timer-bar"><div class="timer-fill"></div></div></div>
+    </div>
+    <div class="area-opcoes opcoes" id="opcoes"></div>
+    <div class="area-revelacao">
+      <div class="progresso pontos" id="prog"></div>
+      <div class="faixa vidro" id="faixa" style="margin-top:14px"><div class="icone" id="ficone">?</div><div class="texto" id="ftexto"></div></div>
+    </div>
+  </div>
+</div>
+<script src="../../engine/player.js" defer></script>
+<script>
+/* Modelo 1 · Múltipla escolha. Só sabe desenhar UMA pergunta com 4 opções.
+   Quem decide o que mostrar e quando é o player + a timeline. */
+const $ = (id) => document.getElementById(id);
+const L = ['A', 'B', 'C'];
+window.Template = {
+  montar(i) {
+    const it = VIDEO.conteudo[i], st = $('stage');
+    $('chip').textContent = VIDEO.tema;
+    $('contador').innerHTML = 'Pergunta <b>' + (i + 1) + '</b>/' + VIDEO.conteudo.length;
+    $('ptexto').textContent = it.pergunta;
+    $('cartao').classList.toggle('longa', it.pergunta.length > 70);
+    $('opcoes').classList.add('tres'); $('opcoes').innerHTML = it.opcoes.map((o, k) => '<div class="opcao pop-entrada" style="--i:' + (k + 1) + '"><div class="letra">' + L[k] + '</div><div class="texto' + (o.length > 22 ? ' sm' : '') + '">' + o + '</div><div class="marca">✓</div></div>').join('');
+    const t = $('timer'); t.className = 'timer'; t.style.cssText = '--total:' + it.tempo + ';--dur:' + it.tempo + 's;--seg:' + it.tempo;
+    const n = VIDEO.conteudo.length, maxPontos = Math.min(n, 10);
+    $('prog').innerHTML = '<span class="rotulo"></span><div class="trilha">' + Array.from({ length: n }, (_, k) => '<i class="seg ' + (k < i ? 'feito' : k === i ? 'agora' : '') + '"></i>').join('') + '</div>';
+    st.classList.remove('revelando');
+    $('coruja').classList.remove('festa'); $('boa').classList.remove('on');
+    $('coruja').dataset.estado = 'n';
+    const f = $('faixa'); f.className = 'faixa vidro'; $('ficone').textContent = '?';
+  },
+  fase(f, local, t) {
+    const it = VIDEO.conteudo[f.item], st = $('stage'), tm = $('timer'), ops = document.querySelectorAll('.opcao');
+    const leitura = TL_FASES.find((x) => x.tipo === 'leitura' && x.item === f.item);
+    if (f.tipo !== 'revelacao') {
+      st.classList.remove('revelando');
+      $('faixa').className = 'faixa vidro'; $('ficone').textContent = '?';
+      $('ftexto').innerHTML = ((window.VIDEO && window.VIDEO.lingua_ecra === 'pt-BR') ? 'Escolha a sua resposta: <b>A</b>, <b>B</b> ou <b>C</b>. Você tem <b>' + it.tempo + ' segundos</b>!' : 'Escolhe a tua resposta: <b>A</b>, <b>B</b> ou <b>C</b>. Tens <b>' + it.tempo + ' segundos</b>!');
+      $('coruja').classList.remove('festa'); $('boa').classList.remove('on');
+      $('coruja').dataset.estado = f.tipo === 'contagem' ? 'p' : 'n';
+      ops.forEach((o) => { o.classList.remove('certa', 'errada', 'destaque'); o.classList.add('pop-entrada'); since(o, leitura.ini); });
+    }
+    if (f.tipo === 'leitura') {
+      tm.classList.remove('rodar');
+      /* destaca cada opção quando a voz a lê (estimado pela posição das palavras na narração) */
+      const palavras = it.narracao.split(/\s+/), total = palavras.length;
+      const pos = L.map((l) => palavras.findIndex((p) => p === l + ','));
+      const dur = f.fim - f.ini;
+      ops.forEach((o, k) => {
+        if (pos[k] < 0) return;
+        const ini = dur * (pos[k] / total), fim = k < 3 && pos[k + 1] > 0 ? dur * (pos[k + 1] / total) : dur;
+        o.classList.toggle('destaque', local >= ini && local < fim);
+      });
+    }
+    if (f.tipo === 'contagem') {
+      if (!tm.classList.contains('rodar')) tm.classList.add('rodar');
+      since(tm, f.ini);
+    }
+    if (f.tipo === 'revelacao') {
+      const cont = TL_FASES.find((x) => x.tipo === 'contagem' && x.item === f.item);
+      tm.classList.add('rodar'); since(tm, cont.ini);          // fica parado em 0
+      st.classList.add('revelando');
+      const k = L.indexOf(it.correta);
+      ops.forEach((o, j) => { o.classList.remove('pop-entrada', 'destaque'); o.classList.add(j === k ? 'certa' : 'errada'); since(o, f.ini); });
+      const fx = $('faixa'); fx.className = 'faixa vidro ok'; since(fx, f.ini); $('ficone').textContent = '✔';
+      $('ftexto').innerHTML = '<b>Resposta certa: ' + it.correta + ' — ' + it.opcoes[k] + '.</b> ' + (it.explicacao || '');
+      const co = $('coruja'); co.classList.add('festa'); since(co, f.ini + 150);
+      co.dataset.estado = 'f';
+      const b = $('boa'); b.classList.add('on'); since(b, f.ini + 150);
+    }
+  }
+};
+const TL_FASES = window.TIMELINE.fases;
+</script>
+</body></html>

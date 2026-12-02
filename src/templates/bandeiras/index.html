@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="UTF-8"><title>Modelo 7 · Bandeiras</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../components/base.css"><link rel="stylesheet" href="../../components/header.css">
+<link rel="stylesheet" href="../../components/timer.css"><link rel="stylesheet" href="../../components/options.css">
+<link rel="stylesheet" href="../../components/reveal.css"><link rel="stylesheet" href="../../components/progress.css">
+<link rel="stylesheet" href="../../components/cenas.css"><link rel="stylesheet" href="../../components/modelos.css">
+</head><body>
+<!--CORUJINHA_SPRITE-->
+<div class="stage" id="stage" data-formato="16x9"></div>
+<script src="../../engine/comum.js"></script>
+<script>
+/* Modelo 7 · Bandeiras. Só diz O QUE mostrar; o resto vem do comum.js */
+QF.criar({
+  texto: () => 'De que país é esta bandeira?', opcoes: ABC0(), classeMidia: 'recorta',
+  midia: (it, i, c) => c.caixa(c.box, it.imagem, '', '', 'flag-anim'),
+  instrucao: (it, t) => (window.VIDEO.lingua_ecra === 'pt-BR' ? 'Qual é o país? Escolha <b>A</b>, <b>B</b> ou <b>C</b>. Você tem <b>' : 'Que país é este? Escolhe <b>A</b>, <b>B</b> ou <b>C</b>. Tens <b>') + t + ' segundos</b>!',
+  revelacao: (it, k) => '<b>Resposta certa: ' + it.correta + ' — ' + it.pais + '.</b> Capital: ' + it.capital + '. ' + it.curiosidade,
+  aoFase: (f, local, it, c) => {
+    const im = document.querySelector('.flag-anim'); if (!im) return;
+    if (f.tipo === 'leitura') { im.style.animation = 'none'; im.style.transform = 'scale(1)'; }
+    else { im.style.animation = ''; im.style.transform = ''; im.style.setProperty('--dur', (it.tempo || 8) + 's'); window.since(im, c.cont.ini); }
+  }
+});
+function ABC0() { return { tipo: 'tres', textos: (it) => it.opcoes, correta: (it) => 'ABCD'.indexOf(it.correta) }; }
+</script>
+<script src="../../engine/player.js" defer></script>
+</body></html>

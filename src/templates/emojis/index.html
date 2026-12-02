@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="UTF-8"><title>Modelo 8 · Emojis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../components/base.css"><link rel="stylesheet" href="../../components/header.css">
+<link rel="stylesheet" href="../../components/timer.css"><link rel="stylesheet" href="../../components/options.css">
+<link rel="stylesheet" href="../../components/reveal.css"><link rel="stylesheet" href="../../components/progress.css">
+<link rel="stylesheet" href="../../components/cenas.css"><link rel="stylesheet" href="../../components/modelos.css">
+</head><body>
+<!--CORUJINHA_SPRITE-->
+<div class="stage" id="stage" data-formato="16x9"></div>
+<script src="../../engine/comum.js"></script>
+<script>
+/* Modelo 8 · Emojis. Só diz O QUE mostrar; o resto vem do comum.js */
+const revABCD = (it, k) => '<b>Resposta certa: ' + it.correta + ' — ' + it.opcoes[k] + '.</b> ' + (it.explicacao || '');
+const idx = (it) => 'ABCD'.indexOf(it.correta);
+const ABC = { tipo: 'tres', textos: (it) => it.opcoes, correta: idx };
+
+const PERG = { 'Filmes': 'Que filme é este?', 'Países': 'Que país é este?', 'Música': 'Que música é esta?', 'Personagens': 'Que personagem é esta?', 'Comida': 'Que comida é esta?' };
+QF.criar({
+  texto: (it) => PERG[it.categoria] || 'Adivinha pelos emojis!', opcoes: ABC, revelacao: revABCD, classeMidia: 'recorta',
+  midia: (it, i, c) => '<div class="cat-pill">' + c.esc(it.categoria) + '</div><div class="emojis">' + it.emojis.map((e, k) => '<span style="--k:' + k + '">' + e + '</span>').join('') + '</div>',
+  instrucao: (it, t) => 'Olha para os emojis e escolhe <b>A</b>, <b>B</b> ou <b>C</b>. Tens <b>' + t + ' segundos</b>!'
+});
+</script>
+<script src="../../engine/player.js" defer></script>
+</body></html>

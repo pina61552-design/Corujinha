@@ -1,0 +1,66 @@
+{
+  "video_id": "quiz_015",
+  "tipo": "verdade-ou-mentira",
+  "titulo": "Verdade ou Mentira? - Factos Curiosos",
+  "tema": "Factos Curiosos",
+  "modelo": 15,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "curiosidade-leve",
+  "musica_db": -18,
+  "gancho": 2,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "afirmacao": "Os polvos têm três corações e sangue de cor azul.",
+      "correta": "V",
+      "facto_extra": "Dois bombeiam sangue para as brânquias e um para o resto do corpo.",
+      "imagem": "assets/verdade/polvo.png",
+      "tempo": 5,
+      "narracao": "Os polvos têm três corações e sangue de cor azul. Verdade ou mentira? Tens seis segundos!"
+    },
+    {
+      "afirmacao": "O mel nunca estraga e foi encontrado comestível em tumbas egípcias.",
+      "correta": "V",
+      "facto_extra": "O mel quase não tem água, por isso as bactérias não sobrevivem.",
+      "imagem": "assets/verdade/mel.png",
+      "tempo": 5,
+      "narracao": "O mel nunca estraga e foi encontrado comestível em tumbas egípcias. Verdade ou mentira? Tens seis segundos!"
+    },
+    {
+      "afirmacao": "Os morcegos são cegos e por isso usam apenas o som.",
+      "correta": "F",
+      "facto_extra": "Os morcegos veem, e muitos usam também a ecolocalização.",
+      "imagem": "assets/verdade/morcego.png",
+      "tempo": 5,
+      "narracao": "Os morcegos são cegos e por isso usam apenas o som. Verdade ou mentira? Tens seis segundos!"
+    },
+    {
+      "afirmacao": "A Grande Muralha da China vê-se a olho nu da Lua.",
+      "correta": "F",
+      "facto_extra": "A muralha é demasiado estreita para se ver a olho nu da Lua.",
+      "imagem": "assets/verdade/muralha.png",
+      "tempo": 5,
+      "narracao": "A Grande Muralha da China vê-se a olho nu da Lua. Verdade ou mentira? Tens seis segundos!"
+    }
+  ],
+  "capa": {
+    "texto": "VERDADE?",
+    "imagem": "assets/capas/quiz_015.png",
+    "cor": "#22c55e"
+  },
+  "publicacao": {
+    "titulo_youtube": "Verdade ou Mentira? 🤯 | Factos Que Ninguém Acredita",
+    "descricao": "Verdade ou Mentira? - Factos Curiosos. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

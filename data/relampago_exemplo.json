@@ -1,0 +1,75 @@
+{
+  "video_id": "quiz_014",
+  "tipo": "relampago",
+  "titulo": "Relâmpago - 10 Perguntas em 3 Segundos",
+  "tema": "Cultura Geral",
+  "modelo": 14,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "rapida-120bpm",
+  "musica_db": -18,
+  "gancho": 1,
+  "total_perguntas": 4,
+  "voz_velocidade": 1.2,
+  "conteudo": [
+    {
+      "pergunta": "Capital de Angola?",
+      "opcoes": [
+        "Luanda",
+        "Huambo"
+      ],
+      "correta": "A",
+      "tempo": 5,
+      "narracao": "Capital de Angola? A, Luanda, ou B, Huambo?"
+    },
+    {
+      "pergunta": "Quantos lados tem um triângulo?",
+      "opcoes": [
+        "Três",
+        "Quatro"
+      ],
+      "correta": "A",
+      "tempo": 5,
+      "narracao": "Quantos lados tem um triângulo? A, Três, ou B, Quatro?"
+    },
+    {
+      "pergunta": "O Sol é uma estrela ou um planeta?",
+      "opcoes": [
+        "Estrela",
+        "Planeta"
+      ],
+      "correta": "A",
+      "tempo": 5,
+      "narracao": "O Sol é uma estrela ou um planeta? A, Estrela, ou B, Planeta?"
+    },
+    {
+      "pergunta": "Maior planeta do sistema solar?",
+      "opcoes": [
+        "Saturno",
+        "Júpiter"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "Maior planeta do sistema solar? A, Saturno, ou B, Júpiter?"
+    }
+  ],
+  "capa": {
+    "texto": "RELÂMPAGO",
+    "imagem": "assets/capas/quiz_014.png",
+    "cor": "#facc15"
+  },
+  "publicacao": {
+    "titulo_youtube": "Relâmpago ⚡ | 10 Perguntas em 3 Segundos",
+    "descricao": "Relâmpago - 10 Perguntas em 3 Segundos. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+/* =====================================================================
+   cenas.css · Abertura (3 s, com gancho) e Fecho (7 s: Comenta, Segue, Partilha, Desafia)
+   Iguais nos 15 modelos. Elementos sempre "vivos", sem texto a girar.
+   ===================================================================== */
+.cena{position:absolute;inset:0;z-index:20;display:none;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center;
+  padding:var(--topo) var(--mx) var(--base);background:radial-gradient(ellipse at center,rgba(15,23,42,.10),rgba(15,23,42,.65))}
+.cena.on{display:flex}
+.stage.em-cena .layout,.stage.em-cena .corujinha-canto,.stage.em-cena .boa{visibility:hidden}
+.cena .coruja-grande{width:calc(var(--coruja)*3.7);height:calc(var(--coruja)*4.8);flex:none;filter:drop-shadow(0 20px 30px rgba(0,0,0,.55))}
+.cena .coruja-grande .cj{width:100%;height:100%}
+.cena .nome-canal{font-weight:900;font-size:calc(var(--f-pergunta)*.85);letter-spacing:-.01em}
+.cena .gancho{font-weight:900;line-height:1.06;letter-spacing:-.02em;text-wrap:balance;font-size:calc(var(--f-pergunta)*1.75);
+  text-shadow:0 6px 30px rgba(0,0,0,.6);max-width:100%}
+.cena .gancho b{color:var(--ouro)}
+
+/* Abertura: 0-1 s Corujinha + nome, 1-3 s gancho gigante */
+.cena.abertura .coruja-grande{animation:popEntrada .3s cubic-bezier(.2,1.5,.4,1) both}
+.cena.abertura .nome-canal{animation:popEntrada .3s cubic-bezier(.2,1.5,.4,1) .1s both}
+.cena.abertura .gancho{display:none}
+.cena.abertura.gancho-on .gancho{display:block;animation:popEntrada .3s cubic-bezier(.2,1.5,.4,1) both}
+.cena.abertura.gancho-on .nome-canal{font-size:calc(var(--f-pergunta)*.55);color:var(--suave);order:3}
+.cena.abertura.gancho-on .coruja-grande{width:calc(var(--coruja)*2.6);height:calc(var(--coruja)*3.35)}
+
+/* Fecho (7 s): pergunta, depois 4 cartões que entram um a um e ficam a mexer */
+.cena.final{gap:26px}
+.cena.final .l1{font-weight:900;font-size:calc(var(--f-pergunta)*1.35);animation:popEntrada .3s cubic-bezier(.2,1.5,.4,1) both}
+.cena.final .coruja-grande{width:calc(var(--coruja)*2.3);height:calc(var(--coruja)*3);animation:acena 1.1s ease-in-out infinite alternate}
+@keyframes acena{from{transform:rotate(-4deg) translateY(0)}to{transform:rotate(4deg) translateY(-14px)}}
+.ctas{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:100%;max-width:900px}
+.stage[data-formato="16x9"] .ctas{grid-template-columns:repeat(4,1fr);max-width:1500px}
+.cta{display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 14px;border-radius:30px;background:rgba(255,255,255,.14);border:var(--borda);
+  box-shadow:0 16px 36px rgba(0,0,0,.4);opacity:0;animation:popEntrada .35s cubic-bezier(.2,1.5,.4,1) both,flutua 1.6s ease-in-out infinite alternate}
+.cta i{display:flex;align-items:center;justify-content:center;width:96px;height:96px;border-radius:50%;background:var(--ouro)}
+.cta svg{width:54px;height:54px;fill:none;stroke:#1b2540;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.cta b{font-weight:900;font-size:44px;letter-spacing:.02em}
+.cta span{font-weight:700;font-size:28px;color:var(--suave)}
+.cta.c-comenta{animation-delay:.4s,.4s}.cta.c-segue{animation-delay:.9s,.9s}
+.cta.c-partilha{animation-delay:1.4s,1.4s}.cta.c-desafia{animation-delay:1.9s,1.9s}
+.cta.c-segue i{background:#EF2B2B}.cta.c-segue svg{stroke:#fff}
+@keyframes flutua{from{transform:translateY(0)}to{transform:translateY(-10px)}}

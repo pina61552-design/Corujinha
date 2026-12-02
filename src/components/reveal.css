@@ -1,0 +1,47 @@
+/* =====================================================================
+   reveal.css · Revelação: pop + verde a brilhar + shake leve + faixa + "Boa!"
+   Regras do canal:  pop 0.3s · brilho verde 1s · shake 0.2s só no erro
+   Confete só no Nível 5 e no fim do Relâmpago (o renderizador decide).
+   Proibido: texto a girar, emoji a saltar sem parar, piscar rápido.
+   ===================================================================== */
+/* Entrada: pop 0.3 s (pergunta, opções, faixa). --i escalona as opções uma a uma. */
+.pop-entrada{animation:popEntrada .3s cubic-bezier(.2,1.5,.4,1) calc(var(--i,0)*.09s) both}
+@keyframes popEntrada{from{opacity:0;transform:scale(.9) translateY(18px)}to{opacity:1;transform:none}}
+.opcao.certa{background:linear-gradient(135deg,#16A34A,#15803D);border-color:#BBF7D0;
+  animation:pop .3s cubic-bezier(.2,1.5,.4,1) both,brilhoCerto 1s ease-out both}
+.opcao.certa .letra{background:#fff;color:#15803D;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.opcao.certa .marca{transform:scale(1);transition:transform .3s cubic-bezier(.2,1.6,.4,1) .15s}
+.opcao.errada{filter:grayscale(.85) brightness(.5);opacity:.6;transform:scale(.97);animation:tremer .2s ease-in-out 1 both}
+@keyframes pop{0%{transform:scale(.94)}60%{transform:scale(1.07)}100%{transform:scale(1.025)}}
+@keyframes brilhoCerto{0%{box-shadow:0 0 0 rgba(34,197,94,0),var(--sombra)}40%{box-shadow:0 0 90px 12px rgba(34,197,94,.85),var(--sombra)}100%{box-shadow:0 0 48px 4px rgba(34,197,94,.55),var(--sombra)}}
+@keyframes tremer{0%,100%{translate:0}25%{translate:-7px}75%{translate:7px}}
+
+/* Faixa inferior: antes mostra a instrução, na revelação mostra a resposta */
+.faixa{display:flex;align-items:center;gap:26px;min-height:104px;padding:0 44px;border-radius:34px}
+.faixa .icone{flex:none;width:64px;height:64px;border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:900;
+  background:linear-gradient(135deg,var(--tema),var(--ouro));color:#0F172A}
+.faixa .texto{font-weight:700;font-size:32px;line-height:1.22;color:#E8ECFA;text-wrap:balance}
+.faixa .texto b{color:var(--ouro);font-weight:900}
+.faixa.ok{background:linear-gradient(135deg,rgba(34,197,94,.34),rgba(21,128,61,.2));border-color:rgba(134,239,172,.7);animation:subirFaixa .3s ease-out both}
+@keyframes subirFaixa{from{opacity:.4;translate:0 14px}to{opacity:1;translate:0 0}}
+.faixa.ok .icone{background:linear-gradient(135deg,#22C55E,#15803D);color:#fff}
+.faixa.ok .texto b{color:#86EFAC}
+.stage[data-formato="9x16"] .faixa{min-height:124px;padding:0 30px}
+.stage[data-formato="9x16"] .faixa .texto{font-size:28px}
+
+.stage.revelando .header-quiz .contador{visibility:hidden}
+/* Corujinha na revelação: salta 1x e aparece "Boa!" ao lado */
+.corujinha-canto.festa{animation:salto .6s cubic-bezier(.3,1.6,.5,1) 1 both}
+@keyframes salto{0%{transform:translateY(0)}40%{transform:translateY(-34px) rotate(-6deg)}100%{transform:translateY(0)}}
+.boa{position:absolute;z-index:6;right:calc(var(--mx) + var(--coruja) + 16px);top:calc(var(--coruja-y) + 36px);padding:10px 26px;border-radius:999px;
+  font-weight:900;font-size:36px;color:#0F172A;background:var(--ouro);box-shadow:0 10px 26px rgba(250,204,21,.45);
+  transform:scale(0);transform-origin:right center}
+.boa.on{animation:aparecer .3s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes aparecer{to{transform:scale(1)}}
+
+/* Confete (peças criadas pelo renderizador: <i style="--x:..;--r:..;--d:..;--c:..">) */
+.confete{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:30}
+.confete i{position:absolute;top:-40px;left:calc(var(--x)*1%);width:16px;height:26px;border-radius:4px;background:var(--c);
+  animation:cair 2.2s cubic-bezier(.3,.1,.6,1) var(--d) both}
+@keyframes cair{to{transform:translate(calc(var(--r)*1px),115vh) rotate(calc(var(--r)*3deg));opacity:1}}
+@media (prefers-reduced-motion:reduce){.opcao.certa,.opcao.errada,.faixa.ok,.corujinha-canto.festa,.boa.on{animation:none}.boa.on{transform:scale(1)}}

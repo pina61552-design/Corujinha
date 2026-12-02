@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="UTF-8"><title>Modelo 3 · Níveis de dificuldade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../components/base.css"><link rel="stylesheet" href="../../components/header.css">
+<link rel="stylesheet" href="../../components/timer.css"><link rel="stylesheet" href="../../components/options.css">
+<link rel="stylesheet" href="../../components/reveal.css"><link rel="stylesheet" href="../../components/progress.css">
+<link rel="stylesheet" href="../../components/cenas.css"><link rel="stylesheet" href="../../components/modelos.css">
+</head><body>
+<!--CORUJINHA_SPRITE-->
+<div class="stage" id="stage" data-formato="16x9"></div>
+<script src="../../engine/comum.js"></script>
+<script>
+/* Modelo 3 · Níveis de dificuldade. Só diz O QUE mostrar; o resto vem do comum.js */
+const revABCD = (it, k) => '<b>Resposta certa: ' + it.correta + ' — ' + it.opcoes[k] + '.</b> ' + (it.explicacao || '');
+const idx = (it) => 'ABCD'.indexOf(it.correta);
+const ABC = { tipo: 'tres', textos: (it) => it.opcoes, correta: idx };
+
+const COR = ['#22C55E', '#FACC15', '#F97316', '#EF4444', '#A855F7'];
+QF.criar({
+  prog: 'niveis', opcoes: ABC,
+  contador: (i, n) => 'Nível <b>' + (i + 1) + '</b>/' + n,
+  rotuloProg: (i, n) => 'Nível <b>' + (i + 1) + '</b>/' + n,
+  selo: (it) => '<span class="nivel-selo" style="--nv:' + COR[it.nivel - 1] + '">NÍVEL ' + it.nivel + ' · ' + String(it.nome_nivel).toUpperCase() + '</span>',
+  revelacao: revABCD
+});
+</script>
+<script src="../../engine/player.js" defer></script>
+</body></html>

@@ -1,0 +1,33 @@
+{
+  "video_id": "quiz_000",
+  "tipo": "multipla",
+  "titulo": "Só 1% Acerta Tudo - Quiz de Cultura Geral",
+  "tema": "Cultura Geral",
+  "modelo": 1,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "curiosidade-leve",
+  "musica_db": -18,
+  "gancho": 1,
+  "total_perguntas": 0,
+  "conteudo": [],
+  "capa": {
+    "texto": "SÓ 1% ACERTA",
+    "imagem": "assets/capas/quiz_001.png",
+    "cor": "#facc15"
+  },
+  "publicacao": {
+    "titulo_youtube": "Só 1% Acerta Tudo 🤯 | Quiz de Cultura Geral",
+    "descricao": "Só 1% Acerta Tudo - Quiz de Cultura Geral. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

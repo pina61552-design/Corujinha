@@ -1,0 +1,126 @@
+GANCHOS E CONCLUSÕES - TESTE O SEU CONHECIMENTO
+=================================================
+
+ESTRUTURA FIXA DE TODOS OS VÍDEOS
+Gancho (3 a 4 s) -> Perguntas -> Conclusão (cerca de 7 s)
+- NÃO há introdução "Olá, eu sou o Corujinha". Está eliminada.
+- O Corujinha aparece sempre no vídeo e na capa.
+- Nunca inventar estatísticas ("só 1 em cada 10 acerta"). Usar frases que
+  são verdade: "poucas pessoas", "muita gente".
+- Narração em português do Brasil, voz Adrian, sem alterar a voz.
+- O Corujinha fala no masculino.
+
+
+-------------------------------------------------
+PARTE 1 - OS 5 GANCHOS
+-------------------------------------------------
+Regra: o gancho fala do tema do vídeo e termina com uma provocação que
+prende. Substituir [TEMA] e [N] pelo tema e pelo número de perguntas.
+
+GANCHO 1 - DESAFIO DIRETO
+Fala: "Poucas pessoas acertam as [N] perguntas de [TEMA]. Será que você consegue?"
+Texto no ecrã: "VOCÊ ACERTA TUDO?"
+Exemplo: "Poucas pessoas acertam as 4 perguntas do espaço. Será que você consegue?"
+
+GANCHO 2 - APOSTA
+Fala: "Aposto que você erra pelo menos uma de [TEMA]. Prove que estou errado!"
+Texto no ecrã: "APOSTO QUE VOCÊ ERRA"
+Exemplo: "Aposto que você erra pelo menos uma de história. Prove que estou errado!"
+
+GANCHO 3 - CURIOSIDADE
+Fala: "A primeira pergunta de [TEMA] engana muita gente. Você cai nela?"
+Texto no ecrã: "ESTA PEGADINHA ENGANA MUITA GENTE"
+Exemplo: "A primeira pergunta de ciência engana muita gente. Você cai nela?"
+
+GANCHO 4 - PRESSÃO DO TEMPO
+Fala: "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!"
+Texto no ecrã: "5 SEGUNDOS. SEM ERROS."
+Nota: o texto "o desafio acaba" é só emoção, o vídeo continua normalmente.
+
+GANCHO 5 - PROVOCAÇÃO
+Fala: "Todo mundo se acha bom em [TEMA]. Vamos ver se você é mesmo?"
+Texto no ecrã: "SERÁ QUE VOCÊ É BOM MESMO?"
+Exemplo: "Todo mundo se acha bom em geografia. Vamos ver se você é mesmo?"
+
+COMO O GANCHO APARECE NO ECRÃ
+- Segundo 0: já com movimento (nunca ecrã parado) e a capa com o Corujinha.
+- O texto grande do gancho entra com animação rápida e a voz começa logo.
+- Direto para a pergunta 1 logo a seguir. Sem logótipo, sem saudação.
+
+
+-------------------------------------------------
+PARTE 2 - AS 5 CONCLUSÕES
+-------------------------------------------------
+Cada conclusão pede uma ação principal e termina com o desafio a um amigo.
+No ecrã de fecho aparece sempre "SEGUE o perfil" (regra do perfil
+profissional). Duração: cerca de 7 segundos.
+
+CONCLUSÃO 1 - COMENTE O RESULTADO
+Fala: "Quantas você acertou? Escreva o seu resultado nos comentários!"
+Texto no ecrã: "QUANTAS VOCÊ ACERTOU?"
+
+CONCLUSÃO 2 - DESAFIE UM AMIGO
+Fala: "Marque aquele amigo que se acha o mais inteligente e veja se ele acerta mais que você!"
+Texto no ecrã: "MARQUE UM AMIGO"
+
+CONCLUSÃO 3 - SEGUIR
+Fala: "Gostou do desafio? Segue o perfil, tem um novo quiz todos os dias!"
+Texto no ecrã: "SEGUE O PERFIL - NOVO QUIZ TODO DIA"
+
+CONCLUSÃO 4 - PARTILHAR
+Fala: "Compartilhe este quiz e descubra quem entre os seus amigos acerta mais!"
+Texto no ecrã: "COMPARTILHE E DESAFIE"
+
+CONCLUSÃO 5 - RIVALIDADE
+Fala: "Acertou tudo? Comente uma coruja. Errou alguma? Desafie um amigo a fazer pior!"
+Texto no ecrã: "ACERTOU TUDO? COMENTE 🦉"
+
+OBRIGATÓRIO EM TODAS: mostrar no ecrã final as 4 ações pequenas
+"Comenta / Segue / Partilha / Desafia", como já está no motor.
+
+VERSÃO PARA VÍDEOS DE UMA SÓ PERGUNTA (reels de 30 s)
+Não perguntar "quantas acertou". Usar:
+- Conclusão 1 passa a: "Qual foi a sua resposta? Comente A, B ou C!"
+- Conclusão 5 passa a: "Acertou de primeira? Comente uma coruja!"
+- As conclusões 2, 3 e 4 ficam iguais.
+
+
+-------------------------------------------------
+PARTE 3 - ROTAÇÃO (para nunca repetir)
+-------------------------------------------------
+Regra: no mesmo tipo de vídeo (mesmo modelo), nunca repetir o mesmo gancho
+nem a mesma conclusão em dois vídeos seguidos.
+
+Para o vídeo número N de cada modelo (1, 2, 3...):
+  Gancho     = o número  ((N-1) resto 5) + 1
+  Conclusão  = o número  ((N+1) resto 5) + 1
+
+Primeiros 5 vídeos do mesmo modelo:
+  Vídeo 1 -> Gancho 1 + Conclusão 3
+  Vídeo 2 -> Gancho 2 + Conclusão 4
+  Vídeo 3 -> Gancho 3 + Conclusão 5
+  Vídeo 4 -> Gancho 4 + Conclusão 1
+  Vídeo 5 -> Gancho 5 + Conclusão 2
+Do vídeo 6 em diante: avançar a conclusão mais uma posição, para os pares
+também não se repetirem (dá 25 combinações diferentes).
+
+Modelos diferentes começam em pontos diferentes: o Modelo 1 começa no
+gancho 1, o Modelo 2 no gancho 2, o Modelo 3 no gancho 3, e assim por
+diante, voltando ao 1 depois do 5.
+
+Em cada vídeo, escolher também a música certa:
+- Gancho 4 (pressão do tempo): música "tensao" ou "rapida-120bpm".
+- Ganchos 1, 2, 3 e 5: "curiosidade-leve", "misterio" ou "leve-divertida".
+
+
+-------------------------------------------------
+PARTE 4 - CHECKLIST ANTES DE ENTREGAR CADA VÍDEO
+-------------------------------------------------
+[ ] O vídeo começa logo com o gancho (sem saudação, sem logótipo).
+[ ] O gancho fala do tema e do número de perguntas certos.
+[ ] O Corujinha está na capa e no vídeo.
+[ ] Movimento constante desde o segundo 0 (o Facebook não aceita estático).
+[ ] A conclusão é diferente da do vídeo anterior do mesmo modelo.
+[ ] O fecho mostra "SEGUE o perfil" e Comenta / Segue / Partilha / Desafia.
+[ ] Voz Adrian sem alterações, música 18 dB abaixo da voz.
+[ ] Perguntas com bom grau de dificuldade (não fáceis).

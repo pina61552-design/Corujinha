@@ -1,0 +1,86 @@
+{
+ "video_id": "quiz_015",
+ "tipo": "multipla",
+ "titulo": "Aposto que você erra: Quiz do Brasil",
+ "tema": "Brasil",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> sobre o Brasil. Prove que estou errado!",
+ "conclusao_texto": "Compartilhe e desafie!",
+ "total_perguntas": 4,
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital do Tocantins?",
+   "opcoes": [
+    "Porto Velho",
+    "Boa Vista",
+    "Palmas"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Tocantins? A, Porto Velho. B, Boa Vista. C, Palmas.",
+   "explicacao": "Palmas foi fundada em 1989, a capital mais nova do Brasil."
+  },
+  {
+   "pergunta": "Em que ano o Brasil sediou a 1ª Copa do Mundo?",
+   "opcoes": [
+    "1950",
+    "1958",
+    "1970"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Em que ano o Brasil sediou a primeira Copa do Mundo? A, 1950. B, 1958. C, 1970.",
+   "explicacao": "A final de 1950 foi no Maracanã, e o Uruguai ganhou."
+  },
+  {
+   "pergunta": "Qual é o ponto mais alto do Brasil?",
+   "opcoes": [
+    "Pico da Bandeira",
+    "Pico da Neblina",
+    "Pico Paraná"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o ponto mais alto do Brasil? A, Pico da Bandeira. B, Pico da Neblina. C, Pico Paraná.",
+   "explicacao": "O Pico da Neblina tem quase 3.000 metros."
+  },
+  {
+   "pergunta": "Qual foi a primeira capital do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Recife",
+    "Salvador"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual foi a primeira capital do Brasil? A, Rio de Janeiro. B, Recife. C, Salvador.",
+   "explicacao": "Salvador foi a capital de 1549 até 1763."
+  }
+ ],
+ "capa": {
+  "texto": "APOSTO QUE ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_015.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz do Brasil",
+  "descricao": "Quiz do Brasil. Quantas você acertou? Comenta a tua pontuação!",
+  "hashtags": [
+   "#quiz",
+   "#brasil",
+   "#culturageral",
+   "#desafio"
+  ]
+ }
+}

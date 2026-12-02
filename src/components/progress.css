@@ -1,0 +1,26 @@
+/* =====================================================================
+   progress.css · Progresso do vídeo
+   Modo "niveis": 5 segmentos com a cor do nível (Nível 1/5 ... 5/5).
+   Modo "pontos": uma bolinha por pergunta (Pergunta X/Y).
+   ===================================================================== */
+.progresso{display:flex;align-items:center;gap:22px;height:56px;min-width:0}
+.progresso .rotulo{flex:none;font-weight:800;font-size:26px;color:var(--suave);white-space:nowrap}
+.progresso .rotulo b{color:var(--tinta);font-weight:900}
+.progresso .trilha{flex:1;display:flex;gap:10px;min-width:0}
+.progresso .seg{flex:1;height:14px;border-radius:999px;background:rgba(255,255,255,.14);transition:background .3s}
+.progresso .seg.feito{background:var(--ouro)}
+.progresso .seg.agora{background:var(--ouro);box-shadow:0 0 18px var(--ouro);height:20px;margin-top:-3px}
+
+/* cores dos níveis: verde, amarelo, laranja, vermelho, roxo */
+.progresso.niveis .seg:nth-child(1){--nv:#22C55E}
+.progresso.niveis .seg:nth-child(2){--nv:#FACC15}
+.progresso.niveis .seg:nth-child(3){--nv:#F97316}
+.progresso.niveis .seg:nth-child(4){--nv:#EF4444}
+.progresso.niveis .seg:nth-child(5){--nv:#A855F7}
+.progresso.niveis .seg.feito,.progresso.niveis .seg.agora{background:var(--nv);box-shadow:0 0 16px var(--nv)}
+.progresso.niveis .seg:not(.feito):not(.agora){background:color-mix(in srgb,var(--nv) 22%,rgba(255,255,255,.08))}
+
+.progresso.pontos .rotulo{display:none}
+.progresso.pontos .trilha{justify-content:center;gap:16px}
+.progresso.pontos .seg{flex:none;width:20px;height:20px;border-radius:50%}
+.progresso.pontos .seg.agora{width:26px;height:26px;margin-top:0}

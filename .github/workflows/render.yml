@@ -1,0 +1,60 @@
+name: Renderizar video quiz
+on:
+  workflow_dispatch:
+    inputs:
+      json:      { description: 'JSON do video (ex. data/quiz_016.json)', required: true, default: 'data/quiz_016.json' }
+      formato:   { description: '9x16 ou 16x9', required: true, default: '9x16' }
+      ate:       { description: 'So os primeiros N segundos (vazio = video todo)', required: false, default: '' }
+      sem_coruja: { description: 'Esconder o Corujinha antigo (para pôr o animado por cima)', type: boolean, default: false }
+
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      matriz: ${{ steps.m.outputs.matriz }}
+      duracao: ${{ steps.m.outputs.duracao }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - id: m
+        run: |
+          R=$(node scripts/matriz.js "${{ inputs.json }}" "${{ inputs.formato }}" 15 "${{ inputs.ate }}")
+          echo "matriz=$(echo "$R" | node -pe 'JSON.stringify(JSON.parse(require("fs").readFileSync(0,"utf8")).matrix)')" >> $GITHUB_OUTPUT
+          echo "duracao=$(echo "$R" | node -pe 'JSON.parse(require("fs").readFileSync(0,"utf8")).duracao')" >> $GITHUB_OUTPUT
+
+  troco:
+    needs: plano
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix: ${{ fromJSON(needs.plano.outputs.matriz) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-liberation
+      - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - name: Renderizar troço
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.sem_coruja }}" = "true" ]; then EXTRA="--sem-coruja"; fi
+          node src/engine/renderer.js "${{ inputs.json }}" --formato "${{ inputs.formato }}" \
+            --de ${{ matrix.de }} --ate ${{ matrix.ate }} --sem-musica $EXTRA --saida out/troco_${{ matrix.i }}.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: troco_${{ matrix.i }}, path: out/troco_${{ matrix.i }}.mp4, retention-days: 1 }
+
+  juntar:
+    needs: [plano, troco]
+    runs-on: ubuntu-latest
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with: { path: troços, pattern: troco_*, merge-multiple: true }
+      - run: |
+          ls troços | sort -V | sed "s|^|file 'troços/|; s|\$|'|" > lista.txt
+          cat lista.txt
+          ffmpeg -y -loglevel error -f concat -safe 0 -i lista.txt -c copy base_sem_audio.mp4
+          ls -la base_sem_audio.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: video_base, path: base_sem_audio.mp4, retention-days: 7 }

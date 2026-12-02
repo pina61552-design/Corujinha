@@ -1,0 +1,83 @@
+{
+  "video_id": "quiz_011",
+  "tipo": "complete-a-palavra",
+  "titulo": "Completa a Palavra - Quiz de Letras",
+  "tema": "Palavras",
+  "modelo": 11,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "leve-divertida",
+  "musica_db": -18,
+  "gancho": 3,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "categoria": "Animais",
+      "palavra": "ELEFANTE",
+      "ocultas": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "pista": "É o maior animal terrestre.",
+      "tempo": 5,
+      "narracao": "Categoria Animais. Completa a palavra. Pista: É o maior animal terrestre. Tens sete segundos!"
+    },
+    {
+      "categoria": "Países",
+      "palavra": "ANGOLA",
+      "ocultas": [
+        1,
+        2,
+        4
+      ],
+      "pista": "País africano com capital Luanda.",
+      "tempo": 5,
+      "narracao": "Categoria Países. Completa a palavra. Pista: País africano com capital Luanda. Tens sete segundos!"
+    },
+    {
+      "categoria": "Desporto",
+      "palavra": "FUTEBOL",
+      "ocultas": [
+        2,
+        4,
+        5
+      ],
+      "pista": "O desporto mais popular do mundo.",
+      "tempo": 5,
+      "narracao": "Categoria Desporto. Completa a palavra. Pista: O desporto mais popular do mundo. Tens sete segundos!"
+    },
+    {
+      "categoria": "Animais",
+      "palavra": "GIRAFA",
+      "ocultas": [
+        1,
+        2,
+        4
+      ],
+      "pista": "Tem o pescoço mais comprido de todos.",
+      "tempo": 5,
+      "narracao": "Categoria Animais. Completa a palavra. Pista: Tem o pescoço mais comprido de todos. Tens sete segundos!"
+    }
+  ],
+  "capa": {
+    "texto": "COMPLETA!",
+    "imagem": "assets/capas/quiz_011.png",
+    "cor": "#a855f7"
+  },
+  "publicacao": {
+    "titulo_youtube": "Completa a Palavra ✍️ | Consegues Acertar 4/4?",
+    "descricao": "Completa a Palavra - Quiz de Letras. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

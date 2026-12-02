@@ -1,0 +1,59 @@
+{
+  "video_id": "quiz_003",
+  "tipo": "verdadeiro-falso",
+  "titulo": "Verdadeiro ou Falso - Corpo Humano",
+  "tema": "Corpo Humano",
+  "modelo": 2,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "Bruno",
+  "musica": "leve-divertida",
+  "musica_db": -18,
+  "gancho": 2,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "afirmacao": "O coração bate cerca de cem mil vezes por dia.",
+      "correta": "V",
+      "tempo": 5,
+      "narracao": "O coração bate cerca de cem mil vezes por dia. Verdadeiro ou falso?"
+    },
+    {
+      "afirmacao": "Usamos apenas dez por cento do cérebro.",
+      "correta": "F",
+      "tempo": 5,
+      "narracao": "Usamos apenas dez por cento do cérebro. Verdadeiro ou falso?"
+    },
+    {
+      "afirmacao": "O cabelo continua a crescer depois da morte.",
+      "correta": "F",
+      "tempo": 5,
+      "narracao": "O cabelo continua a crescer depois da morte. Verdadeiro ou falso?"
+    },
+    {
+      "afirmacao": "O menor osso do corpo humano está no ouvido.",
+      "correta": "V",
+      "tempo": 5,
+      "narracao": "O menor osso do corpo humano está no ouvido. Verdadeiro ou falso?"
+    }
+  ],
+  "capa": {
+    "texto": "VERDADE OU MITO?",
+    "imagem": "assets/capas/quiz_003.png",
+    "cor": "#22c55e"
+  },
+  "publicacao": {
+    "titulo_youtube": "Corpo Humano: Verdadeiro ou Falso? 🧠",
+    "descricao": "Verdadeiro ou Falso sobre o corpo humano. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#corpohumano",
+      "#culturageral",
+      "#verdadeirooufalso"
+    ]
+  }
+}

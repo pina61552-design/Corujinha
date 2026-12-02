@@ -1,0 +1,22 @@
+{
+ "itens": [
+  {
+   "leitura_ms": 5136,
+   "revelacao_ms": 1600
+  },
+  {
+   "leitura_ms": 5732,
+   "revelacao_ms": 1600
+  },
+  {
+   "leitura_ms": 7391,
+   "revelacao_ms": 1600
+  },
+  {
+   "leitura_ms": 6395,
+   "revelacao_ms": 1600
+  }
+ ],
+ "abertura_ms": 3960,
+ "final_ms": 4323
+}

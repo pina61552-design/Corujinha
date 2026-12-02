@@ -1,0 +1,74 @@
+{
+  "video_id": "quiz_013",
+  "tipo": "quem-sou-eu",
+  "titulo": "Quem Sou Eu? - 3 Pistas",
+  "tema": "Personagens e Animais",
+  "modelo": 13,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "tensao",
+  "musica_db": -18,
+  "gancho": 3,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "pistas": [
+        "Sou um animal que vive em África e na Ásia.",
+        "Tenho a pele grossa e orelhas enormes.",
+        "Sou o maior animal terrestre e tenho uma tromba."
+      ],
+      "resposta": "Elefante",
+      "tempo": 5,
+      "narracao": "Quem sou eu? Pista um: Sou um animal que vive em África e na Ásia. Pista dois: Tenho a pele grossa e orelhas enormes. Pista três: Sou o maior animal terrestre e tenho uma tromba. Quem sou eu?"
+    },
+    {
+      "pistas": [
+        "Nasci na Polónia e estudei em Paris.",
+        "Descobri dois elementos químicos, o polónio e o rádio.",
+        "Ganhei dois prémios Nobel, um de Física e outro de Química."
+      ],
+      "resposta": "Marie Curie",
+      "tempo": 5,
+      "narracao": "Quem sou eu? Pista um: Nasci na Polónia e estudei em Paris. Pista dois: Descobri dois elementos químicos, o polónio e o rádio. Pista três: Ganhei dois prémios Nobel, um de Física e outro de Química. Quem sou eu?"
+    },
+    {
+      "pistas": [
+        "Nasci numa ilha portuguesa.",
+        "Jogo futebol e ganhei cinco Bolas de Ouro.",
+        "Uso a camisola número sete e marco golos de cabeça."
+      ],
+      "resposta": "Cristiano Ronaldo",
+      "tempo": 5,
+      "narracao": "Quem sou eu? Pista um: Nasci numa ilha portuguesa. Pista dois: Jogo futebol e ganhei cinco Bolas de Ouro. Pista três: Uso a camisola número sete e marco golos de cabeça. Quem sou eu?"
+    },
+    {
+      "pistas": [
+        "Sou um animal que vive em África e na Ásia.",
+        "Tenho a pele grossa e orelhas enormes.",
+        "Sou o maior animal terrestre e tenho uma tromba."
+      ],
+      "resposta": "Elefante",
+      "tempo": 5,
+      "narracao": "Quem sou eu? Pista um: Sou um animal que vive em África e na Ásia. Pista dois: Tenho a pele grossa e orelhas enormes. Pista três: Sou o maior animal terrestre e tenho uma tromba. Quem sou eu?"
+    }
+  ],
+  "capa": {
+    "texto": "QUEM SOU EU?",
+    "imagem": "assets/capas/quiz_013.png",
+    "cor": "#f59e0b"
+  },
+  "publicacao": {
+    "titulo_youtube": "Quem Sou Eu? 🤔 | Só Com 3 Pistas",
+    "descricao": "Quem Sou Eu? - 3 Pistas. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

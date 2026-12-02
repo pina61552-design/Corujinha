@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="UTF-8"><title>Modelo 13 · Quem sou eu?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../components/base.css"><link rel="stylesheet" href="../../components/header.css">
+<link rel="stylesheet" href="../../components/timer.css"><link rel="stylesheet" href="../../components/options.css">
+<link rel="stylesheet" href="../../components/reveal.css"><link rel="stylesheet" href="../../components/progress.css">
+<link rel="stylesheet" href="../../components/cenas.css"><link rel="stylesheet" href="../../components/modelos.css">
+</head><body>
+<!--CORUJINHA_SPRITE-->
+<div class="stage" id="stage" data-formato="16x9"></div>
+<script src="../../engine/comum.js"></script>
+<script>
+/* Modelo 13 · Quem sou eu?. Só diz O QUE mostrar; o resto vem do comum.js */
+const COM_OPC = !!(window.VIDEO && window.VIDEO.conteudo.some((x) => Array.isArray(x.opcoes)));
+const cartoes = (it, c) => it.pistas.map((p, k) => '<div class="pista-card vidro"><div class="num">' + (it.pistas.length > 1 ? k + 1 : '?') + '</div><div class="texto">' + c.esc(p) + '</div></div>').join('');
+QF.criar(COM_OPC ? {
+  texto: () => 'QUEM SOU EU?',
+  opcoes: { tipo: 'tres', textos: (it) => it.opcoes, correta: (it) => 'ABC'.indexOf(it.correta) },
+  midia: (it, i, c) => '<div class="pistas">' + cartoes(it, c) + '</div>',
+  instrucao: (it, t) => 'Qual é a sua resposta? <b>A</b>, <b>B</b> ou <b>C</b>. Você tem <b>' + t + ' segundos</b>!',
+  revelacao: (it) => '<b>Eu sou: ' + it.resposta + '!</b>'
+} : {
+  texto: () => 'QUEM SOU EU?', opcoes: { tipo: 'none' },
+  instrucao: (it, t) => 'Lê as 3 pistas. Quem sou eu? Tens <b>' + t + ' segundos</b>!',
+  revelacao: (it) => '<b>Eu sou: ' + it.resposta + '!</b>',
+  grande: (it, i, c) => '<div class="pistas" style="padding-bottom:70px">' + cartoes(it, c) +
+    '</div><div class="resp-big">' + c.esc(it.resposta) + '</div>',
+  aoFase: (f, local, it, c) => {
+    const pal = it.narracao.split(/\s+/), idx = [];
+    pal.forEach((p, k) => { if (/^pista$/i.test(p)) idx.push(k); });
+    const dur = c.leitura.fim - c.leitura.ini;
+    document.querySelectorAll('.pista-card').forEach((card, k) => window.since(card, c.leitura.ini + (idx[k] !== undefined ? dur * idx[k] / pal.length : dur * k / 3)));
+  }
+});
+</script>
+<script src="../../engine/player.js" defer></script>
+</body></html>

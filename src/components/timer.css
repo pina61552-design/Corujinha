@@ -1,0 +1,72 @@
+/* =====================================================================
+   timer.css · Barra + Cronómetro + contagem 10→0 (ou 8, 6, 3...)
+   Tudo é CSS puro e pode ser "visto" em qualquer instante, o que permite
+   ao renderizador desenhar cada fotograma no momento exato.
+   Uso:  <div class="timer rodar" style="--total:8; --dur:8s"> ... </div>
+         total = segundos (número inteiro), dur = o mesmo em "s".
+   Sem a classe "rodar" fica parado em --p (1 = cheio, 0 = vazio).
+   ===================================================================== */
+@property --p{syntax:'<number>';inherits:true;initial-value:1}
+@property --seg{syntax:'<integer>';inherits:true;initial-value:10}
+@property --baixo{syntax:'<number>';inherits:true;initial-value:0}
+
+.timer{display:flex;flex-direction:column;align-items:center;gap:18px;width:100%}
+.timer.rodar{
+  animation:esvaziar var(--dur) linear forwards,
+            contar var(--dur) steps(var(--total),jump-end) forwards,
+            alerta .01s linear forwards;
+  animation-delay:0s,0s,max(0s,calc(var(--dur) - 3s));
+}
+@keyframes esvaziar{from{--p:1}to{--p:0}}
+@keyframes contar{from{--seg:var(--total)}to{--seg:0}}
+@keyframes alerta{from{--baixo:0}to{--baixo:1}}   /* nos últimos 3 s fica vermelho */
+
+/* Relógio redondo, com aro metálico e marcas das horas */
+.timer-relogio{position:relative;width:var(--relogio);height:var(--relogio);border-radius:50%;flex:none;
+  background:conic-gradient(from 210deg,#f8fafc,#94a3b8 18%,#e2e8f0 34%,#64748b 52%,#cbd5e1 70%,#8b97ad 86%,#f8fafc);
+  padding:calc(var(--relogio)*.035);
+  box-shadow:0 22px 50px rgba(0,0,0,.55),0 0 0 calc(var(--relogio)*.012) rgba(15,23,42,.9),
+             0 0 calc(var(--relogio)*.16) color-mix(in srgb,var(--ouro) calc((1 - var(--baixo))*45%),var(--vermelho))}
+.timer-mostrador{position:relative;width:100%;height:100%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 35% 25%,#243251,#0b1226 70%);box-shadow:inset 0 0 calc(var(--relogio)*.12) rgba(0,0,0,.8)}
+.timer-mostrador::before{content:"";position:absolute;inset:6%;border-radius:50%;
+  background:repeating-conic-gradient(from -1.2deg,rgba(255,255,255,.55) 0 2.4deg,transparent 2.4deg 30deg);
+  -webkit-mask:radial-gradient(circle,transparent 82%,#000 83%,#000 92%,transparent 93%);
+          mask:radial-gradient(circle,transparent 82%,#000 83%,#000 92%,transparent 93%)}
+.timer-anel{position:absolute;inset:3%;width:94%;height:94%;transform:rotate(-90deg)}
+.timer-anel circle{fill:none;stroke-width:9;stroke-linecap:round}
+.timer-anel .trilho{stroke:rgba(255,255,255,.1)}
+.timer-anel .arco{stroke:color-mix(in srgb,var(--ouro) calc((1 - var(--baixo))*100%),var(--vermelho));
+  stroke-dasharray:100;stroke-dashoffset:calc((1 - var(--p))*100);opacity:min(1,calc(var(--p)*400));filter:drop-shadow(0 0 6px currentColor)}
+.timer-mostrador::after{content:"";position:absolute;left:50%;top:50%;width:2.6%;height:41%;z-index:1;border-radius:3px;
+  background:linear-gradient(#ff5a4d,#b91c1c);box-shadow:0 0 10px rgba(255,60,50,.7);transform-origin:50% 0;
+  translate:-50% 0;rotate:calc(180deg + (1 - var(--p))*360deg)}
+.timer-relogio::before{content:"";position:absolute;left:50%;top:calc(var(--relogio)*-.085);width:calc(var(--relogio)*.2);height:calc(var(--relogio)*.11);translate:-50% 0;
+  border-radius:calc(var(--relogio)*.02);z-index:-1;background:linear-gradient(90deg,#64748b,#f1f5f9 35%,#94a3b8 65%,#475569);box-shadow:0 4px 8px rgba(0,0,0,.5)}
+.timer-relogio::after{content:"";position:absolute;inset:3.5%;border-radius:50%;pointer-events:none;z-index:3;
+  background:linear-gradient(155deg,rgba(255,255,255,.28),rgba(255,255,255,0) 42%)}
+.timer-num{z-index:2;position:relative;font-weight:900;line-height:1;letter-spacing:-.04em;font-size:calc(var(--relogio)*.44);-webkit-text-stroke:calc(var(--relogio)*.008) rgba(0,0,0,.6);paint-order:stroke fill;
+  font-variant-numeric:tabular-nums;color:color-mix(in srgb,var(--vermelho) calc(var(--baixo)*100%),var(--tinta));
+  counter-reset:seg var(--seg);text-shadow:0 0 calc(var(--relogio)*.1) color-mix(in srgb,var(--ouro) calc((1 - var(--baixo))*55%),var(--vermelho))}
+.timer-num::before{content:counter(seg)}
+.timer-rotulo{position:relative;margin-top:calc(var(--relogio)*.015);font-weight:700;font-size:calc(var(--relogio)*.058);color:var(--suave)}
+
+/* Barra de tempo (a mesma ideia, em linha) */
+.timer-bar{width:100%;height:16px;background:rgba(255,255,255,.14);border-radius:999px;overflow:hidden}
+.timer-fill{height:100%;width:calc(var(--p)*100%);border-radius:inherit;
+  background:color-mix(in srgb,var(--ouro) calc((1 - var(--baixo))*100%),var(--vermelho));box-shadow:0 0 18px currentColor}
+
+/* No vertical o relógio e a barra ficam lado a lado com a imagem (se houver) */
+.stage[data-formato="9x16"] .timer{flex-direction:row;gap:26px;width:auto}
+.stage[data-formato="9x16"] .timer-bar{width:300px}
+/* Relâmpago: só a barra, grande, sem relógio (classe .so-barra) */
+.timer.so-barra .timer-relogio{display:none}
+.timer.so-barra .timer-bar{height:26px}
+.stage[data-formato="9x16"] .timer.so-barra{width:100%}
+.stage[data-formato="9x16"] .timer.so-barra .timer-bar{width:100%}
+@media (prefers-reduced-motion:reduce){.timer.rodar{animation:none}}
+
+/* ---- v3 vertical: relógio realista no TOPO (zona livre), barra escondida ---- */
+.stage[data-formato="9x16"] .timer{position:absolute;top:calc(var(--relogio)*.12);left:50%;translate:-50% 0;z-index:6;gap:0}
+.stage[data-formato="9x16"] .timer-bar{display:none}
+.stage[data-formato="9x16"] .timer.so-barra .timer-bar{display:block;position:fixed}

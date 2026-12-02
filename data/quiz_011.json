@@ -1,0 +1,35 @@
+{
+  "video_id": "quiz_011",
+  "tipo": "quem-sou-eu",
+  "titulo": "Quem Sou Eu? Ciência",
+  "tema": "Ciência",
+  "modelo": 13,
+  "formato": ["9:16"],
+  "categoria": "short",
+  "duracao_alvo_s": 59,
+  "lingua": "pt-AO",
+  "lingua_ecra": "pt-BR",
+  "voz": "Adrian",
+  "musica": "curiosidade-leve",
+  "musica_db": -18,
+  "gancho": 3,
+  "gancho_texto": "Esta pergunta de ciência engana <b>muita gente</b>. Você cai?",
+  "conclusao_texto": "Acertou tudo? Comente uma coruja!",
+  "total_perguntas": 4,
+  "conteudo": [
+    {"pistas": ["Sou o único metal líquido."], "opcoes": ["Ouro", "Mercúrio", "Ferro"], "correta": "B", "resposta": "Mercúrio", "tempo": 5,
+     "narracao": "Pergunta 1. Sou o único metal líquido. A, ouro. B, mercúrio. C, ferro."},
+    {"pistas": ["Sou o maior órgão do corpo."], "opcoes": ["Fígado", "Pele", "Pulmão"], "correta": "B", "resposta": "Pele", "tempo": 5,
+     "narracao": "Pergunta 2. Sou o maior órgão do corpo. A, fígado. B, pele. C, pulmão."},
+    {"pistas": ["Ganhei dois Nobel, com o polônio e o rádio."], "opcoes": ["Einstein", "Marie Curie", "Newton"], "correta": "B", "resposta": "Marie Curie", "tempo": 5,
+     "narracao": "Pergunta 3. Ganhei dois Nobel, com o polônio e o rádio. A, Einstein. B, Marie Curie. C, Newton."},
+    {"pistas": ["Sou o gás mais abundante do ar."], "opcoes": ["Oxigênio", "Hélio", "Nitrogênio"], "correta": "C", "resposta": "Nitrogênio", "tempo": 5,
+     "narracao": "Pergunta 4. Sou o gás mais abundante do ar. A, oxigênio. B, hélio. C, nitrogênio."}
+  ],
+  "capa": {"texto": "QUEM SOU EU?", "imagem": "assets/capas/quiz_011.png", "cor": "#f59e0b"},
+  "publicacao": {
+    "titulo_youtube": "Quem Sou Eu? Ciência",
+    "descricao": "Quem Sou Eu? Ciência. Quantas você acertou? Comenta a tua pontuação!",
+    "hashtags": ["#quiz", "#ciencia", "#culturageral", "#desafio"]
+  }
+}

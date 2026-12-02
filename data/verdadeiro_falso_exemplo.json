@@ -1,0 +1,58 @@
+{
+  "video_id": "quiz_002",
+  "tipo": "verdadeiro-falso",
+  "titulo": "Verdadeiro ou Falso - Mitos e Factos",
+  "tema": "Mitos e Factos",
+  "modelo": 2,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "curiosidade-leve",
+  "musica_db": -18,
+  "gancho": 2,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "afirmacao": "O Sol é uma estrela.",
+      "correta": "V",
+      "tempo": 5,
+      "narracao": "O Sol é uma estrela. Verdadeiro ou falso? Tens seis segundos!"
+    },
+    {
+      "afirmacao": "A Grande Muralha da China vê-se a olho nu da Lua.",
+      "correta": "F",
+      "tempo": 5,
+      "narracao": "A Grande Muralha da China vê-se a olho nu da Lua. Verdadeiro ou falso? Tens seis segundos!"
+    },
+    {
+      "afirmacao": "Os polvos têm três corações.",
+      "correta": "V",
+      "tempo": 5,
+      "narracao": "Os polvos têm três corações. Verdadeiro ou falso? Tens seis segundos!"
+    },
+    {
+      "afirmacao": "Os morcegos são cegos.",
+      "correta": "F",
+      "tempo": 5,
+      "narracao": "Os morcegos são cegos. Verdadeiro ou falso? Tens seis segundos!"
+    }
+  ],
+  "capa": {
+    "texto": "VERDADE?",
+    "imagem": "assets/capas/quiz_002.png",
+    "cor": "#22c55e"
+  },
+  "publicacao": {
+    "titulo_youtube": "Verdadeiro ou Falso? 🤔 | Consegues Acertar 6/6?",
+    "descricao": "Verdadeiro ou Falso - Mitos e Factos. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

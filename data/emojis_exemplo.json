@@ -1,0 +1,100 @@
+{
+  "video_id": "quiz_008",
+  "tipo": "emojis",
+  "titulo": "Adivinha Pelos Emojis",
+  "tema": "Emojis",
+  "modelo": 8,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "leve-divertida",
+  "musica_db": -18,
+  "gancho": 4,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "categoria": "Filmes",
+      "emojis": [
+        "🦁",
+        "👑"
+      ],
+      "resposta": "O Rei Leão",
+      "opcoes": [
+        "Madagáscar",
+        "O Rei Leão",
+        "Kung Fu Panda"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "Categoria Filmes. Leão, coroa. A, Madagáscar. B, O Rei Leão. C, Kung Fu Panda."
+    },
+    {
+      "categoria": "Países",
+      "emojis": [
+        "🗼",
+        "🥖"
+      ],
+      "resposta": "França",
+      "opcoes": [
+        "Itália",
+        "Espanha",
+        "França"
+      ],
+      "correta": "C",
+      "tempo": 5,
+      "narracao": "Categoria Países. Torre, baguete. A, Itália. B, Espanha. C, França."
+    },
+    {
+      "categoria": "Filmes",
+      "emojis": [
+        "🧙",
+        "⚡",
+        "🦉"
+      ],
+      "resposta": "Harry Potter",
+      "opcoes": [
+        "Harry Potter",
+        "Senhor dos Anéis",
+        "Merlin"
+      ],
+      "correta": "A",
+      "tempo": 5,
+      "narracao": "Categoria Filmes. Mago, raio, coruja. A, Harry Potter. B, Senhor dos Anéis. C, Merlin."
+    },
+    {
+      "categoria": "Comida",
+      "emojis": [
+        "🍅",
+        "🧀",
+        "🍕"
+      ],
+      "resposta": "Pizza",
+      "opcoes": [
+        "Lasanha",
+        "Pizza",
+        "Hambúrguer"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "Categoria Comida. Tomate, queijo, massa redonda. A, Lasanha. B, Pizza. C, Hambúrguer."
+    }
+  ],
+  "capa": {
+    "texto": "EMOJIS",
+    "imagem": "assets/capas/quiz_008.png",
+    "cor": "#fbbf24"
+  },
+  "publicacao": {
+    "titulo_youtube": "Adivinha Pelos Emojis 😍 | Só 1% Acerta Tudo",
+    "descricao": "Adivinha Pelos Emojis. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

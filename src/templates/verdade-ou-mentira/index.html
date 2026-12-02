@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="UTF-8"><title>Modelo 15 · Verdade ou mentira</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../components/base.css"><link rel="stylesheet" href="../../components/header.css">
+<link rel="stylesheet" href="../../components/timer.css"><link rel="stylesheet" href="../../components/options.css">
+<link rel="stylesheet" href="../../components/reveal.css"><link rel="stylesheet" href="../../components/progress.css">
+<link rel="stylesheet" href="../../components/cenas.css"><link rel="stylesheet" href="../../components/modelos.css">
+</head><body>
+<!--CORUJINHA_SPRITE-->
+<div class="stage" id="stage" data-formato="16x9"></div>
+<script src="../../engine/comum.js"></script>
+<script>
+/* Modelo 15 · Verdade ou mentira. Só diz O QUE mostrar; o resto vem do comum.js */
+const vm = (it) => (it.correta === 'V' ? 0 : 1);
+QF.criar({
+  item: 'Afirmação', texto: (it) => it.afirmacao, classeMidia: 'recorta',
+  opcoes: { tipo: 'vf', textos: () => ['VERDADE', 'MENTIRA'], correta: vm },
+  midia: (it, i, c) => c.caixa(c.box, it.imagem, '', ''),
+  instrucao: (it, t) => 'Isto é <b>verdade</b> ou <b>mentira</b>? Tens <b>' + t + ' segundos</b>!',
+  revelacao: (it, k) => '<b>É ' + (k === 0 ? 'VERDADE' : 'MENTIRA') + '!</b> ' + it.facto_extra
+});
+</script>
+<script src="../../engine/player.js" defer></script>
+</body></html>

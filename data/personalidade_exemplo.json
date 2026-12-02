@@ -1,0 +1,91 @@
+{
+  "video_id": "quiz_012",
+  "tipo": "personalidade",
+  "titulo": "Que Perfil És Tu? - Teste de Personalidade",
+  "tema": "Personalidade",
+  "modelo": 12,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "leve-divertida",
+  "musica_db": -18,
+  "gancho": 3,
+  "total_perguntas": 4,
+  "perfis": [
+    {
+      "id": "A",
+      "nome": "LÍDER",
+      "descricao": "Tens iniciativa e inspiras os outros a seguirem-te."
+    },
+    {
+      "id": "B",
+      "nome": "LEAL",
+      "descricao": "Estás sempre presente para quem gostas e nunca falhas a um amigo."
+    },
+    {
+      "id": "C",
+      "nome": "PENSADOR",
+      "descricao": "Analisas tudo com calma e encontras soluções que ninguém viu."
+    }
+  ],
+  "conteudo": [
+    {
+      "pergunta": "O que fazes primeiro num trabalho em grupo?",
+      "opcoes": [
+        "Assumo a liderança",
+        "Pergunto como posso ajudar",
+        "Penso num plano antes de começar"
+      ],
+      "tempo": 5,
+      "narracao": "O que fazes primeiro num trabalho em grupo? A, Assumo a liderança. B, Pergunto como posso ajudar. C, Penso num plano antes de começar."
+    },
+    {
+      "pergunta": "Como passas um sábado perfeito?",
+      "opcoes": [
+        "A organizar um passeio",
+        "Com os meus melhores amigos",
+        "A ler ou a aprender algo novo"
+      ],
+      "tempo": 5,
+      "narracao": "Como passas um sábado perfeito? A, A organizar um passeio. B, Com os meus melhores amigos. C, A ler ou a aprender algo novo."
+    },
+    {
+      "pergunta": "Um amigo está em apuros. E tu?",
+      "opcoes": [
+        "Tomo conta da situação",
+        "Fico ao lado dele",
+        "Procuro a melhor solução"
+      ],
+      "tempo": 5,
+      "narracao": "Um amigo está em apuros. E tu? A, Tomo conta da situação. B, Fico ao lado dele. C, Procuro a melhor solução."
+    },
+    {
+      "pergunta": "Qual destas frases é mais a tua?",
+      "opcoes": [
+        "Vamos fazer isto já",
+        "Conta comigo sempre",
+        "Deixa-me pensar um pouco"
+      ],
+      "tempo": 5,
+      "narracao": "Qual destas frases é mais a tua? A, Vamos fazer isto já. B, Conta comigo sempre. C, Deixa-me pensar um pouco."
+    }
+  ],
+  "capa": {
+    "texto": "QUE PERFIL?",
+    "imagem": "assets/capas/quiz_012.png",
+    "cor": "#ec4899"
+  },
+  "publicacao": {
+    "titulo_youtube": "Que Perfil És Tu? 🧠 | Teste de Personalidade",
+    "descricao": "Que Perfil És Tu? - Teste de Personalidade. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

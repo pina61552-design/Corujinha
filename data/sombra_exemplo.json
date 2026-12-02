@@ -1,0 +1,90 @@
+{
+  "video_id": "quiz_005",
+  "tipo": "sombra",
+  "titulo": "Quem é a Sombra? - Quiz de Animais",
+  "tema": "Animais",
+  "modelo": 5,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "misterio",
+  "musica_db": -18,
+  "gancho": 4,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "pergunta": "Que animal é esta sombra?",
+      "opcoes": [
+        "Elefante",
+        "Rinoceronte",
+        "Hipopótamo"
+      ],
+      "correta": "A",
+      "resposta": "Elefante",
+      "tempo": 5,
+      "imagem_sombra": "assets/sombras/elefante_sombra.png",
+      "imagem_real": "assets/sombras/elefante_real.png",
+      "narracao": "Que animal é esta sombra? A, Elefante. B, Rinoceronte. C, Hipopótamo."
+    },
+    {
+      "pergunta": "Que animal é esta sombra?",
+      "opcoes": [
+        "Zebra",
+        "Girafa",
+        "Camelo"
+      ],
+      "correta": "B",
+      "resposta": "Girafa",
+      "tempo": 5,
+      "imagem_sombra": "assets/sombras/girafa_sombra.png",
+      "imagem_real": "assets/sombras/girafa_real.png",
+      "narracao": "Que animal é esta sombra? A, Zebra. B, Girafa. C, Camelo."
+    },
+    {
+      "pergunta": "Que animal é esta sombra?",
+      "opcoes": [
+        "Pato",
+        "Gaivota",
+        "Pinguim"
+      ],
+      "correta": "C",
+      "resposta": "Pinguim",
+      "tempo": 5,
+      "imagem_sombra": "assets/sombras/pinguim_sombra.png",
+      "imagem_real": "assets/sombras/pinguim_real.png",
+      "narracao": "Que animal é esta sombra? A, Pato. B, Gaivota. C, Pinguim."
+    },
+    {
+      "pergunta": "Que animal é esta sombra?",
+      "opcoes": [
+        "Golfinho",
+        "Tubarão",
+        "Baleia"
+      ],
+      "correta": "B",
+      "resposta": "Tubarão",
+      "tempo": 5,
+      "imagem_sombra": "assets/sombras/tubarao_sombra.png",
+      "imagem_real": "assets/sombras/tubarao_real.png",
+      "narracao": "Que animal é esta sombra? A, Golfinho. B, Tubarão. C, Baleia."
+    }
+  ],
+  "capa": {
+    "texto": "QUEM É?",
+    "imagem": "assets/capas/quiz_005.png",
+    "cor": "#f97316"
+  },
+  "publicacao": {
+    "titulo_youtube": "Quem é a Sombra? 🦒 | Quiz de Animais",
+    "descricao": "Quem é a Sombra? - Quiz de Animais. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

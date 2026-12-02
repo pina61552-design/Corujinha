@@ -1,0 +1,80 @@
+{
+  "video_id": "quiz_004",
+  "tipo": "tematico",
+  "titulo": "Quiz de Futebol - Só 1% Acerta Tudo",
+  "tema": "Futebol",
+  "modelo": 4,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "curiosidade-leve",
+  "musica_db": -18,
+  "gancho": 1,
+  "total_perguntas": 4,
+  "cor_tema": "#22c55e",
+  "imagem_tema": "assets/temas/futebol.png",
+  "conteudo": [
+    {
+      "pergunta": "Quantos jogadores tem uma equipa de futebol em campo?",
+      "opcoes": [
+        "Dez",
+        "Onze",
+        "Doze"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "Quantos jogadores tem uma equipa de futebol em campo? A, Dez. B, Onze. C, Doze."
+    },
+    {
+      "pergunta": "Que país ganhou mais Copas do Mundo?",
+      "opcoes": [
+        "Alemanha",
+        "Itália",
+        "Brasil"
+      ],
+      "correta": "C",
+      "tempo": 5,
+      "narracao": "Que país ganhou mais Copas do Mundo? A, Alemanha. B, Itália. C, Brasil."
+    },
+    {
+      "pergunta": "De que cor é o cartão de expulsão?",
+      "opcoes": [
+        "Amarelo",
+        "Vermelho",
+        "Azul"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "De que cor é o cartão de expulsão? A, Amarelo. B, Vermelho. C, Azul."
+    },
+    {
+      "pergunta": "De que país é o clube Benfica?",
+      "opcoes": [
+        "Espanha",
+        "Portugal",
+        "Brasil"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "De que país é o clube Benfica? A, Espanha. B, Portugal. C, Brasil."
+    }
+  ],
+  "capa": {
+    "texto": "QUIZ DE FUTEBOL",
+    "imagem": "assets/capas/quiz_004.png",
+    "cor": "#22c55e"
+  },
+  "publicacao": {
+    "titulo_youtube": "Consegues Acertar 5/5? ⚽ | Quiz de Futebol",
+    "descricao": "Quiz de Futebol - Só 1% Acerta Tudo. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

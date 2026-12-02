@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="UTF-8"><title>Modelo 6 · Zoom (e borrado)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../components/base.css"><link rel="stylesheet" href="../../components/header.css">
+<link rel="stylesheet" href="../../components/timer.css"><link rel="stylesheet" href="../../components/options.css">
+<link rel="stylesheet" href="../../components/reveal.css"><link rel="stylesheet" href="../../components/progress.css">
+<link rel="stylesheet" href="../../components/cenas.css"><link rel="stylesheet" href="../../components/modelos.css">
+</head><body>
+<!--CORUJINHA_SPRITE-->
+<div class="stage" id="stage" data-formato="16x9"></div>
+<script src="../../engine/comum.js"></script>
+<script>
+/* Modelo 6 · Zoom (e borrado). Só diz O QUE mostrar; o resto vem do comum.js */
+const revABCD = (it, k) => '<b>Resposta certa: ' + it.correta + ' — ' + it.opcoes[k] + '.</b> ' + (it.explicacao || '');
+const idx = (it) => 'ABCD'.indexOf(it.correta);
+const ABC = { tipo: 'tres', textos: (it) => it.opcoes, correta: idx };
+
+const comOp = !!(VIDEO.conteudo[0] && VIDEO.conteudo[0].opcoes);
+const zoomHTML = (it, i, c) => {
+  const html = c.caixa(c.box, it.imagem, 'zoom-0', '', '');
+  return comOp ? html + '<div class="zoom-ponto">🔍 zoom</div>'
+    : '<div class="unica">' + html + '<div class="resp-big">' + c.esc(it.resposta) + '</div></div>';
+};
+QF.criar({
+  texto: (it) => it.pergunta || 'O QUE É ISTO?',
+  opcoes: comOp ? ABC : { tipo: 'none' },
+  midia: comOp ? zoomHTML : null, grande: comOp ? null : zoomHTML, classeMidia: 'recorta',
+  instrucao: (it, t) => 'Olha bem para o detalhe. Vou abrir um pouco mais. Tens <b>' + t + ' segundos</b>!',
+  revelacao: (it, k) => comOp ? revABCD(it, k) : '<b>É: ' + it.resposta + '!</b> ' + (it.explicacao || ''),
+  aoMontar: (it) => { const fb = document.querySelector('.fitbox'); if (fb) fb.style.transformOrigin = (it.foco.x * 100) + '% ' + (it.foco.y * 100) + '%'; },
+  aoFase: (f, local, it, c) => {
+    const fb = document.querySelector('.fitbox'); if (!fb) return;
+    if (f.tipo === 'leitura') { fb.classList.add('zoom-0'); fb.classList.remove('zoom-1'); }
+    else { fb.classList.remove('zoom-0'); fb.classList.add('zoom-1'); fb.style.setProperty('--dur', (it.tempo || 8) + 's'); window.since(fb, c.cont.ini); }
+  }
+});
+</script>
+<script src="../../engine/player.js" defer></script>
+</body></html>

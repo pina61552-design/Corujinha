@@ -1,0 +1,86 @@
+{
+  "video_id": "quiz_003",
+  "tipo": "niveis",
+  "titulo": "Nível Impossível - Quiz de Cultura Geral",
+  "tema": "Cultura Geral",
+  "modelo": 3,
+  "formato": [
+    "9:16"
+  ],
+  "categoria": "short",
+  "duracao_alvo_s": 58,
+  "lingua": "pt-AO",
+  "voz": "masculina-energetica",
+  "musica": "tensao",
+  "musica_db": -18,
+  "gancho": 3,
+  "total_perguntas": 4,
+  "conteudo": [
+    {
+      "pergunta": "Qual é a capital de Portugal?",
+      "opcoes": [
+        "Porto",
+        "Faro",
+        "Lisboa"
+      ],
+      "correta": "C",
+      "tempo": 5,
+      "narracao": "Nível um, Fácil. Qual é a capital de Portugal? A, Porto. B, Faro. C, Lisboa.",
+      "nivel": 1,
+      "nome_nivel": "Fácil"
+    },
+    {
+      "pergunta": "Quantos jogadores tem uma equipa de futebol em campo?",
+      "opcoes": [
+        "Dez",
+        "Onze",
+        "Doze"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "Nível dois, Médio. Quantos jogadores tem uma equipa de futebol em campo? A, Dez. B, Onze. C, Doze.",
+      "nivel": 2,
+      "nome_nivel": "Médio"
+    },
+    {
+      "pergunta": "Qual é o elemento químico com o símbolo Au?",
+      "opcoes": [
+        "Prata",
+        "Ouro",
+        "Alumínio"
+      ],
+      "correta": "B",
+      "tempo": 5,
+      "narracao": "Nível três, Difícil. Qual é o elemento químico com o símbolo Au? A, Prata. B, Ouro. C, Alumínio.",
+      "nivel": 3,
+      "nome_nivel": "Difícil"
+    },
+    {
+      "pergunta": "Em que ano o Homem pisou a Lua pela primeira vez?",
+      "opcoes": [
+        "1965",
+        "1972",
+        "1969"
+      ],
+      "correta": "C",
+      "tempo": 5,
+      "narracao": "Nível quatro, Muito Difícil. Em que ano o Homem pisou a Lua pela primeira vez? A, 1965. B, 1972. C, 1969.",
+      "nivel": 4,
+      "nome_nivel": "Muito Difícil"
+    }
+  ],
+  "capa": {
+    "texto": "NÍVEL 5",
+    "imagem": "assets/capas/quiz_003.png",
+    "cor": "#8b5cf6"
+  },
+  "publicacao": {
+    "titulo_youtube": "Nível Impossível 😱 | Do Fácil ao Impossível",
+    "descricao": "Nível Impossível - Quiz de Cultura Geral. Quantas consegues acertar? Comenta a tua pontuação!",
+    "hashtags": [
+      "#quiz",
+      "#culturageral",
+      "#angola"
+    ]
+  }
+}

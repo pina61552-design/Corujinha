@@ -1,0 +1,6 @@
+Corujinha animado (rig) + alteracoes ao motor v3.1 -> v3.2
+1) renderer.js: opcao --sem-coruja (esconde o Corujinha antigo e reserva o espaco em baixo a direita).
+2) comum.js e multipla/index.html: dica em portugues do Brasil quando lingua_ecra = pt-BR.
+3) Ordem: voz15.py (voz + marcas + Pedalboard) -> renderer.js em 4 troços de 15 s (--de/--ate, --sem-musica) -> mistura de audio -> render3.py chunk 0..3 -> overlay no ffmpeg (2 passagens, 740 kbps).
+Imagens do Corujinha: bico fechado, meio aberto, bem aberto, olhos fechados (1152x2048), alinhadas em align.py.
+As imagens al_*.png e alpha.png regeneram-se com: python3 rig/align.py (precisa das 6 imagens do Corujinha em /mnt/user-data/uploads).

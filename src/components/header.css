@@ -1,0 +1,29 @@
+/* =====================================================================
+   header.css · Título do canal + tema + "Pergunta X/Y" + Corujinha no canto
+   A Corujinha pequena fica SEMPRE no canto superior direito (120px em 16:9,
+   140px em 9:16) e nunca tapa a pergunta, o cronómetro ou as respostas.
+   ===================================================================== */
+.header-quiz{display:flex;align-items:center;gap:22px;min-width:0;height:84px;
+  padding:0 calc(var(--coruja) + 72px) 0 28px;border-radius:999px}
+.header-quiz .canal{font-weight:900;font-size:34px;letter-spacing:-.2px;line-height:1;white-space:nowrap}
+.header-quiz .chip-tema{display:inline-flex;align-items:center;gap:12px;height:48px;padding:0 22px 0 16px;border-radius:999px;
+  font-weight:800;font-size:24px;background:color-mix(in srgb,var(--tema) 30%,rgba(255,255,255,.08));
+  border:1px solid color-mix(in srgb,var(--tema) 70%,#fff 10%)}
+.header-quiz .chip-tema::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--tema);box-shadow:0 0 14px var(--tema)}
+.header-quiz .contador{margin-left:auto;font-weight:800;font-size:28px;color:var(--suave);white-space:nowrap}
+.header-quiz .contador b{color:var(--ouro);font-size:38px;font-weight:900}
+/* no vertical há menos largura: o nome do canal encolhe */
+.stage[data-formato="9x16"] .header-quiz{gap:14px;padding-left:22px}
+.stage[data-formato="9x16"] .header-quiz .canal{display:none}
+.stage[data-formato="9x16"] .header-quiz .chip-tema{font-size:22px}
+
+/* Corujinha 3D: sempre presente, fala (--fala) e muda de estado (n normal, p pensando, f feliz) */
+.corujinha-canto{position:absolute;z-index:5;pointer-events:none;
+  height:var(--cj-h);width:calc(var(--cj-h)*.775);
+  right:calc(var(--mx) + 6px);top:var(--cj-y)}
+.cj{display:block;width:100%;height:100%;object-fit:contain;transform-origin:50% 100%;
+  transform:translateY(calc(var(--fala,0)*-9px)) scale(calc(1 + var(--fala,0)*.05),calc(1 - var(--fala,0)*.045));
+  filter:drop-shadow(0 14px 18px rgba(0,0,0,.55))}
+.corujinha-canto[data-estado=p] .cj{rotate:-7deg}
+.corujinha-canto[data-estado=f] .cj{rotate:3deg}
+.corujinha{display:block}

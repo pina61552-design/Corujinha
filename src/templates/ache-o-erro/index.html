@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="UTF-8"><title>Modelo 10 · Ache o erro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../components/base.css"><link rel="stylesheet" href="../../components/header.css">
+<link rel="stylesheet" href="../../components/timer.css"><link rel="stylesheet" href="../../components/options.css">
+<link rel="stylesheet" href="../../components/reveal.css"><link rel="stylesheet" href="../../components/progress.css">
+<link rel="stylesheet" href="../../components/cenas.css"><link rel="stylesheet" href="../../components/modelos.css">
+</head><body>
+<!--CORUJINHA_SPRITE-->
+<div class="stage" id="stage" data-formato="16x9"></div>
+<script src="../../engine/comum.js"></script>
+<script>
+/* Modelo 10 · Ache o erro. Só diz O QUE mostrar; o resto vem do comum.js */
+const alvo = (e) => '<div class="alvo" style="left:' + (e.x * 100) + '%;top:' + (e.y * 100) + '%;width:' + (e.r * 200) + '%;aspect-ratio:1"></div>';
+QF.criar({
+  item: 'Imagem', texto: (it) => it.pergunta || 'ACHE O ERRO NESTA IMAGEM!', opcoes: { tipo: 'none' },
+  instrucao: (it, t) => 'Procura o que está errado. Tens <b>' + t + ' segundos</b>!',
+  revelacao: (it) => '<b>O erro:</b> ' + it.descricao_erro,
+  grande: (it, i, c) => {
+    const W = c.box.offsetWidth, H = c.box.offsetHeight;
+    if (it.variante === 'B') {
+      const m = { offsetWidth: (W - 18) / 2, offsetHeight: H };
+      return '<div class="dupla"><div class="cx">' + c.caixa(m, it.imagem, '', alvo(it.erro)) + '<div class="etiqueta-ab">A</div></div>' +
+        '<div class="cx">' + c.caixa(m, it.imagem_b, '', alvo(it.erro)) + '<div class="etiqueta-ab">B</div></div></div>';
+    }
+    return '<div class="unica">' + c.caixa(c.box, it.imagem, '', alvo(it.erro)) + '</div>';
+  }
+});
+</script>
+<script src="../../engine/player.js" defer></script>
+</body></html>

@@ -1,0 +1,42 @@
+{
+ "itens": [
+  {
+   "leitura_ms": 5473,
+   "revelacao_ms": 1700,
+   "opcoes_ms": [
+    2116,
+    3159,
+    4232
+   ]
+  },
+  {
+   "leitura_ms": 5614,
+   "revelacao_ms": 1700,
+   "opcoes_ms": [
+    2116,
+    3088,
+    4268
+   ]
+  },
+  {
+   "leitura_ms": 5861,
+   "revelacao_ms": 1700,
+   "opcoes_ms": [
+    2116,
+    3130,
+    4586
+   ]
+  },
+  {
+   "leitura_ms": 6266,
+   "revelacao_ms": 1700,
+   "opcoes_ms": [
+    2116,
+    3604,
+    4871
+   ]
+  }
+ ],
+ "abertura_ms": 4255,
+ "final_ms": 5731
+}
