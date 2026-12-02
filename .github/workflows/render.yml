@@ -32,7 +32,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 20, cache: npm }
+        with:
+          node-version: 20
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-liberation
       - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
       - name: Renderizar troço
@@ -42,7 +43,10 @@ jobs:
           node src/engine/renderer.js "${{ inputs.json }}" --formato "${{ inputs.formato }}" \
             --de ${{ matrix.de }} --ate ${{ matrix.ate }} --sem-musica $EXTRA --saida out/troco_${{ matrix.i }}.mp4
       - uses: actions/upload-artifact@v4
-        with: { name: troco_${{ matrix.i }}, path: out/troco_${{ matrix.i }}.mp4, retention-days: 1 }
+        with:
+          name: troco_${{ matrix.i }}
+          path: out/troco_${{ matrix.i }}.mp4
+          retention-days: 1
 
   juntar:
     needs: [plano, troco]
@@ -50,9 +54,12 @@ jobs:
     steps:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - uses: actions/download-artifact@v4
-        with: { path: troços, pattern: troco_*, merge-multiple: true }
+        with:
+          path: trocos
+          pattern: troco_*
+          merge-multiple: true
       - run: |
-          ls troços | sort -V | sed "s|^|file 'troços/|; s|\$|'|" > lista.txt
+          ls trocos | sort -V | sed "s|^|file 'trocos/|; s|\$|'|" > lista.txt
           cat lista.txt
           ffmpeg -y -loglevel error -f concat -safe 0 -i lista.txt -c copy base_sem_audio.mp4
           ls -la base_sem_audio.mp4
