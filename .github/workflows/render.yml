@@ -51,6 +51,8 @@ jobs:
   juntar:
     needs: [plano, troco]
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - uses: actions/download-artifact@v4
@@ -65,3 +67,10 @@ jobs:
           ls -la base_sem_audio.mp4
       - uses: actions/upload-artifact@v4
         with: { name: video_base, path: base_sem_audio.mp4, retention-days: 7 }
+      - name: Publicar o video numa Release (para descarregar)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "video-${{ github.run_id }}" base_sem_audio.mp4 \
+            --repo "${{ github.repository }}" --title "Video ${{ github.run_id }}" \
+            --notes "${{ inputs.json }} ${{ inputs.formato }}"
