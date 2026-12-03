@@ -114,7 +114,7 @@ jobs:
           DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 base_sem_audio.mp4)
           MI=$(python3 -c "print(-16+float('$DB'))")
           ST=$(python3 -c "print(max(0,float('$DUR')-2))")
-          VB=$(python3 -c "print('780k' if float('$DUR')<=70 else '1100k')")
+          VB=$(python3 -c "print('700k' if float('$DUR')<=70 else '1100k')")
           if [ -n "$MUS" ] && [ -f "assets/musica/$MUS.mp3" ]; then
             FC="[1:a]loudnorm=I=-16:TP=-1.5:LRA=11,asplit=2[v][sc];[2:a]loudnorm=I=$MI:TP=-3:LRA=7,afade=t=in:d=1,afade=t=out:st=$ST:d=2[m];[m][sc]sidechaincompress=threshold=0.02:ratio=4:attack=20:release=400[md];[3:a]volume=0.6[fx];[v][md][fx]amix=inputs=3:duration=first:normalize=0[aud];[0:v]subtitles=out/legendas.ass:fontsdir=/usr/share/fonts[vid]"
             ENT="-i base_sem_audio.mp4 -i out/voz.wav -stream_loop -1 -i assets/musica/$MUS.mp3 -i out/sfx.wav"
