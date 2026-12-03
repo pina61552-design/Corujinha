@@ -86,7 +86,7 @@ def frame(i):
     for L,M in ((R.body_L,Mb),(head,Mh)):
         w=cv2.warpAffine(L,M,(CW,CH),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT,borderValue=0)
         if L is R.body_L:
-            sha=cv2.GaussianBlur(w[...,3],(0,0),14); sha=np.roll(sha,10,axis=0)*0.38
+            sha=cv2.GaussianBlur(w[...,3],(0,0),14); sha=np.roll(sha,10,axis=0)*0.38; sha[:12]=0
             acc[...,3]=np.maximum(acc[...,3],sha)           # sombra suave por baixo (so alfa, rgb preto)
         a=w[...,3:4]; acc[...,:3]=w[...,:3]+(1-a)*acc[...,:3]; acc[...,3:4]=a+(1-a)*acc[...,3:4]
     a=np.clip(acc[...,3:4],1e-4,1); rgb=np.clip(acc[...,:3]/a,0,255)

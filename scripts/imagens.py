@@ -15,7 +15,7 @@ def gerar(prompt, destino, seed):
         urllib.parse.quote(prompt), LARG, ALT, seed)
     for t in range(int(os.environ.get('IMG_TENTATIVAS', 6))):
         try:
-            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 quizfactory'})
+            req = urllib.request.Request(url, headers=dict({'User-Agent': 'Mozilla/5.0 quizfactory'}, **({'Authorization': 'Bearer ' + os.environ['POLLINATIONS_KEY']} if os.environ.get('POLLINATIONS_KEY') else {})))
             dados = urllib.request.urlopen(req, timeout=120).read()
             if len(dados) > 20000 and dados[:2] in (b'\xff\xd8', b'\x89P'):
                 open(os.path.join(RAIZ, destino), 'wb').write(dados); print('imagem ok', destino, len(dados)); return True
@@ -24,7 +24,7 @@ def gerar(prompt, destino, seed):
             print('tentativa', t + 1, 'HTTP', e.code, e.read()[:300])
         except Exception as e:
             print('tentativa', t + 1, 'falhou:', e)
-        time.sleep(20)
+        time.sleep(50)
     return False
 
 pedidos = []
@@ -35,7 +35,7 @@ if V.get('imagem_fundo_prompt') and not (V.get('imagem_fundo') and os.path.exist
     pedidos.append((V, 'imagem_fundo', V['imagem_fundo_prompt'], 'assets/geradas/%s_fundo.jpg' % VID, 99))
 if not pedidos: print('nada a gerar'); sys.exit(0)
 for i, (obj, campo, prompt, destino, seed) in enumerate(pedidos):
-    if i: time.sleep(16)   # limite anonimo: 1 pedido a cada 15 s
+    if i: time.sleep(50)   # limite anonimo atual: 1 imagem a cada 45 s por IP
     if gerar(prompt, destino, seed): obj[campo] = destino; mudou = True
     else: print('FALHOU:', destino); sys.exit(1)
 if mudou: json.dump(V, open(F, 'w'), ensure_ascii=False, indent=1)
