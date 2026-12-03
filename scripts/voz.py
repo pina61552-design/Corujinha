@@ -59,7 +59,7 @@ def put(x, at):
     i = int(at * SR); buf[i:i + len(x)] += x[:len(buf) - i]
 falas = []; ev = {'whoosh': [0.0], 'tick': [], 'ding': [], 'fim': []}
 def fala(txt, x, at): falas.append((txt, at, len(x) / SR))
-put(h, 0.05); fala(HOOK, h, 0.05); pos = ab / 1000; marcas = {'itens': []}
+put(h, 0.05); pos = ab / 1000; marcas = {'itens': []}
 for it in its:
     put(it['q'], pos + LEAD); fala(V['conteudo'][len(marcas['itens'])]['pergunta_fala'], it['q'], pos + LEAD); ev['whoosh'].append(pos)
     for o, off in zip(it['ops'], it['offs']): put(o, pos + off)
@@ -68,7 +68,7 @@ for it in its:
     t0 = pos + it['leit'] / 1000
     ev['tick'] += [t0 + j for j in range(it['cont'] // 1000)]
     pos += it['leit'] / 1000 + it['cont'] / 1000; ev['ding'].append(pos); put(it['r'], pos + 0.08); pos += REV / 1000
-put(c, pos + 0.15); fala(CONC, c, pos + 0.15); ev['fim'].append(pos)
+put(c, pos + 0.15); ev['fim'].append(pos)
 marcas['abertura_ms'] = ab; marcas['final_ms'] = fin
 buf = buf[:int(total / 1000 * SR)]
 os.makedirs(os.path.join(RAIZ, 'data'), exist_ok=True); os.makedirs(os.path.join(RAIZ, 'out'), exist_ok=True)
@@ -99,7 +99,7 @@ for j, at in enumerate(ev['tick']):
     ultimo = (j % 5 == 4)   # contagem de 5 s: o ultimo tique e mais agudo
     poe(tom(1900 if ultimo else 1250, 0.09, 0.22 if ultimo else 0.14, d=40), at)
 for at in ev['ding']:
-    poe(tom(880, 0.9, 0.18, d=5) + tom(1320, 0.9, 0.12, d=6) + tom(1760, 0.6, 0.06, d=8), at)
+    poe(tom(880, 0.9, 0.18, d=5) + tom(1320, 0.9, 0.12, d=6) + tom(1760, 0.9, 0.06, d=8), at)
 for at in ev['fim']:
     for j, f in enumerate((523.25, 659.25, 783.99, 1046.5)): poe(tom(f, 0.7, 0.14, d=4), at + 0.09 * j)
 sf.write(os.path.join(RAIZ, 'out', 'sfx.wav'), np.clip(sfx, -1, 1), SR)
@@ -114,7 +114,7 @@ LW, LH, FS, MV = (1920, 1080, 54, 70) if H16 else (1080, 1920, 58, 500)
 L = ['[Script Info]', 'ScriptType: v4.00+', 'PlayResX: %d' % LW, 'PlayResY: %d' % LH, 'WrapStyle: 0', '',
      '[V4+ Styles]',
      'Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding',
-     'Style: Leg,Inter,%d,&H00FFFFFF,&H0000E5FF,&H00201010,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,90,90,%d,1' % (FS, MV),
+     'Style: Leg,Inter,%d,&H0000E5FF,&H00FFFFFF,&H00201010,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,90,90,%d,1' % (FS, MV),
      '', '[Events]', 'Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text']
 for txt, at, dur in falas:
     pal = limpa(txt).replace('!', '! ').replace('?', '? ').split()
