@@ -30,7 +30,7 @@ jobs:
           curl -sL -o rig/voices.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
       - id: v
         run: |
-          python3 scripts/voz.py "${{ inputs.json }}"
+          FORMATO="${{ inputs.formato }}" python3 scripts/voz.py "${{ inputs.json }}"
           echo "id=$(python3 -c "import json;print(json.load(open('${{ inputs.json }}'))['video_id'])")" >> $GITHUB_OUTPUT
       - uses: actions/upload-artifact@v4
         with:
@@ -38,6 +38,8 @@ jobs:
           path: |
             data/${{ steps.v.outputs.id }}.marcas.json
             out/voz.wav
+            out/sfx.wav
+            out/legendas.ass
           retention-days: 7
 
   plano:
@@ -92,7 +94,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter
       - uses: actions/download-artifact@v4
         with: { name: voz, path: . }
       - uses: actions/download-artifact@v4
@@ -105,20 +107,24 @@ jobs:
           ls trocos | sort -V | sed "s|^|file 'trocos/|; s|\$|'|" > lista.txt
           ffmpeg -y -loglevel error -f concat -safe 0 -i lista.txt -c copy base_sem_audio.mp4
           ls -la base_sem_audio.mp4
-      - name: Misturar voz e música
+      - name: Voz, musica, sons de efeito e legendas
         run: |
           MUS=$(python3 -c "import json;print(json.load(open('${{ inputs.json }}')).get('musica',''))")
           DB=$(python3 -c "import json;print(json.load(open('${{ inputs.json }}')).get('musica_db',-18))")
           DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 base_sem_audio.mp4)
           MI=$(python3 -c "print(-16+float('$DB'))")
           ST=$(python3 -c "print(max(0,float('$DUR')-2))")
+          VB=$(python3 -c "print('780k' if float('$DUR')<=70 else '1100k')")
           if [ -n "$MUS" ] && [ -f "assets/musica/$MUS.mp3" ]; then
-            ffmpeg -y -loglevel error -i base_sem_audio.mp4 -i out/voz.wav -stream_loop -1 -i "assets/musica/$MUS.mp3" \
-              -filter_complex "[1:a]loudnorm=I=-16:TP=-1.5:LRA=11,asplit=2[v][sc];[2:a]loudnorm=I=$MI:TP=-3:LRA=7,afade=t=in:d=1,afade=t=out:st=$ST:d=2[m];[m][sc]sidechaincompress=threshold=0.02:ratio=4:attack=20:release=400[md];[v][md]amix=inputs=2:duration=first:normalize=0[aud]" \
-              -map 0:v -map "[aud]" -c:v copy -c:a aac -b:a 128k -t "$DUR" quiz_final.mp4
+            FC="[1:a]loudnorm=I=-16:TP=-1.5:LRA=11,asplit=2[v][sc];[2:a]loudnorm=I=$MI:TP=-3:LRA=7,afade=t=in:d=1,afade=t=out:st=$ST:d=2[m];[m][sc]sidechaincompress=threshold=0.02:ratio=4:attack=20:release=400[md];[3:a]volume=0.6[fx];[v][md][fx]amix=inputs=3:duration=first:normalize=0[aud];[0:v]subtitles=out/legendas.ass:fontsdir=/usr/share/fonts[vid]"
+            ENT="-i base_sem_audio.mp4 -i out/voz.wav -stream_loop -1 -i assets/musica/$MUS.mp3 -i out/sfx.wav"
           else
-            ffmpeg -y -loglevel error -i base_sem_audio.mp4 -i out/voz.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 128k -t "$DUR" quiz_final.mp4
+            FC="[1:a]loudnorm=I=-16:TP=-1.5:LRA=11,asplit=1[v];[2:a]volume=0.6[fx];[v][fx]amix=inputs=2:duration=first:normalize=0[aud];[0:v]subtitles=out/legendas.ass:fontsdir=/usr/share/fonts[vid]"
+            ENT="-i base_sem_audio.mp4 -i out/voz.wav -i out/sfx.wav"
           fi
+          ffmpeg -y -loglevel error $ENT -filter_complex "$FC" -map "[vid]" -map "[aud]" \
+            -c:v libx264 -preset medium -crf 28 -maxrate $VB -bufsize 2200k -pix_fmt yuv420p -movflags +faststart \
+            -c:a aac -b:a 96k -ac 1 -t "$DUR" quiz_final.mp4
           ls -la quiz_final.mp4
           ffprobe -v error -show_entries format=duration:stream=codec_name -of default=nw=1 quiz_final.mp4
       - uses: actions/upload-artifact@v4

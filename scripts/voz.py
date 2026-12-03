@@ -57,14 +57,18 @@ total = corpo + fin
 buf = np.zeros(int(total / 1000 * SR) + SR, np.float32)
 def put(x, at):
     i = int(at * SR); buf[i:i + len(x)] += x[:len(buf) - i]
-put(h, 0.05); pos = ab / 1000; marcas = {'itens': []}
+falas = []; ev = {'whoosh': [0.0], 'tick': [], 'ding': [], 'fim': []}
+def fala(txt, x, at): falas.append((txt, at, len(x) / SR))
+put(h, 0.05); fala(HOOK, h, 0.05); pos = ab / 1000; marcas = {'itens': []}
 for it in its:
-    put(it['q'], pos + LEAD)
+    put(it['q'], pos + LEAD); fala(V['conteudo'][len(marcas['itens'])]['pergunta_fala'], it['q'], pos + LEAD); ev['whoosh'].append(pos)
     for o, off in zip(it['ops'], it['offs']): put(o, pos + off)
     marcas['itens'].append({'leitura_ms': it['leit'], 'revelacao_ms': REV,
                             'opcoes_ms': [max(0, round((off - 0.06) * 1000)) for off in it['offs']]})
-    pos += it['leit'] / 1000 + it['cont'] / 1000; put(it['r'], pos + 0.08); pos += REV / 1000
-put(c, pos + 0.15)
+    t0 = pos + it['leit'] / 1000
+    ev['tick'] += [t0 + j for j in range(it['cont'] // 1000)]
+    pos += it['leit'] / 1000 + it['cont'] / 1000; ev['ding'].append(pos); put(it['r'], pos + 0.08); pos += REV / 1000
+put(c, pos + 0.15); fala(CONC, c, pos + 0.15); ev['fim'].append(pos)
 marcas['abertura_ms'] = ab; marcas['final_ms'] = fin
 buf = buf[:int(total / 1000 * SR)]
 os.makedirs(os.path.join(RAIZ, 'data'), exist_ok=True); os.makedirs(os.path.join(RAIZ, 'out'), exist_ok=True)
@@ -75,3 +79,49 @@ board = Pedalboard([HighpassFilter(85), LowShelfFilter(180, gain_db=2.0), PeakFi
 out = board(buf.reshape(1, -1), SR)[0]
 sf.write(os.path.join(RAIZ, 'out', 'voz.wav'), out, SR)
 print('voz gravada %.3f s (velocidade %.2f) final_ms %d' % (len(out) / SR, speed, fin))
+
+# ---------- sons de efeito (sintetizados, sem direitos de autor) ----------
+sfx = np.zeros(len(out), np.float32)
+def env(n, a=0.004, d=8.0):
+    t = np.arange(n) / SR; e = np.exp(-d * t); k = int(a * SR); e[:k] *= np.linspace(0, 1, k); return e
+def tom(freq, dur, amp, d=8.0):
+    n = int(dur * SR); t = np.arange(n) / SR; return amp * np.sin(2 * np.pi * freq * t) * env(n, d=d)
+def poe(x, at):
+    i = int(at * SR)
+    if i < len(sfx): sfx[i:i + len(x)] += x[:len(sfx) - i]
+rng = np.random.default_rng(7)
+for at in ev['whoosh']:
+    n = int(0.35 * SR); r = rng.standard_normal(n).astype(np.float32)
+    k = np.cumsum(r); k = np.convolve(k - np.convolve(k, np.ones(400) / 400, 'same'), np.ones(6) / 6, 'same')
+    k = k / (np.max(np.abs(k)) + 1e-9); w = np.sin(np.linspace(0, np.pi, n)) ** 2
+    poe((0.16 * k * w).astype(np.float32), max(0, at - 0.05))
+for j, at in enumerate(ev['tick']):
+    ultimo = (j % 5 == 4)   # contagem de 5 s: o ultimo tique e mais agudo
+    poe(tom(1900 if ultimo else 1250, 0.09, 0.22 if ultimo else 0.14, d=40), at)
+for at in ev['ding']:
+    poe(tom(880, 0.9, 0.18, d=5) + tom(1320, 0.9, 0.12, d=6) + tom(1760, 0.6, 0.06, d=8), at)
+for at in ev['fim']:
+    for j, f in enumerate((523.25, 659.25, 783.99, 1046.5)): poe(tom(f, 0.7, 0.14, d=4), at + 0.09 * j)
+sf.write(os.path.join(RAIZ, 'out', 'sfx.wav'), np.clip(sfx, -1, 1), SR)
+
+# ---------- legendas animadas palavra a palavra (ASS) ----------
+def t_ass(t):
+    h_, r_ = divmod(t, 3600); m_, s_ = divmod(r_, 60); return '%d:%02d:%05.2f' % (h_, m_, s_)
+import re
+def limpa(t): return re.sub(r'<[^>]+>', '', t)
+H16 = os.environ.get('FORMATO', '9x16') == '16x9'
+LW, LH, FS, MV = (1920, 1080, 54, 70) if H16 else (1080, 1920, 58, 500)
+L = ['[Script Info]', 'ScriptType: v4.00+', 'PlayResX: %d' % LW, 'PlayResY: %d' % LH, 'WrapStyle: 0', '',
+     '[V4+ Styles]',
+     'Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding',
+     'Style: Leg,Inter,%d,&H00FFFFFF,&H0000E5FF,&H00201010,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,90,90,%d,1' % (FS, MV),
+     '', '[Events]', 'Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text']
+for txt, at, dur in falas:
+    pal = limpa(txt).replace('!', '! ').replace('?', '? ').split()
+    pesos = [max(2, len(re.sub(r'\W', '', w))) for w in pal]; tot = float(sum(pesos)); acc = 0.0; partes = []
+    for w, pe in zip(pal, pesos):
+        cs = max(1, int(round(dur * 100 * pe / tot))); partes.append('{\\kf%d}%s' % (cs, w)); acc += pe
+    # cada palavra "salta" (zoom 118% -> 100%) quando entra a cor de destaque
+    L.append('Dialogue: 0,%s,%s,Leg,,0,0,0,,{\\fad(120,160)}%s' % (t_ass(at), t_ass(at + dur + 0.25), ' '.join(partes)))
+open(os.path.join(RAIZ, 'out', 'legendas.ass'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+print('sfx e legendas gravados (%d falas, %d tiques, %d dings)' % (len(falas), len(ev['tick']), len(ev['ding'])))
