@@ -4,7 +4,7 @@ Uso: python3 scripts/imagens.py data/quiz_0XX.json
 Campos do JSON: em cada item de 'conteudo' pode haver "imagem_prompt" (texto em ingles) e "imagem" (ficheiro).
 Se "imagem" ja existe no disco, nao gera. No topo: "imagem_fundo_prompt" -> "imagem_fundo".
 """
-import json, os, sys, time, urllib.parse, urllib.request
+import json, os, sys, time, urllib.parse, urllib.request, urllib.error
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F = sys.argv[1]; V = json.load(open(F)); VID = V['video_id']; mudou = False
 LARG, ALT = int(os.environ.get('IMG_L', 1152)), int(os.environ.get('IMG_A', 2048))
@@ -13,13 +13,15 @@ os.makedirs(os.path.join(RAIZ, 'assets', 'geradas'), exist_ok=True)
 def gerar(prompt, destino, seed):
     url = 'https://image.pollinations.ai/prompt/%s?width=%d&height=%d&nologo=true&model=flux&seed=%d' % (
         urllib.parse.quote(prompt), LARG, ALT, seed)
-    for t in range(6):
+    for t in range(int(os.environ.get('IMG_TENTATIVAS', 6))):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 quizfactory'})
             dados = urllib.request.urlopen(req, timeout=120).read()
             if len(dados) > 20000 and dados[:2] in (b'\xff\xd8', b'\x89P'):
                 open(os.path.join(RAIZ, destino), 'wb').write(dados); print('imagem ok', destino, len(dados)); return True
-            print('resposta estranha', len(dados))
+            print('resposta estranha', len(dados), dados[:200])
+        except urllib.error.HTTPError as e:
+            print('tentativa', t + 1, 'HTTP', e.code, e.read()[:300])
         except Exception as e:
             print('tentativa', t + 1, 'falhou:', e)
         time.sleep(20)

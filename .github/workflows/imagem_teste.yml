@@ -16,8 +16,11 @@ jobs:
           import json
           json.dump({"video_id":"teste_img","conteudo":[{"imagem_prompt":"${{ inputs.prompt }}"}]}, open("teste_img.json","w"))
           PY
-          python3 scripts/imagens.py teste_img.json
+          (IMG_TENTATIVAS=2 python3 scripts/imagens.py teste_img.json 2>&1 | tee log.txt) || true
           ls -la assets/geradas
-      - name: Publicar numa Release
+      - name: Publicar numa Release (imagem ou erro)
+        if: always()
         env: { GH_TOKEN: '${{ github.token }}' }
-        run: gh release create "img-${{ github.run_id }}" assets/geradas/teste_img_1.jpg --repo "${{ github.repository }}" --title "Imagem teste ${{ github.run_id }}" --notes "Pollinations"
+        run: |
+          F=""; [ -f assets/geradas/teste_img_1.jpg ] && F=assets/geradas/teste_img_1.jpg
+          gh release create "img-${{ github.run_id }}" $F --repo "${{ github.repository }}" --title "Imagem teste ${{ github.run_id }}" --notes-file log.txt
