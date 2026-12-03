@@ -5,7 +5,7 @@ on:
       json:      { description: 'JSON do video (ex. data/quiz_016.json)', required: true, default: 'data/quiz_016.json' }
       formato:   { description: '9x16 ou 16x9', required: true, default: '9x16' }
       ate:       { description: 'So os primeiros N segundos (vazio = video todo)', required: false, default: '' }
-      sem_coruja: { description: 'Esconder o Corujinha antigo (para pôr o animado por cima)', type: boolean, default: false }
+      animado:   { description: 'Corujinha animado por cima (so 9x16)', type: boolean, default: true }
 
 jobs:
   voz:
@@ -28,18 +28,33 @@ jobs:
         run: |
           curl -sL -o rig/kokoro.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
           curl -sL -o rig/voices.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Gerar imagens gratis (se o JSON tiver imagem_prompt)
+        run: python3 scripts/imagens.py "${{ inputs.json }}"
       - id: v
         run: |
           FORMATO="${{ inputs.formato }}" python3 scripts/voz.py "${{ inputs.json }}"
           echo "id=$(python3 -c "import json;print(json.load(open('${{ inputs.json }}'))['video_id'])")" >> $GITHUB_OUTPUT
+      - name: Timeline e formas da boca (Rhubarb)
+        run: |
+          node scripts/timeline_json.js "${{ inputs.json }}"
+          curl -sL -o rhubarb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+          unzip -qo rhubarb.zip
+          Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb -f json -r phonetic -o out/fala.json out/voz.wav > /dev/null
+          ls -la out
       - uses: actions/upload-artifact@v4
         with:
           name: voz
           path: |
             data/${{ steps.v.outputs.id }}.marcas.json
+            ${{ inputs.json }}
+            assets/geradas
             out/voz.wav
             out/sfx.wav
             out/legendas.ass
+            out/fala.json
+            out/timeline.json
           retention-days: 7
 
   plano:
@@ -78,9 +93,16 @@ jobs:
       - name: Renderizar troço
         run: |
           EXTRA=""
-          if [ "${{ inputs.sem_coruja }}" = "true" ]; then EXTRA="--sem-coruja"; fi
+          if [ "${{ inputs.animado }}" = "true" ] && [ "${{ inputs.formato }}" = "9x16" ]; then EXTRA="--sem-coruja"; fi
           node src/engine/renderer.js "${{ inputs.json }}" --formato "${{ inputs.formato }}" \
             --de ${{ matrix.de }} --ate ${{ matrix.ate }} --sem-musica $EXTRA --saida out/troco_${{ matrix.i }}.mp4
+      - name: Corujinha animado por cima do troço
+        if: ${{ inputs.animado && inputs.formato == '9x16' }}
+        run: |
+          pip install -q opencv-python-headless numpy soundfile
+          cd rig && python3 align.py > /dev/null
+          python3 overlay.py overlay ../out/troco_${{ matrix.i }}.mp4 ../out/troco_${{ matrix.i }}_c.mp4 ${{ matrix.de }} ${{ matrix.ate }}
+          mv ../out/troco_${{ matrix.i }}_c.mp4 ../out/troco_${{ matrix.i }}.mp4
       - uses: actions/upload-artifact@v4
         with:
           name: troco_${{ matrix.i }}

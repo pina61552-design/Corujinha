@@ -1,6 +1,7 @@
 import cv2, numpy as np
-U='/mnt/user-data/uploads/IMG-20261129-'
-paths={'ref':U+'WA6404.jpg','blink':U+'WA3813.jpg','half':U+'WA4094.jpg','wide':U+'WA8518.jpg'}
+import os
+D=os.path.join(os.path.dirname(os.path.abspath(__file__)),'imagens')
+paths={'ref':D+'/corujinha_bico_fechado.jpg','blink':D+'/corujinha_olhos_fechados.jpg','half':D+'/corujinha_meio_aberto.jpg','wide':D+'/corujinha_bem_aberto.jpg'}
 im={k:cv2.imread(v) for k,v in paths.items()}
 ref=im['ref']; H,W=ref.shape[:2]
 def prep(a):

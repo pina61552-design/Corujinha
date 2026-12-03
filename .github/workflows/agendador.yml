@@ -1,0 +1,32 @@
+name: Agendador de videos
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lancar os videos que ja chegaram a hora
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, datetime
+          F = 'agenda/fila.json'; fila = json.load(open(F)); agora = datetime.datetime.now(datetime.timezone.utc)
+          mudou = False
+          for it in fila:
+              if it.get('feito'): continue
+              quando = datetime.datetime.fromisoformat(it['quando_utc'].replace('Z', '+00:00'))
+              if quando <= agora:
+                  subprocess.run(['gh', 'workflow', 'run', 'render.yml', '-f', 'json=' + it['json'], '-f', 'formato=' + it.get('formato', '9x16')], check=True)
+                  it['feito'] = agora.isoformat(); mudou = True; print('lancado', it['json'])
+          if mudou: json.dump(fila, open(F, 'w'), indent=1, ensure_ascii=False)
+          PY
+      - name: Guardar o que foi lancado
+        run: |
+          git config user.name corujinha; git config user.email c@x.io
+          git add agenda/fila.json && (git diff --cached --quiet || (git commit -qm "Agenda: videos lancados" && git push -q))

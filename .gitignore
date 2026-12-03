@@ -6,3 +6,10 @@ rig/kokoro.onnx
 rig/voices.bin
 out/
 node_modules/
+rig/rhubarb.zip
+rig/Rhubarb-Lip-Sync-*/
+rig/al_*.png
+rig/alpha.png
+rig/diff_*.png
+rig/owl_*.png
+rig/__pycache__/
