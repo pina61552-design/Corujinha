@@ -10,13 +10,14 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - run: pip install -q pillow
       - name: Gerar uma imagem de teste
         run: |
           python3 - <<'PY'
           import json
           json.dump({"video_id":"teste_img","conteudo":[{"imagem_prompt":"${{ inputs.prompt }}"}]}, open("teste_img.json","w"))
           PY
-          (IMG_TENTATIVAS=2 python3 scripts/imagens.py teste_img.json 2>&1 | tee log.txt) || true
+          (IMG_TENTATIVAS=1 python3 scripts/imagens.py teste_img.json 2>&1 | tee log.txt) || true
           ls -la assets/geradas
       - name: Publicar numa Release (imagem ou erro)
         if: always()

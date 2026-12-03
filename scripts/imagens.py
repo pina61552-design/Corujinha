@@ -27,6 +27,51 @@ def gerar(prompt, destino, seed):
         time.sleep(50)
     return False
 
+
+# ---------- AI Horde (gratis, sem conta: chave publica 0000000000) ----------
+import base64, io
+def horde(prompt, destino, seed):
+    base = 'https://aihorde.net/api/v2'
+    cab = {'apikey': os.environ.get('HORDE_KEY', '0000000000'), 'Client-Agent': 'quizfactory:1.0:corujinha', 'Content-Type': 'application/json'}
+    def pedir(url, corpo=None, metodo='GET'):
+        req = urllib.request.Request(url, data=json.dumps(corpo).encode() if corpo is not None else None, headers=cab, method=metodo)
+        return json.loads(urllib.request.urlopen(req, timeout=60).read())
+    try:
+        ativos = {m['name'] for m in pedir(base + '/status/models?type=image&min_count=1')}
+    except Exception as e:
+        print('horde: lista de modelos falhou', e); ativos = set()
+    prefer = ['AlbedoBase XL (SDXL)', 'Deliberate', 'Realistic Vision', 'Dreamshaper', 'stable_diffusion']
+    modelos = [m for m in prefer if m in ativos] or None
+    print('horde modelos:', modelos)
+    for (w, h, pp) in ((640, 1152, True), (576, 1024, True), (576, 1024, False), (512, 896, False)):
+        corpo = {'prompt': prompt + ' ### text, watermark, logo, deformed, blurry, bad anatomy, extra limbs, cartoon',
+                 'params': {'width': w, 'height': h, 'steps': 28, 'n': 1, 'cfg_scale': 6, 'sampler_name': 'k_euler_a',
+                            'seed': str(seed), 'karras': True, 'post_processing': ['RealESRGAN_x2plus'] if pp else []},
+                 'nsfw': False, 'censor_nsfw': True, 'r2': True, 'slow_workers': True}
+        if modelos: corpo['models'] = modelos
+        try:
+            r = pedir(base + '/generate/async', corpo, 'POST'); break
+        except urllib.error.HTTPError as e:
+            print('horde pedido recusado', w, h, pp, e.code, e.read()[:300]); r = None
+    if not r or 'id' not in r: return False
+    gid = r['id']; print('horde id', gid)
+    for _ in range(120):   # ate 20 min
+        time.sleep(10)
+        try: c = pedir(base + '/generate/check/' + gid)
+        except Exception as e: print('check falhou', e); continue
+        if c.get('faulted'): print('horde faulted'); return False
+        if c.get('done'): break
+        print('horde fila', c.get('queue_position'), 'espera', c.get('wait_time'))
+    else: return False
+    st = pedir(base + '/generate/status/' + gid); g = (st.get('generations') or [None])[0]
+    if not g: return False
+    img = g['img']
+    dados = urllib.request.urlopen(urllib.request.Request(img, headers={'User-Agent': 'quizfactory'}), timeout=120).read() if img.startswith('http') else base64.b64decode(img)
+    from PIL import Image
+    im = Image.open(io.BytesIO(dados)).convert('RGB'); print('horde imagem', im.size, 'modelo', g.get('model'))
+    if im.size != (LARG, ALT): im = im.resize((LARG, ALT), Image.LANCZOS)
+    im.save(os.path.join(RAIZ, destino), 'JPEG', quality=92); return True
+
 pedidos = []
 for n, it in enumerate(V.get('conteudo', [])):
     if it.get('imagem_prompt') and not (it.get('imagem') and os.path.exists(os.path.join(RAIZ, it['imagem']))):
@@ -35,7 +80,11 @@ if V.get('imagem_fundo_prompt') and not (V.get('imagem_fundo') and os.path.exist
     pedidos.append((V, 'imagem_fundo', V['imagem_fundo_prompt'], 'assets/geradas/%s_fundo.jpg' % VID, 99))
 if not pedidos: print('nada a gerar'); sys.exit(0)
 for i, (obj, campo, prompt, destino, seed) in enumerate(pedidos):
-    if i: time.sleep(50)   # limite anonimo atual: 1 imagem a cada 45 s por IP
-    if gerar(prompt, destino, seed): obj[campo] = destino; mudou = True
+    if i and os.environ.get('POLLINATIONS_KEY'): time.sleep(50)
+    ok = False
+    if os.environ.get('POLLINATIONS_KEY'): ok = gerar(prompt, destino, seed)
+    if not ok: ok = horde(prompt, destino, seed)
+    if not ok and not os.environ.get('POLLINATIONS_KEY'): ok = gerar(prompt, destino, seed)
+    if ok: obj[campo] = destino; mudou = True
     else: print('FALHOU:', destino); sys.exit(1)
 if mudou: json.dump(V, open(F, 'w'), ensure_ascii=False, indent=1)
