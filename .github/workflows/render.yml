@@ -169,3 +169,13 @@ jobs:
           gh release create "video-${{ github.run_id }}" quiz_final.mp4 \
             --repo "${{ github.repository }}" --title "Video ${{ github.run_id }}" \
             --notes "${{ inputs.json }} ${{ inputs.formato }} (voz + musica)"
+      - name: Publicar video e capa no repositorio publico (link aberto para o Zapier)
+        env:
+          GH_TOKEN: ${{ secrets.PUBLICAR_TOKEN }}
+        run: |
+          ID=$(python3 -c "import json;print(json.load(open('${{ inputs.json }}'))['video_id'])")
+          cp quiz_final.mp4 "$ID.mp4"; F="$ID.mp4"
+          [ -f "output/capas/$ID.png" ] && F="$F output/capas/$ID.png"
+          gh release delete "$ID" --repo pina61552-design/corujinha-videos --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$ID" $F --repo pina61552-design/corujinha-videos --title "$ID" --notes "pronto a publicar"
+          echo "https://github.com/pina61552-design/corujinha-videos/releases/download/$ID/$ID.mp4"

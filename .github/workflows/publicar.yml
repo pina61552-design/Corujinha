@@ -1,0 +1,27 @@
+name: Publicar (avisa o Zapier)
+on:
+  workflow_dispatch:
+    inputs:
+      json:     { description: 'JSON do video (ex. data/quiz_016.json)', required: true }
+      destinos: { description: 'facebook_pagina, youtube ou os dois separados por virgula', required: true, default: 'facebook_pagina' }
+      privado:  { description: 'YouTube em privado (teste)? true/false', required: false, default: 'false' }
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enviar ao Zapier
+        env: { ZAPIER_HOOK: '${{ secrets.ZAPIER_HOOK }}' }
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          v = json.load(open('${{ inputs.json }}')); i = v['video_id']; base = 'https://github.com/pina61552-design/corujinha-videos/releases/download/' + i + '/'
+          p = v.get('publicacao', {})
+          corpo = {'video_id': i, 'video_url': base + i + '.mp4', 'capa_url': base + i + '.png',
+                   'titulo': p.get('titulo_youtube', v.get('titulo', i)), 'descricao': p.get('descricao', ''),
+                   'hashtags': ' '.join(p.get('hashtags', [])), 'destinos': '${{ inputs.destinos }}', 'privado': '${{ inputs.privado }}'}
+          corpo['legenda'] = (corpo['descricao'] + '\n\n' + corpo['hashtags']).strip()
+          print(json.dumps(corpo, ensure_ascii=False))
+          r = urllib.request.Request(os.environ['ZAPIER_HOOK'], data=json.dumps(corpo).encode(), headers={'Content-Type': 'application/json'})
+          print(urllib.request.urlopen(r, timeout=60).read()[:300])
+          PY
