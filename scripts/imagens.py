@@ -85,6 +85,10 @@ for i, (obj, campo, prompt, destino, seed) in enumerate(pedidos):
     if os.environ.get('POLLINATIONS_KEY'): ok = gerar(prompt, destino, seed)
     if not ok: ok = horde(prompt, destino, seed)
     if not ok and not os.environ.get('POLLINATIONS_KEY'): ok = gerar(prompt, destino, seed)
-    if ok: obj[campo] = destino; mudou = True
+    if ok:
+        import subprocess   # melhora (amplia, nitidez, grao) antes de usar no video
+        r = subprocess.run([sys.executable, os.path.join(RAIZ, 'scripts', 'melhorar_imagem.py'), os.path.join(RAIZ, destino), os.path.join(RAIZ, destino), '%dx%d' % (LARG, ALT)], capture_output=True, text=True)
+        print(r.stdout.strip() or r.stderr.strip()[-200:])
+        obj[campo] = destino; mudou = True
     else: print('FALHOU:', destino); sys.exit(1)
 if mudou: json.dump(V, open(F, 'w'), ensure_ascii=False, indent=1)

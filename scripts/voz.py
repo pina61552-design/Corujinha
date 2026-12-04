@@ -77,7 +77,11 @@ board = Pedalboard([HighpassFilter(85), LowShelfFilter(180, gain_db=2.0), PeakFi
                     Compressor(threshold_db=-21, ratio=3.2, attack_ms=6, release_ms=90), Gain(3),
                     Reverb(room_size=0.07, damping=0.6, wet_level=0.05, dry_level=0.95), Limiter(threshold_db=-1.0)])
 out = board(buf.reshape(1, -1), SR)[0]
-sf.write(os.path.join(RAIZ, 'out', 'voz.wav'), out, SR)
+sf.write(os.path.join(RAIZ, 'out', 'voz_bruta.wav'), out, SR)
+import subprocess   # melhoria final: limpeza, brilho, 48 kHz e -16 LUFS
+r = subprocess.run([sys.executable, os.path.join(RAIZ, 'scripts', 'melhorar_audio.py'), os.path.join(RAIZ, 'out', 'voz_bruta.wav'), os.path.join(RAIZ, 'out', 'voz.wav')], capture_output=True, text=True)
+print(r.stdout.strip() or r.stderr.strip()[-300:])
+if r.returncode: sf.write(os.path.join(RAIZ, 'out', 'voz.wav'), out, SR)
 print('voz gravada %.3f s (velocidade %.2f) final_ms %d' % (len(out) / SR, speed, fin))
 
 # ---------- sons de efeito (sintetizados, sem direitos de autor) ----------
