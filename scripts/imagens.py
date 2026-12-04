@@ -32,7 +32,7 @@ def gerar(prompt, destino, seed):
 import base64, io
 def horde(prompt, destino, seed):
     base = 'https://aihorde.net/api/v2'
-    cab = {'apikey': os.environ.get('HORDE_KEY', '0000000000'), 'Client-Agent': 'quizfactory:1.0:corujinha', 'Content-Type': 'application/json'}
+    cab = {'apikey': os.environ.get('HORDE_KEY', '0000000000'), 'Client-Agent': 'quizfactory:1.0:corujinha', 'Content-Type': 'application/json', 'Accept': 'application/json', 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'}
     def pedir(url, corpo=None, metodo='GET'):
         req = urllib.request.Request(url, data=json.dumps(corpo).encode() if corpo is not None else None, headers=cab, method=metodo)
         return json.loads(urllib.request.urlopen(req, timeout=60).read())
