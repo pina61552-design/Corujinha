@@ -10,7 +10,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q pillow
+      - run: pip install -q pillow numpy
       - name: Gerar uma imagem de teste
         run: |
           python3 - <<'PY'
