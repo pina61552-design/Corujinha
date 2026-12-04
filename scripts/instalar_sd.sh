@@ -9,7 +9,7 @@ a=json.load(sys.stdin)['assets']
 c=[x['browser_download_url'] for x in a if 'linux' in x['name'].lower() and x['name'].endswith('.zip') and not any(k in x['name'].lower() for k in ('cuda','rocm','vulkan','arm','aarch','win','macos','sycl'))]
 print(c[0] if c else '')")
   if [ -n "$URL" ]; then echo "binario: $URL"; curl -sL "$URL" -o sd.zip; unzip -oq sd.zip; rm sd.zip
-    F=$(find . -name 'sd-cli' -o -name 'sd' | head -1); [ -n "$F" ] && cp "$F" ./sd-cli; chmod +x sd-cli || true
+    F=$(find . -name 'sd-cli' -o -name 'sd' | head -1); if [ -n "$F" ] && [ "$(realpath "$F")" != "$(realpath -m ./sd-cli)" ]; then cp "$F" ./sd-cli; fi; chmod +x sd-cli || true
   fi
   if [ ! -x sd-cli ]; then echo "a compilar..."; git clone -q --depth 1 --recurse-submodules https://github.com/leejet/stable-diffusion.cpp src
     cmake -S src -B src/build -DCMAKE_BUILD_TYPE=Release >/dev/null && cmake --build src/build -j4 --config Release >/dev/null

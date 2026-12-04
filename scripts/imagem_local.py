@@ -17,7 +17,7 @@ tmp = tempfile.mktemp(suffix='.png')
 cmd = [os.path.join(SD, 'sd-cli'), '--diffusion-model', os.path.join(SD, 'flux-2-klein-4b-Q4_K_M.gguf'),
        '--vae', os.path.join(SD, 'flux2-vae.safetensors'), '--llm', os.path.join(SD, 'Qwen3-4B-Q4_K_M.gguf'),
        '-p', prompt, '--cfg-scale', '1.0', '--steps', '4', '-W', str(gw), '-H', str(gh), '-s', seed,
-       '--diffusion-fa', '--offload-to-cpu', '-t', str(os.cpu_count() or 2), '-o', tmp]
+       '--flash-attn', 'off,diffusion=on', '--offload-to-cpu', '-t', str(os.cpu_count() or 2), '-o', tmp]
 print(' '.join(cmd[:3]), '...'); r = subprocess.run(cmd)
 if r.returncode or not os.path.exists(tmp): sys.exit('sd-cli falhou')
 subprocess.run([sys.executable, os.path.join(RAIZ, 'scripts', 'melhorar_imagem.py'), tmp, saida, final], check=True)
