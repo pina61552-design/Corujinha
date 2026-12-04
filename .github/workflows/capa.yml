@@ -1,0 +1,17 @@
+name: Capa automatica
+on:
+  workflow_dispatch:
+    inputs:
+      json: { description: 'JSON do video (ex. data/quiz_016.json)', required: true, default: 'data/quiz_016.json' }
+jobs:
+  capa:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: python3 scripts/capa.py "${{ inputs.json }}"
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          ID=$(python3 -c "import json;print(json.load(open('${{ inputs.json }}'))['video_id'])")
+          gh release create "capa-$ID-${{ github.run_id }}" "output/capas/$ID.png" --repo "${{ github.repository }}" --title "Capa $ID" --notes "Capa 1080x1920 de $ID"

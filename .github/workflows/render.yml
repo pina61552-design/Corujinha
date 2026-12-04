@@ -40,6 +40,8 @@ jobs:
         run: bash scripts/instalar_sd.sh
       - name: Gerar imagens gratis (se o JSON tiver imagem_prompt)
         run: python3 scripts/imagens.py "${{ inputs.json }}"
+      - name: Capa automatica
+        run: python3 scripts/capa.py "${{ inputs.json }}"
       - id: v
         run: |
           FORMATO="${{ inputs.formato }}" python3 scripts/voz.py "${{ inputs.json }}"
@@ -58,6 +60,7 @@ jobs:
             data/${{ steps.v.outputs.id }}.marcas.json
             ${{ inputs.json }}
             assets/geradas
+            output/capas
             out/voz.wav
             out/sfx.wav
             out/legendas.ass
