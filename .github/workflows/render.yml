@@ -30,6 +30,14 @@ jobs:
           curl -sL -o rig/voices.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
+      - name: Precisa de imagens?
+        id: pi
+        run: grep -q imagem_prompt "${{ inputs.json }}" && echo "sim=1" >> $GITHUB_OUTPUT || true
+      - if: steps.pi.outputs.sim == '1'
+        uses: actions/cache@v4
+        with: { path: .sd, key: sd-flux2-klein-v2 }
+      - if: steps.pi.outputs.sim == '1'
+        run: bash scripts/instalar_sd.sh
       - name: Gerar imagens gratis (se o JSON tiver imagem_prompt)
         run: python3 scripts/imagens.py "${{ inputs.json }}"
       - id: v

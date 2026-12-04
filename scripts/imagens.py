@@ -72,6 +72,13 @@ def horde(prompt, destino, seed):
     if im.size != (LARG, ALT): im = im.resize((LARG, ALT), Image.LANCZOS)
     im.save(os.path.join(RAIZ, destino), 'JPEG', quality=92); return True
 
+def local(prompt, destino, seed):
+    # 1a opcao: FLUX.2 Klein no proprio GitHub (sem marca de agua, sem chave, sem fila)
+    if not os.path.exists(os.path.join(RAIZ, '.sd', 'sd-cli')): return False
+    import subprocess
+    r = subprocess.run([sys.executable, os.path.join(RAIZ, 'scripts', 'imagem_local.py'), prompt, os.path.join(RAIZ, destino), '%dx%d' % (LARG, ALT), str(seed)])
+    return r.returncode == 0 and os.path.exists(os.path.join(RAIZ, destino))
+
 pedidos = []
 for n, it in enumerate(V.get('conteudo', [])):
     if it.get('imagem_prompt') and not (it.get('imagem') and os.path.exists(os.path.join(RAIZ, it['imagem']))):
@@ -81,7 +88,8 @@ if V.get('imagem_fundo_prompt') and not (V.get('imagem_fundo') and os.path.exist
 if not pedidos: print('nada a gerar'); sys.exit(0)
 for i, (obj, campo, prompt, destino, seed) in enumerate(pedidos):
     if i and os.environ.get('POLLINATIONS_KEY'): time.sleep(50)
-    ok = False
+    ok = local(prompt, destino, seed)
+    if ok: obj[campo] = destino; mudou = True; continue
     if os.environ.get('POLLINATIONS_KEY'): ok = gerar(prompt, destino, seed)
     if not ok: ok = horde(prompt, destino, seed)
     if not ok and not os.environ.get('POLLINATIONS_KEY'): ok = gerar(prompt, destino, seed)
