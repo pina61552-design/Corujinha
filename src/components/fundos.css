@@ -1,0 +1,59 @@
+/* =====================================================================
+   fundos.css · 5 estilos de fundo animado (escolhidos por vídeo: campo "fundo_estilo"
+   ou automático pelo id). Tudo CSS puro: o player põe cada animação no instante certo.
+   Estilos: aurora · grelha · raios · ondas · hexagonos
+   ===================================================================== */
+.fundo-extra{position:absolute;inset:0;pointer-events:none;overflow:hidden;mix-blend-mode:screen;opacity:.85}
+.fundo-extra i{position:absolute;display:block}
+
+/* 1) AURORA: manchas de luz grandes a fluir */
+.fx-aurora i{width:70%;height:55%;border-radius:50%;filter:blur(90px);opacity:.55}
+.fx-aurora i:nth-child(1){background:var(--fv2,#7c2fe0);left:-15%;top:-10%;animation:auroraA 9s ease-in-out infinite alternate}
+.fx-aurora i:nth-child(2){background:var(--tema,#22d3ee);right:-20%;top:25%;animation:auroraB 11s ease-in-out infinite alternate}
+.fx-aurora i:nth-child(3){background:var(--fv3,#ec4899);left:10%;bottom:-18%;animation:auroraC 13s ease-in-out infinite alternate}
+@keyframes auroraA{to{transform:translate(35%,30%) scale(1.25)}}
+@keyframes auroraB{to{transform:translate(-30%,-25%) scale(.85)}}
+@keyframes auroraC{to{transform:translate(40%,-30%) scale(1.3)}}
+
+/* 2) GRELHA neon em perspetiva a avançar */
+.fx-grelha i:nth-child(1){left:-50%;right:-50%;bottom:-5%;height:55%;transform:perspective(520px) rotateX(62deg);transform-origin:50% 100%;
+  background-image:linear-gradient(var(--tema,#22d3ee) 2px,transparent 2px),linear-gradient(90deg,var(--tema,#22d3ee) 2px,transparent 2px);
+  background-size:90px 90px;opacity:.5;animation:grelhaAvanca 2.4s linear infinite;
+  -webkit-mask-image:linear-gradient(to top,#000 10%,transparent 95%);mask-image:linear-gradient(to top,#000 10%,transparent 95%)}
+@keyframes grelhaAvanca{to{background-position:0 90px}}
+.fx-grelha i:nth-child(2){left:0;right:0;top:0;height:60%;background:radial-gradient(ellipse at 50% 100%,color-mix(in srgb,var(--fv3,#ec4899) 55%,transparent),transparent 70%);animation:pulsoLuz 4s ease-in-out infinite alternate}
+@keyframes pulsoLuz{from{opacity:.4}to{opacity:1}}
+
+/* 3) RAIOS: sunburst a rodar devagar */
+.fx-raios i:nth-child(1){left:50%;top:50%;width:230vmax;height:230vmax;margin:-115vmax 0 0 -115vmax;opacity:.30;
+  background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.55) 0 6deg,transparent 6deg 18deg);animation:rodar 50s linear infinite;
+  -webkit-mask-image:radial-gradient(circle,#000 5%,transparent 55%);mask-image:radial-gradient(circle,#000 5%,transparent 55%)}
+@keyframes rodar{to{transform:rotate(360deg)}}
+.fx-raios i:nth-child(2){left:50%;top:50%;width:90%;height:90%;margin:-45% 0 0 -45%;border-radius:50%;
+  background:radial-gradient(circle,color-mix(in srgb,var(--tema,#facc15) 45%,transparent),transparent 65%);animation:pulsoLuz 3s ease-in-out infinite alternate}
+
+/* 4) ONDAS: faixas suaves a ondular */
+.fx-ondas i{left:-25%;width:150%;height:40%;border-radius:45%;opacity:.28}
+.fx-ondas i:nth-child(1){bottom:-14%;background:var(--fv2,#7c2fe0);animation:onda 7s ease-in-out infinite alternate}
+.fx-ondas i:nth-child(2){bottom:-24%;background:var(--tema,#22d3ee);animation:onda 9s ease-in-out infinite alternate-reverse}
+.fx-ondas i:nth-child(3){top:-26%;background:var(--fv3,#ec4899);animation:onda 11s ease-in-out infinite alternate}
+@keyframes onda{from{transform:translateX(-9%) rotate(-3deg)}to{transform:translateX(9%) rotate(3deg)}}
+
+/* 5) HEXÁGONOS: padrão que desliza na diagonal */
+.fx-hexagonos i:nth-child(1){inset:-20%;opacity:.22;animation:hexMove 14s linear infinite;
+  background:
+  radial-gradient(circle at 100% 150%,transparent 24%,rgba(255,255,255,.55) 24.5%,rgba(255,255,255,.55) 28%,transparent 28.5%) 0 0/120px 104px,
+  radial-gradient(circle at 0 150%,transparent 24%,rgba(255,255,255,.55) 24.5%,rgba(255,255,255,.55) 28%,transparent 28.5%) 0 0/120px 104px,
+  radial-gradient(circle at 50% 0,transparent 24%,rgba(255,255,255,.55) 24.5%,rgba(255,255,255,.55) 28%,transparent 28.5%) 60px 52px/120px 104px}
+@keyframes hexMove{to{background-position:120px 104px,120px 104px,180px 156px}}
+.fx-hexagonos i:nth-child(2){inset:0;background:radial-gradient(ellipse at 50% 40%,transparent 30%,rgba(0,0,0,.35));}
+
+/* ---------- Fecho do YouTube: subscrever em 3D ---------- */
+.cena.final.yt{gap:18px;justify-content:center}
+.cena.final.yt .yt-titulo{font-weight:900;font-size:calc(var(--f-pergunta)*1.25);text-shadow:0 6px 30px rgba(0,0,0,.6);text-wrap:balance;animation:popEntrada .35s cubic-bezier(.2,1.5,.4,1) both}
+.cena.final.yt .yt-titulo b{color:var(--ouro)}
+.cena.final.yt canvas.yt3d{width:min(100%,1500px);height:46%;display:block;filter:drop-shadow(0 24px 34px rgba(0,0,0,.5))}
+.stage[data-formato="9x16"] .cena.final.yt canvas.yt3d{height:36%}
+.cena.final.yt .yt-sub{font-weight:800;font-size:calc(var(--f-pergunta)*.62);color:var(--suave);animation:popEntrada .35s cubic-bezier(.2,1.5,.4,1) .6s both}
+.cena.final.yt .coruja-grande{width:calc(var(--coruja)*1.9);height:calc(var(--coruja)*2.45)}
+.cena.final.yt .yt-titulo b{white-space:nowrap}
