@@ -5,7 +5,8 @@
   "json": "data/lote_07a13/quiz_101.json",
   "formato": "9x16",
   "plataforma": "perfil",
-  "slot_utc": "2026-12-07T14:30:00Z"
+  "slot_utc": "2026-12-07T14:30:00Z",
+  "feito": "2026-12-05T19:41:26.549289+00:00"
  },
  {
   "quando_utc": "2026-12-05T16:00:00Z",
@@ -13,7 +14,8 @@
   "json": "data/lote_07a13/quiz_102.json",
   "formato": "9x16",
   "plataforma": "perfil",
-  "slot_utc": "2026-12-07T20:30:00Z"
+  "slot_utc": "2026-12-07T20:30:00Z",
+  "feito": "2026-12-05T19:41:26.549289+00:00"
  },
  {
   "quando_utc": "2026-12-05T16:30:00Z",
@@ -21,7 +23,8 @@
   "json": "data/lote_07a13/quiz_103.json",
   "formato": "9x16",
   "plataforma": "perfil",
-  "slot_utc": "2026-12-08T14:30:00Z"
+  "slot_utc": "2026-12-08T14:30:00Z",
+  "feito": "2026-12-05T19:41:26.549289+00:00"
  },
  {
   "quando_utc": "2026-12-05T17:00:00Z",
