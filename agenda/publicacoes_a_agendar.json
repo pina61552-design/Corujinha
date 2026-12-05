@@ -1,0 +1,170 @@
+[
+ {
+  "quando_utc": "2026-12-07T15:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_141.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-07T15:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_121.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-07T20:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_122.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-07T21:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_142.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-08T15:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_143.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-08T15:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_123.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-08T20:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_124.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-08T21:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_144.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-09T15:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_145.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-09T15:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_125.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-09T20:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_126.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-09T21:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_146.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-10T15:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_147.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-10T15:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_127.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-10T20:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_128.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-10T21:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_148.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-11T15:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_149.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-11T15:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_129.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-11T20:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_130.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-11T21:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_150.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-12T15:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_151.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-12T15:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_131.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-12T20:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_132.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-12T21:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_07a13/quiz_152.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ }
+]
