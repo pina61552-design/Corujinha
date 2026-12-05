@@ -1,0 +1,98 @@
+{
+ "video_id": "quiz_128",
+ "tipo": "tematico",
+ "titulo": "Pegadinha na 1ª: Quiz de Revolução Industrial",
+ "tema": "Revolução Industrial",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>revolução industrial</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de revolução industrial engana muita gente. Você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Em qual país começou a Revolução Industrial?",
+   "opcoes": [
+    "França",
+    "Inglaterra",
+    "Alemanha"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em qual país começou a Revolução Industrial? A, França. B, Inglaterra. C, Alemanha.",
+   "pergunta_fala": "Em qual país começou a Revolução Industrial?"
+  },
+  {
+   "pergunta": "Qual energia movia as primeiras fábricas?",
+   "opcoes": [
+    "Eletricidade",
+    "Petróleo",
+    "Vapor"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual energia movia as primeiras fábricas? A, Eletricidade. B, Petróleo. C, Vapor.",
+   "pergunta_fala": "Qual energia movia as primeiras fábricas?"
+  },
+  {
+   "pergunta": "Qual era o tecido mais produzido nas fábricas?",
+   "opcoes": [
+    "Algodão",
+    "Linho",
+    "Seda"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual era o tecido mais produzido nas fábricas? A, Algodão. B, Linho. C, Seda.",
+   "pergunta_fala": "Qual era o tecido mais produzido nas fábricas?"
+  },
+  {
+   "pergunta": "Qual movimento destruía máquinas de fábricas?",
+   "opcoes": [
+    "Cartismo",
+    "Ludismo",
+    "Sindicalismo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual movimento destruía máquinas de fábricas? A, Cartismo. B, Ludismo. C, Sindicalismo.",
+   "pergunta_fala": "Qual movimento destruía máquinas de fábricas?"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em revolução industrial.",
+ "conclusao_texto": "ESPECIALISTA EM REVOLUÇÃO INDUSTRIAL",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Revolução Industrial",
+  "descricao": "Quiz de Revolução Industrial em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#revoluçãoindustrial"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_128.png"
+ }
+}

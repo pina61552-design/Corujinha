@@ -1,0 +1,119 @@
+{
+ "video_id": "quiz_105",
+ "tipo": "emojis",
+ "titulo": "Será que erra?: Quiz de Filmes",
+ "tema": "Filmes",
+ "modelo": 8,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>filmes</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em filmes. Vamos ver se você é mesmo?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "categoria": "Filmes",
+   "emojis": [
+    "🚢",
+    "🧊"
+   ],
+   "resposta": "Titanic",
+   "opcoes": [
+    "Avatar",
+    "Titanic",
+    "Gladiador"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Categoria Filmes. Navio, gelo. A, Avatar. B, Titanic. C, Gladiador.",
+   "pergunta_fala": "Categoria Filmes. Navio, gelo."
+  },
+  {
+   "categoria": "Filmes",
+   "emojis": [
+    "🐠",
+    "🔍"
+   ],
+   "resposta": "Procurando Nemo",
+   "opcoes": [
+    "Moana",
+    "Shrek",
+    "Procurando Nemo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Categoria Filmes. Peixe, lupa. A, Moana. B, Shrek. C, Procurando Nemo.",
+   "pergunta_fala": "Categoria Filmes. Peixe, lupa."
+  },
+  {
+   "categoria": "Filmes",
+   "emojis": [
+    "🎈",
+    "🏠",
+    "👴"
+   ],
+   "resposta": "Up",
+   "opcoes": [
+    "Up",
+    "Coco",
+    "Valente"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Categoria Filmes. Balões, casa, velho. A, Up. B, Coco. C, Valente.",
+   "pergunta_fala": "Categoria Filmes. Balões, casa, velho."
+  },
+  {
+   "categoria": "Filmes",
+   "emojis": [
+    "🧙‍♂️",
+    "⚡",
+    "👓"
+   ],
+   "resposta": "Harry Potter",
+   "opcoes": [
+    "Matrix",
+    "Harry Potter",
+    "Merlin"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Categoria Filmes. Mago, raio, óculos. A, Matrix. B, Harry Potter. C, Merlin.",
+   "pergunta_fala": "Categoria Filmes. Mago, raio, óculos."
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "Será que você acertaria tudo sem pensar duas vezes?",
+ "conclusao_texto": "SERÁ QUE SIM?",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Filmes",
+  "descricao": "Quiz de Filmes em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#filmes"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_105.png"
+ }
+}

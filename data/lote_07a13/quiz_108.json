@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_108",
+ "tipo": "multipla",
+ "titulo": "Pegadinha na 1ª: Quiz de Corpo Humano",
+ "tema": "Corpo Humano",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>corpo humano</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de corpo humano engana muita gente. Você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o osso mais longo do corpo?",
+   "opcoes": [
+    "Tíbia",
+    "Fêmur",
+    "Úmero"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o osso mais longo do corpo? A, Tíbia. B, Fêmur. C, Úmero.",
+   "pergunta_fala": "Qual é o osso mais longo do corpo?"
+  },
+  {
+   "pergunta": "Quantos ossos tem um adulto?",
+   "opcoes": [
+    "212",
+    "198",
+    "206"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quantos ossos tem um adulto? A, 212. B, 198. C, 206.",
+   "pergunta_fala": "Quantos ossos tem um adulto?"
+  },
+  {
+   "pergunta": "Qual órgão produz a insulina?",
+   "opcoes": [
+    "Pâncreas",
+    "Fígado",
+    "Rim"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual órgão produz a insulina? A, Pâncreas. B, Fígado. C, Rim.",
+   "pergunta_fala": "Qual órgão produz a insulina?"
+  },
+  {
+   "pergunta": "Qual vitamina o corpo produz com o sol?",
+   "opcoes": [
+    "Vitamina C",
+    "Vitamina D",
+    "Vitamina A"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual vitamina o corpo produz com o sol? A, Vitamina C. B, Vitamina D. C, Vitamina A.",
+   "pergunta_fala": "Qual vitamina o corpo produz com o sol?"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de corpo humano: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Corpo Humano",
+  "descricao": "Quiz de Corpo Humano em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#corpohumano"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_108.png"
+ }
+}

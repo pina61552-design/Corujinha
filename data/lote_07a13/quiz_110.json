@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_110",
+ "tipo": "multipla",
+ "titulo": "Será que erra?: Quiz de Química",
+ "tema": "Química",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>química</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em química. Vamos ver se você é mesmo?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o símbolo químico do ouro?",
+   "opcoes": [
+    "Au",
+    "Ag",
+    "Go"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o símbolo químico do ouro? A, Au. B, Ag. C, Go.",
+   "pergunta_fala": "Qual é o símbolo químico do ouro?"
+  },
+  {
+   "pergunta": "Qual gás as plantas absorvem na fotossíntese?",
+   "opcoes": [
+    "Oxigênio",
+    "Gás carbônico",
+    "Nitrogênio"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual gás as plantas absorvem na fotossíntese? A, Oxigênio. B, Gás carbônico. C, Nitrogênio.",
+   "pergunta_fala": "Qual gás as plantas absorvem na fotossíntese?"
+  },
+  {
+   "pergunta": "Qual é o elemento mais leve?",
+   "opcoes": [
+    "Hélio",
+    "Lítio",
+    "Hidrogênio"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o elemento mais leve? A, Hélio. B, Lítio. C, Hidrogênio.",
+   "pergunta_fala": "Qual é o elemento mais leve?"
+  },
+  {
+   "pergunta": "Qual é o pH da água pura?",
+   "opcoes": [
+    "7",
+    "5",
+    "9"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o pH da água pura? A, 7. B, 5. C, 9.",
+   "pergunta_fala": "Qual é o pH da água pura?"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Química",
+  "descricao": "Quiz de Química em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#química"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_110.png"
+ }
+}

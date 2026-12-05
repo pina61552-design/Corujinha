@@ -1,0 +1,94 @@
+{
+ "video_id": "quiz_107",
+ "tipo": "relampago",
+ "titulo": "Aposto que você erra: Quiz de Esportes",
+ "tema": "Esportes",
+ "modelo": 14,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "rapida-120bpm",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de esportes. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de esportes. Prove que estou errado!",
+ "total_perguntas": 4,
+ "voz_velocidade": 1.2,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Quantos anéis tem a bandeira olímpica?",
+   "opcoes": [
+    "Cinco",
+    "Seis"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantos anéis tem a bandeira olímpica? A, Cinco, ou B, Seis?",
+   "pergunta_fala": "Quantos anéis tem a bandeira olímpica?"
+  },
+  {
+   "pergunta": "Onde foi a Copa do Mundo de 2014?",
+   "opcoes": [
+    "Alemanha",
+    "Brasil"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Onde foi a Copa do Mundo de 2014? A, Alemanha, ou B, Brasil?",
+   "pergunta_fala": "Onde foi a Copa do Mundo de 2014?"
+  },
+  {
+   "pergunta": "Quantos jogadores tem um time de vôlei em quadra?",
+   "opcoes": [
+    "Seis",
+    "Cinco"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantos jogadores tem um time de vôlei em quadra? A, Seis, ou B, Cinco?",
+   "pergunta_fala": "Quantos jogadores tem um time de vôlei em quadra?"
+  },
+  {
+   "pergunta": "Quanto vale a cesta de longa distância no basquete?",
+   "opcoes": [
+    "Dois pontos",
+    "Três pontos"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quanto vale a cesta de longa distância no basquete? A, Dois pontos, ou B, Três pontos?",
+   "pergunta_fala": "Quanto vale a cesta de longa distância no basquete?"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Esportes",
+  "descricao": "Quiz de Esportes em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#esportes"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_107.png"
+ }
+}

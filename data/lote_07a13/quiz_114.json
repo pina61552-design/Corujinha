@@ -1,0 +1,117 @@
+{
+ "video_id": "quiz_114",
+ "tipo": "emojis",
+ "titulo": "5 segundos. sem erros.: Quiz de Países",
+ "tema": "Países",
+ "modelo": 8,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "categoria": "Países",
+   "emojis": [
+    "🗼",
+    "🥖"
+   ],
+   "resposta": "França",
+   "opcoes": [
+    "Bélgica",
+    "França",
+    "Suíça"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Categoria Países. Torre, pão. A, Bélgica. B, França. C, Suíça.",
+   "pergunta_fala": "Categoria Países. Torre, pão."
+  },
+  {
+   "categoria": "Países",
+   "emojis": [
+    "🍕",
+    "🏛️"
+   ],
+   "resposta": "Itália",
+   "opcoes": [
+    "Grécia",
+    "Espanha",
+    "Itália"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Categoria Países. Pizza, templo. A, Grécia. B, Espanha. C, Itália.",
+   "pergunta_fala": "Categoria Países. Pizza, templo."
+  },
+  {
+   "categoria": "Países",
+   "emojis": [
+    "🦘",
+    "🏖️"
+   ],
+   "resposta": "Austrália",
+   "opcoes": [
+    "Austrália",
+    "Nova Zelândia",
+    "África do Sul"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Categoria Países. Canguru, praia. A, Austrália. B, Nova Zelândia. C, África do Sul.",
+   "pergunta_fala": "Categoria Países. Canguru, praia."
+  },
+  {
+   "categoria": "Países",
+   "emojis": [
+    "🐼",
+    "🏯"
+   ],
+   "resposta": "China",
+   "opcoes": [
+    "Japão",
+    "China",
+    "Coreia"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Categoria Países. Panda, castelo. A, Japão. B, China. C, Coreia.",
+   "pergunta_fala": "Categoria Países. Panda, castelo."
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Até as corujas erram, só que elas fazem isso de noite.",
+ "conclusao_texto": "ATÉ AS CORUJAS ERRAM",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Países",
+  "descricao": "Quiz de Países em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#países"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_114.png"
+ }
+}

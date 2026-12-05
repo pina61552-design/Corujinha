@@ -1,0 +1,106 @@
+{
+ "video_id": "quiz_152",
+ "tipo": "niveis",
+ "titulo": "5 segundos. sem erros.: Quiz de Matemática",
+ "tema": "Matemática",
+ "modelo": 3,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Quanto é doze vezes doze?",
+   "opcoes": [
+    "124",
+    "164",
+    "144"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível um. Quanto é doze vezes doze? A, 124. B, 164. C, 144.",
+   "pergunta_fala": "Nível um. Quanto é doze vezes doze?",
+   "nivel": 1,
+   "nome_nivel": "Fácil"
+  },
+  {
+   "pergunta": "Qual é a raiz quadrada de 169?",
+   "opcoes": [
+    "13",
+    "14",
+    "12"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível dois. Qual é a raiz quadrada de 169? A, 13. B, 14. C, 12.",
+   "pergunta_fala": "Nível dois. Qual é a raiz quadrada de 169?",
+   "nivel": 2,
+   "nome_nivel": "Médio"
+  },
+  {
+   "pergunta": "Qual é o próximo número primo depois de 23?",
+   "opcoes": [
+    "27",
+    "29",
+    "31"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível três. Qual é o próximo número primo depois de 23? A, 27. B, 29. C, 31.",
+   "pergunta_fala": "Nível três. Qual é o próximo número primo depois de 23?",
+   "nivel": 3,
+   "nome_nivel": "Difícil"
+  },
+  {
+   "pergunta": "Quanto é 15 por cento de 240?",
+   "opcoes": [
+    "32",
+    "40",
+    "36"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível quatro. Quanto é 15 por cento de 240? A, 32. B, 40. C, 36.",
+   "pergunta_fala": "Nível quatro. Quanto é 15 por cento de 240?",
+   "nivel": 4,
+   "nome_nivel": "Impossível"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Matemática #Shorts",
+  "descricao": "Quiz de Matemática em 1 minuto. Será que você acerta tudo? Novo quiz todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_152.png"
+ }
+}

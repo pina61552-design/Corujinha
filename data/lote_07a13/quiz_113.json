@@ -1,0 +1,109 @@
+{
+ "video_id": "quiz_113",
+ "tipo": "quem-sou-eu",
+ "titulo": "Pegadinha na 1ª: Quiz de Lugares do Mundo",
+ "tema": "Lugares do Mundo",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>lugares do mundo</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de lugares do mundo engana muita gente. Você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou a maior floresta tropical do planeta."
+   ],
+   "resposta": "Amazônia",
+   "opcoes": [
+    "Amazônia",
+    "Congo",
+    "Taiga"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a maior floresta tropical do planeta. A, Amazônia. B, Congo. C, Taiga.",
+   "pergunta_fala": "Quem sou eu? Sou a maior floresta tropical do planeta."
+  },
+  {
+   "pistas": [
+    "Sou o deserto mais árido e fico no Chile."
+   ],
+   "resposta": "Atacama",
+   "opcoes": [
+    "Saara",
+    "Atacama",
+    "Gobi"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o deserto mais árido e fico no Chile. A, Saara. B, Atacama. C, Gobi.",
+   "pergunta_fala": "Quem sou eu? Sou o deserto mais árido e fico no Chile."
+  },
+  {
+   "pistas": [
+    "Sou a cidade italiana construída sobre canais."
+   ],
+   "resposta": "Veneza",
+   "opcoes": [
+    "Florença",
+    "Roma",
+    "Veneza"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a cidade italiana construída sobre canais. A, Florença. B, Roma. C, Veneza.",
+   "pergunta_fala": "Quem sou eu? Sou a cidade italiana construída sobre canais."
+  },
+  {
+   "pistas": [
+    "Sou o rio mais longo da Europa."
+   ],
+   "resposta": "Volga",
+   "opcoes": [
+    "Volga",
+    "Danúbio",
+    "Reno"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o rio mais longo da Europa. A, Volga. B, Danúbio. C, Reno.",
+   "pergunta_fala": "Quem sou eu? Sou o rio mais longo da Europa."
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "Volte amanhã: o Corujinha já preparou outro desafio.",
+ "conclusao_texto": "AMANHÃ, OUTRO DESAFIO",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Lugares do Mundo",
+  "descricao": "Quiz de Lugares do Mundo em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#lugaresdomundo"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_113.png"
+ }
+}

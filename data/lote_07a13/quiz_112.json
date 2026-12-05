@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_112",
+ "tipo": "tematico",
+ "titulo": "Aposto que você erra: Quiz de Brasil",
+ "tema": "Brasil",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de brasil. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de brasil. Prove que estou errado!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior estado brasileiro em área?",
+   "opcoes": [
+    "Pará",
+    "Mato Grosso",
+    "Amazonas"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o maior estado brasileiro em área? A, Pará. B, Mato Grosso. C, Amazonas.",
+   "pergunta_fala": "Qual é o maior estado brasileiro em área?"
+  },
+  {
+   "pergunta": "Quem proclamou a independência do Brasil?",
+   "opcoes": [
+    "Dom Pedro I",
+    "Dom João VI",
+    "Deodoro"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem proclamou a independência do Brasil? A, Dom Pedro I. B, Dom João VI. C, Deodoro.",
+   "pergunta_fala": "Quem proclamou a independência do Brasil?"
+  },
+  {
+   "pergunta": "Qual é o ponto mais alto do Brasil?",
+   "opcoes": [
+    "Pico da Bandeira",
+    "Pico da Neblina",
+    "Monte Roraima"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o ponto mais alto do Brasil? A, Pico da Bandeira. B, Pico da Neblina. C, Monte Roraima.",
+   "pergunta_fala": "Qual é o ponto mais alto do Brasil?"
+  },
+  {
+   "pergunta": "Em que ano o Brasil virou república?",
+   "opcoes": [
+    "1822",
+    "1930",
+    "1889"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Em que ano o Brasil virou república? A, 1822. B, 1930. C, 1889.",
+   "pergunta_fala": "Em que ano o Brasil virou república?"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "E se a próxima pergunta fosse ainda mais difícil?",
+ "conclusao_texto": "E SE FOSSE MAIS DIFÍCIL?",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Brasil",
+  "descricao": "Quiz de Brasil em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#brasil"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_112.png"
+ }
+}

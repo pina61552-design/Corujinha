@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_109",
+ "tipo": "tematico",
+ "titulo": "5 segundos. sem erros.: Quiz de Tecnologia",
+ "tema": "Tecnologia",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Quem criou o sistema operacional Linux?",
+   "opcoes": [
+    "Bill Gates",
+    "Steve Jobs",
+    "Linus Torvalds"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem criou o sistema operacional Linux? A, Bill Gates. B, Steve Jobs. C, Linus Torvalds.",
+   "pergunta_fala": "Quem criou o sistema operacional Linux?"
+  },
+  {
+   "pergunta": "Qual linguagem foi criada por Guido van Rossum?",
+   "opcoes": [
+    "Python",
+    "Java",
+    "PHP"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual linguagem foi criada por Guido van Rossum? A, Python. B, Java. C, PHP.",
+   "pergunta_fala": "Qual linguagem foi criada por Guido van Rossum?"
+  },
+  {
+   "pergunta": "Em que ano o iPhone foi lançado?",
+   "opcoes": [
+    "2005",
+    "2007",
+    "2009"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em que ano o iPhone foi lançado? A, 2005. B, 2007. C, 2009.",
+   "pergunta_fala": "Em que ano o iPhone foi lançado?"
+  },
+  {
+   "pergunta": "Qual empresa criou o navegador Chrome?",
+   "opcoes": [
+    "Microsoft",
+    "Mozilla",
+    "Google"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual empresa criou o navegador Chrome? A, Microsoft. B, Mozilla. C, Google.",
+   "pergunta_fala": "Qual empresa criou o navegador Chrome?"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em tecnologia.",
+ "conclusao_texto": "ESPECIALISTA EM TECNOLOGIA",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Tecnologia",
+  "descricao": "Quiz de Tecnologia em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#tecnologia"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_109.png"
+ }
+}

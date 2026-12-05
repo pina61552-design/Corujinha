@@ -1,0 +1,110 @@
+{
+ "video_id": "quiz_130",
+ "tipo": "bandeiras",
+ "titulo": "Será que erra?: Quiz de Bandeiras",
+ "tema": "Bandeiras",
+ "modelo": 7,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>bandeiras</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em bandeiras. Vamos ver se você é mesmo?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "imagem": "assets/bandeiras/mc.png",
+   "pais": "Mônaco",
+   "capital": "Mônaco",
+   "curiosidade": "É quase igual à da Indonésia, mas mais comprida.",
+   "opcoes": [
+    "Mônaco",
+    "Indonésia",
+    "Polônia"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Mônaco. B, Indonésia. C, Polônia.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/eg.png",
+   "pais": "Egito",
+   "capital": "Cairo",
+   "curiosidade": "Tem uma águia dourada no centro.",
+   "opcoes": [
+    "Iraque",
+    "Egito",
+    "Síria"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Iraque. B, Egito. C, Síria.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/ci.png",
+   "pais": "Costa do Marfim",
+   "capital": "Yamoussoukro",
+   "curiosidade": "É a bandeira da Irlanda ao contrário.",
+   "opcoes": [
+    "Irlanda",
+    "Itália",
+    "Costa do Marfim"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Irlanda. B, Itália. C, Costa do Marfim.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/th.png",
+   "pais": "Tailândia",
+   "capital": "Bangkok",
+   "curiosidade": "A faixa azul do meio é o dobro das outras.",
+   "opcoes": [
+    "Tailândia",
+    "Costa Rica",
+    "Rússia"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Tailândia. B, Costa Rica. C, Rússia.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em bandeiras, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Bandeiras",
+  "descricao": "Quiz de Bandeiras em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#bandeiras"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_130.png"
+ }
+}

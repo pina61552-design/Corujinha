@@ -1,0 +1,109 @@
+{
+ "video_id": "quiz_106",
+ "tipo": "quem-sou-eu",
+ "titulo": "Você acerta tudo?: Quiz de Animais",
+ "tema": "Animais",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as 4 perguntas de <b>animais</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as 4 perguntas de animais. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pistas": [
+    "Tenho três corações e sangue azul."
+   ],
+   "resposta": "Polvo",
+   "opcoes": [
+    "Lula",
+    "Água-viva",
+    "Polvo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Tenho três corações e sangue azul. A, Lula. B, Água-viva. C, Polvo.",
+   "pergunta_fala": "Quem sou eu? Tenho três corações e sangue azul."
+  },
+  {
+   "pistas": [
+    "Sou o único mamífero que voa de verdade."
+   ],
+   "resposta": "Morcego",
+   "opcoes": [
+    "Morcego",
+    "Esquilo voador",
+    "Colugo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o único mamífero que voa de verdade. A, Morcego. B, Esquilo voador. C, Colugo.",
+   "pergunta_fala": "Quem sou eu? Sou o único mamífero que voa de verdade."
+  },
+  {
+   "pistas": [
+    "Durmo vinte horas por dia e só como eucalipto."
+   ],
+   "resposta": "Coala",
+   "opcoes": [
+    "Panda",
+    "Coala",
+    "Preguiça"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Durmo vinte horas por dia e só como eucalipto. A, Panda. B, Coala. C, Preguiça.",
+   "pergunta_fala": "Quem sou eu? Durmo vinte horas por dia e só como eucalipto."
+  },
+  {
+   "pistas": [
+    "Sou a ave mais rápida em mergulho."
+   ],
+   "resposta": "Falcão-peregrino",
+   "opcoes": [
+    "Águia-real",
+    "Albatroz",
+    "Falcão-peregrino"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a ave mais rápida em mergulho. A, Águia-real. B, Albatroz. C, Falcão-peregrino.",
+   "pergunta_fala": "Quem sou eu? Sou a ave mais rápida em mergulho."
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "No próximo quiz tem um tema novo que vai surpreender você.",
+ "conclusao_texto": "EM BREVE: NOVO QUIZ",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Animais",
+  "descricao": "Quiz de Animais em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#animais"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_106.png"
+ }
+}

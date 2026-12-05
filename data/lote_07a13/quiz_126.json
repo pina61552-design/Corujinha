@@ -1,0 +1,110 @@
+{
+ "video_id": "quiz_126",
+ "tipo": "quem-sou-eu",
+ "titulo": "Você acerta tudo?: Quiz de Cientistas",
+ "tema": "Cientistas",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as 4 perguntas de <b>cientistas</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as 4 perguntas de cientistas. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pistas": [
+    "Descobri a lei da gravitação universal."
+   ],
+   "resposta": "Newton",
+   "opcoes": [
+    "Galileu",
+    "Kepler",
+    "Newton"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Descobri a lei da gravitação universal. A, Galileu. B, Kepler. C, Newton.",
+   "pergunta_fala": "Quem sou eu? Descobri a lei da gravitação universal."
+  },
+  {
+   "pistas": [
+    "Sou a única pessoa com Nobel em duas ciências diferentes."
+   ],
+   "resposta": "Marie Curie",
+   "opcoes": [
+    "Marie Curie",
+    "Einstein",
+    "Pasteur"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a única pessoa com Nobel em duas ciências diferentes. A, Marie Curie. B, Einstein. C, Pasteur.",
+   "pergunta_fala": "Quem sou eu? Sou a única pessoa com Nobel em duas ciências diferentes."
+  },
+  {
+   "pistas": [
+    "Propus a evolução pela seleção natural."
+   ],
+   "resposta": "Darwin",
+   "opcoes": [
+    "Mendel",
+    "Darwin",
+    "Lamarck"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Propus a evolução pela seleção natural. A, Mendel. B, Darwin. C, Lamarck.",
+   "pergunta_fala": "Quem sou eu? Propus a evolução pela seleção natural."
+  },
+  {
+   "pistas": [
+    "Aperfeiçoei e comercializei a lâmpada incandescente."
+   ],
+   "resposta": "Edison",
+   "opcoes": [
+    "Tesla",
+    "Graham Bell",
+    "Edison"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Aperfeiçoei e comercializei a lâmpada incandescente. A, Tesla. B, Graham Bell. C, Edison.",
+   "pergunta_fala": "Quem sou eu? Aperfeiçoei e comercializei a lâmpada incandescente."
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Cientistas",
+  "descricao": "Quiz de Cientistas em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#cientistas"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_126.png"
+ }
+}

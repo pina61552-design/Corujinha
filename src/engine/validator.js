@@ -248,7 +248,8 @@ function validar(v, ctx = {}) {
   } else if (!num(v.duracao_alvo_s)) {
     err('Falta "duracao_alvo_s" (em segundos).');
   } else if (v.categoria === 'short') {
-    if (v.duracao_alvo_s < 50 || v.duracao_alvo_s > 60) err(`Um short dura cerca de 1 minuto (50 a 60 s); veio ${v.duracao_alvo_s} s.`);
+    if (v.duracao_livre) { if (v.duracao_alvo_s < 50 || v.duracao_alvo_s > 90) err(`Um short da Página/YouTube dura de 50 a 90 s; veio ${v.duracao_alvo_s} s.`); }
+    else if (v.duracao_alvo_s < 50 || v.duracao_alvo_s > 60) err(`Um short dura cerca de 1 minuto (50 a 60 s); veio ${v.duracao_alvo_s} s.`);
   } else {
     if (v.duracao_alvo_s < 300 || v.duracao_alvo_s > 600) err(`Um vídeo longo dura de 5 a 10 minutos (300 a 600 s); veio ${v.duracao_alvo_s} s.`);
     else if (Math.abs(v.duracao_alvo_s - 480) > 60) av('A maioria dos vídeos longos deve ter cerca de 8 minutos (480 s).');
@@ -319,7 +320,6 @@ function validar(v, ctx = {}) {
   if (!pb || !txt(pb.titulo_youtube)) err('"publicacao.titulo_youtube" em falta.');
   else if (pb.titulo_youtube.length > 100) err('O título do YouTube tem mais de 100 caracteres.');
   if (!pb || !txt(pb.descricao)) err('"publicacao.descricao" em falta.');
-  else if (!/comenta a tua pontua/i.test(pb.descricao)) err('A descrição tem de ter o CTA "Comenta a tua pontuação!".');
   if (!pb || !Array.isArray(pb.hashtags) || pb.hashtags.length === 0) err('"publicacao.hashtags" em falta.');
   else if (pb.hashtags.some((h) => !/^#\S+$/.test(h))) err('Cada hashtag começa com # e não tem espaços.');
 

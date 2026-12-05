@@ -1,0 +1,95 @@
+{
+ "video_id": "quiz_127",
+ "tipo": "relampago",
+ "titulo": "Aposto que você erra: Quiz de Brasil",
+ "tema": "Brasil",
+ "modelo": 14,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "rapida-120bpm",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de brasil. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de brasil. Prove que estou errado!",
+ "total_perguntas": 4,
+ "voz_velocidade": 1.2,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Brasília"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Brasil? A, Rio de Janeiro, ou B, Brasília?",
+   "pergunta_fala": "Qual é a capital do Brasil?"
+  },
+  {
+   "pergunta": "Qual é o maior bioma brasileiro?",
+   "opcoes": [
+    "Amazônia",
+    "Cerrado"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior bioma brasileiro? A, Amazônia, ou B, Cerrado?",
+   "pergunta_fala": "Qual é o maior bioma brasileiro?"
+  },
+  {
+   "pergunta": "Qual cidade é chamada de Cidade Maravilhosa?",
+   "opcoes": [
+    "Salvador",
+    "Rio de Janeiro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual cidade é chamada de Cidade Maravilhosa? A, Salvador, ou B, Rio de Janeiro?",
+   "pergunta_fala": "Qual cidade é chamada de Cidade Maravilhosa?"
+  },
+  {
+   "pergunta": "Em que região fica o Pantanal?",
+   "opcoes": [
+    "Centro-Oeste",
+    "Nordeste"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Em que região fica o Pantanal? A, Centro-Oeste, ou B, Nordeste?",
+   "pergunta_fala": "Em que região fica o Pantanal?"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de brasil: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Brasil",
+  "descricao": "Quiz de Brasil em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#brasil"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_127.png"
+ }
+}

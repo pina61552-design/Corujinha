@@ -1,0 +1,106 @@
+{
+ "video_id": "quiz_123",
+ "tipo": "niveis",
+ "titulo": "Pegadinha na 1ª: Quiz de Ciência",
+ "tema": "Ciência",
+ "modelo": 3,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>ciência</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de ciência engana muita gente. Você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o planeta mais próximo do Sol?",
+   "opcoes": [
+    "Vênus",
+    "Marte",
+    "Mercúrio"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível um. Qual é o planeta mais próximo do Sol? A, Vênus. B, Marte. C, Mercúrio.",
+   "pergunta_fala": "Nível um. Qual é o planeta mais próximo do Sol?",
+   "nivel": 1,
+   "nome_nivel": "Fácil"
+  },
+  {
+   "pergunta": "Qual gás compõe a maior parte da atmosfera?",
+   "opcoes": [
+    "Nitrogênio",
+    "Oxigênio",
+    "Hélio"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível dois. Qual gás compõe a maior parte da atmosfera? A, Nitrogênio. B, Oxigênio. C, Hélio.",
+   "pergunta_fala": "Nível dois. Qual gás compõe a maior parte da atmosfera?",
+   "nivel": 2,
+   "nome_nivel": "Médio"
+  },
+  {
+   "pergunta": "Qual é o menor osso do corpo humano?",
+   "opcoes": [
+    "Martelo",
+    "Estribo",
+    "Rádio"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível três. Qual é o menor osso do corpo humano? A, Martelo. B, Estribo. C, Rádio.",
+   "pergunta_fala": "Nível três. Qual é o menor osso do corpo humano?",
+   "nivel": 3,
+   "nome_nivel": "Difícil"
+  },
+  {
+   "pergunta": "Qual é a unidade de capacitância elétrica?",
+   "opcoes": [
+    "Henry",
+    "Tesla",
+    "Farad"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível quatro. Qual é a unidade de capacitância elétrica? A, Henry. B, Tesla. C, Farad.",
+   "pergunta_fala": "Nível quatro. Qual é a unidade de capacitância elétrica?",
+   "nivel": 4,
+   "nome_nivel": "Impossível"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Resumindo: hoje de ciência você viu respostas que costumam surpreender.",
+ "conclusao_texto": "RESUMINDO",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Ciência",
+  "descricao": "Quiz de Ciência em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#ciência"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_123.png"
+ }
+}

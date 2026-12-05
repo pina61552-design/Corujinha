@@ -1,0 +1,95 @@
+{
+ "video_id": "quiz_147",
+ "tipo": "relampago",
+ "titulo": "5 segundos. sem erros.: Quiz de Brasil",
+ "tema": "Brasil",
+ "modelo": 14,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "rapida-120bpm",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "voz_velocidade": 1.2,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Brasília"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Brasil? A, Rio de Janeiro, ou B, Brasília?",
+   "pergunta_fala": "Qual é a capital do Brasil?"
+  },
+  {
+   "pergunta": "Qual é o maior bioma brasileiro?",
+   "opcoes": [
+    "Amazônia",
+    "Cerrado"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior bioma brasileiro? A, Amazônia, ou B, Cerrado?",
+   "pergunta_fala": "Qual é o maior bioma brasileiro?"
+  },
+  {
+   "pergunta": "Qual cidade é chamada de Cidade Maravilhosa?",
+   "opcoes": [
+    "Salvador",
+    "Rio de Janeiro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual cidade é chamada de Cidade Maravilhosa? A, Salvador, ou B, Rio de Janeiro?",
+   "pergunta_fala": "Qual cidade é chamada de Cidade Maravilhosa?"
+  },
+  {
+   "pergunta": "Em que região fica o Pantanal?",
+   "opcoes": [
+    "Centro-Oeste",
+    "Nordeste"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Em que região fica o Pantanal? A, Centro-Oeste, ou B, Nordeste?",
+   "pergunta_fala": "Em que região fica o Pantanal?"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Brasil #Shorts",
+  "descricao": "Quiz de Brasil em 1 minuto. Será que você acerta tudo? Novo quiz todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_147.png"
+ }
+}

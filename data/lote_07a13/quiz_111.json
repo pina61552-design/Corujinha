@@ -1,0 +1,105 @@
+{
+ "video_id": "quiz_111",
+ "tipo": "niveis",
+ "titulo": "Você acerta tudo?: Quiz de Física",
+ "tema": "Física",
+ "modelo": 3,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as 4 perguntas de <b>física</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as 4 perguntas de física. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a unidade de medida da força?",
+   "opcoes": [
+    "Joule",
+    "Newton",
+    "Watt"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível um. Qual é a unidade de medida da força? A, Joule. B, Newton. C, Watt.",
+   "pergunta_fala": "Nível um. Qual é a unidade de medida da força?",
+   "nivel": 1,
+   "nome_nivel": "Fácil"
+  },
+  {
+   "pergunta": "Qual cor tem maior comprimento de onda?",
+   "opcoes": [
+    "Azul",
+    "Verde",
+    "Vermelho"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível dois. Qual cor tem maior comprimento de onda? A, Azul. B, Verde. C, Vermelho.",
+   "pergunta_fala": "Nível dois. Qual cor tem maior comprimento de onda?",
+   "nivel": 2,
+   "nome_nivel": "Médio"
+  },
+  {
+   "pergunta": "Quem descobriu a radioatividade?",
+   "opcoes": [
+    "Becquerel",
+    "Curie",
+    "Rutherford"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível três. Quem descobriu a radioatividade? A, Becquerel. B, Curie. C, Rutherford.",
+   "pergunta_fala": "Nível três. Quem descobriu a radioatividade?",
+   "nivel": 3,
+   "nome_nivel": "Difícil"
+  },
+  {
+   "pergunta": "Qual partícula transmite a força eletromagnética?",
+   "opcoes": [
+    "Glúon",
+    "Fóton",
+    "Gráviton"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível quatro. Qual partícula transmite a força eletromagnética? A, Glúon. B, Fóton. C, Gráviton.",
+   "pergunta_fala": "Nível quatro. Qual partícula transmite a força eletromagnética?",
+   "nivel": 4,
+   "nome_nivel": "Impossível"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em física, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Física",
+  "descricao": "Quiz de Física em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#física"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_111.png"
+ }
+}

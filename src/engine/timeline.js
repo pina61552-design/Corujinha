@@ -72,7 +72,7 @@ function construir(v, opts = {}) {
   add('final', FINAL);
 
   const duracao_ms = Math.round(t);
-  const [min, max] = CATEGORIAS[v.categoria] || [0, 1e9];
+  const [min, max] = v.duracao_livre ? [50, 90] : (CATEGORIAS[v.categoria] || [0, 1e9]);
   const seg = duracao_ms / 1000;
   if (seg < min) {
     const porPergunta = (duracao_ms - ABERT - FINAL) / v.conteudo.length / 1000;

@@ -1,0 +1,118 @@
+{
+ "video_id": "quiz_125",
+ "tipo": "emojis",
+ "titulo": "Será que erra?: Quiz de Comidas do Brasil",
+ "tema": "Comidas do Brasil",
+ "modelo": 8,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>comidas do brasil</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em comidas do brasil. Vamos ver se você é mesmo?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "categoria": "Comidas brasileiras",
+   "emojis": [
+    "🫘",
+    "🍖"
+   ],
+   "resposta": "Feijoada",
+   "opcoes": [
+    "Moqueca",
+    "Feijoada",
+    "Acarajé"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Categoria Comidas brasileiras. Feijão, carne. A, Moqueca. B, Feijoada. C, Acarajé.",
+   "pergunta_fala": "Categoria Comidas brasileiras. Feijão, carne."
+  },
+  {
+   "categoria": "Comidas brasileiras",
+   "emojis": [
+    "🥥",
+    "🐟"
+   ],
+   "resposta": "Moqueca",
+   "opcoes": [
+    "Feijoada",
+    "Vatapá",
+    "Moqueca"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Categoria Comidas brasileiras. Coco, peixe. A, Feijoada. B, Vatapá. C, Moqueca.",
+   "pergunta_fala": "Categoria Comidas brasileiras. Coco, peixe."
+  },
+  {
+   "categoria": "Comidas brasileiras",
+   "emojis": [
+    "🧀",
+    "🍞"
+   ],
+   "resposta": "Pão de queijo",
+   "opcoes": [
+    "Pão de queijo",
+    "Coxinha",
+    "Tapioca"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Categoria Comidas brasileiras. Queijo, pão. A, Pão de queijo. B, Coxinha. C, Tapioca.",
+   "pergunta_fala": "Categoria Comidas brasileiras. Queijo, pão."
+  },
+  {
+   "categoria": "Comidas brasileiras",
+   "emojis": [
+    "🍫",
+    "🥛"
+   ],
+   "resposta": "Brigadeiro",
+   "opcoes": [
+    "Beijinho",
+    "Brigadeiro",
+    "Cocada"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Categoria Comidas brasileiras. Chocolate, leite condensado. A, Beijinho. B, Brigadeiro. C, Cocada.",
+   "pergunta_fala": "Categoria Comidas brasileiras. Chocolate, leite condensado."
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "No próximo quiz tem um tema novo que vai surpreender você.",
+ "conclusao_texto": "EM BREVE: NOVO QUIZ",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Comidas do Brasil",
+  "descricao": "Quiz de Comidas do Brasil em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#comidasdobrasil"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_125.png"
+ }
+}

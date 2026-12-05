@@ -1,0 +1,98 @@
+{
+ "video_id": "quiz_144",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo?: Quiz de Animais",
+ "tema": "Animais",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as 4 perguntas de <b>animais</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as 4 perguntas de animais. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior animal do planeta?",
+   "opcoes": [
+    "Baleia-azul",
+    "Elefante",
+    "Tubarão-baleia"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior animal do planeta? A, Baleia-azul. B, Elefante. C, Tubarão-baleia.",
+   "pergunta_fala": "Qual é o maior animal do planeta?"
+  },
+  {
+   "pergunta": "Quantos corações tem um polvo?",
+   "opcoes": [
+    "Dois",
+    "Três",
+    "Quatro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos corações tem um polvo? A, Dois. B, Três. C, Quatro.",
+   "pergunta_fala": "Quantos corações tem um polvo?"
+  },
+  {
+   "pergunta": "Qual é o mamífero terrestre mais rápido?",
+   "opcoes": [
+    "Leão",
+    "Antílope",
+    "Guepardo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o mamífero terrestre mais rápido? A, Leão. B, Antílope. C, Guepardo.",
+   "pergunta_fala": "Qual é o mamífero terrestre mais rápido?"
+  },
+  {
+   "pergunta": "Qual ave não voa e vive na Antártida?",
+   "opcoes": [
+    "Pinguim",
+    "Avestruz",
+    "Quivi"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual ave não voa e vive na Antártida? A, Pinguim. B, Avestruz. C, Quivi.",
+   "pergunta_fala": "Qual ave não voa e vive na Antártida?"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Animais #Shorts",
+  "descricao": "Quiz de Animais em 1 minuto. Será que você acerta tudo? Novo quiz todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_144.png"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "video_id": "quiz_102",
+ "tipo": "niveis",
+ "titulo": "Aposto que você erra: Quiz de História",
+ "tema": "História",
+ "modelo": 3,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de história. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de história. Prove que estou errado!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Quem chegou ao Brasil em 1500?",
+   "opcoes": [
+    "Colombo",
+    "Cabral",
+    "Vasco da Gama"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível um. Quem chegou ao Brasil em 1500? A, Colombo. B, Cabral. C, Vasco da Gama.",
+   "pergunta_fala": "Nível um. Quem chegou ao Brasil em 1500?",
+   "nivel": 1,
+   "nome_nivel": "Fácil"
+  },
+  {
+   "pergunta": "Em que ano caiu o Muro de Berlim?",
+   "opcoes": [
+    "1991",
+    "1985",
+    "1989"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível dois. Em que ano caiu o Muro de Berlim? A, 1991. B, 1985. C, 1989.",
+   "pergunta_fala": "Nível dois. Em que ano caiu o Muro de Berlim?",
+   "nivel": 2,
+   "nome_nivel": "Médio"
+  },
+  {
+   "pergunta": "Qual povo foi liderado por Átila?",
+   "opcoes": [
+    "Hunos",
+    "Mongóis",
+    "Otomanos"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível três. Qual povo foi liderado por Átila? A, Hunos. B, Mongóis. C, Otomanos.",
+   "pergunta_fala": "Nível três. Qual povo foi liderado por Átila?",
+   "nivel": 3,
+   "nome_nivel": "Difícil"
+  },
+  {
+   "pergunta": "Qual faraó ergueu a Grande Pirâmide?",
+   "opcoes": [
+    "Quéfren",
+    "Quéops",
+    "Miquerinos"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível quatro. Qual faraó ergueu a Grande Pirâmide? A, Quéfren. B, Quéops. C, Miquerinos.",
+   "pergunta_fala": "Nível quatro. Qual faraó ergueu a Grande Pirâmide?",
+   "nivel": 4,
+   "nome_nivel": "Impossível"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Mandou bem! O Corujinha está orgulhoso de você.",
+ "conclusao_texto": "MANDOU BEM!",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de História",
+  "descricao": "Quiz de História em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#história"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_102.png"
+ }
+}

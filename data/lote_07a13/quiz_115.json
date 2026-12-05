@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_115",
+ "tipo": "multipla",
+ "titulo": "Será que erra?: Quiz de Cultura Geral",
+ "tema": "Cultura Geral",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>cultura geral</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em cultura geral. Vamos ver se você é mesmo?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Quantos continentes existem no modelo mais usado?",
+   "opcoes": [
+    "Seis",
+    "Cinco",
+    "Sete"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quantos continentes existem no modelo mais usado? A, Seis. B, Cinco. C, Sete.",
+   "pergunta_fala": "Quantos continentes existem no modelo mais usado?"
+  },
+  {
+   "pergunta": "Qual é o maior planeta do sistema solar?",
+   "opcoes": [
+    "Júpiter",
+    "Saturno",
+    "Netuno"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior planeta do sistema solar? A, Júpiter. B, Saturno. C, Netuno.",
+   "pergunta_fala": "Qual é o maior planeta do sistema solar?"
+  },
+  {
+   "pergunta": "Quem pintou a Mona Lisa?",
+   "opcoes": [
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Rafael"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem pintou a Mona Lisa? A, Michelangelo. B, Leonardo da Vinci. C, Rafael.",
+   "pergunta_fala": "Quem pintou a Mona Lisa?"
+  },
+  {
+   "pergunta": "Qual idioma tem mais falantes nativos?",
+   "opcoes": [
+    "Inglês",
+    "Espanhol",
+    "Mandarim"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual idioma tem mais falantes nativos? A, Inglês. B, Espanhol. C, Mandarim.",
+   "pergunta_fala": "Qual idioma tem mais falantes nativos?"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Curiosidade final: quem acerta isso já sabe mais do que muita gente em cultura geral.",
+ "conclusao_texto": "CURIOSIDADE FINAL",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Cultura Geral",
+  "descricao": "Quiz de Cultura Geral em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#culturageral"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_115.png"
+ }
+}

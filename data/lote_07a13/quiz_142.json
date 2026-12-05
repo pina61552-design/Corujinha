@@ -1,0 +1,98 @@
+{
+ "video_id": "quiz_142",
+ "tipo": "tematico",
+ "titulo": "5 segundos. sem erros.: Quiz de Egito Antigo",
+ "tema": "Egito Antigo",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Como se chamava a escrita dos antigos egípcios?",
+   "opcoes": [
+    "Cuneiforme",
+    "Hieróglifos",
+    "Runas"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Como se chamava a escrita dos antigos egípcios? A, Cuneiforme. B, Hieróglifos. C, Runas.",
+   "pergunta_fala": "Como se chamava a escrita dos antigos egípcios?"
+  },
+  {
+   "pergunta": "Qual rio sustentava a civilização egípcia?",
+   "opcoes": [
+    "Tigre",
+    "Eufrates",
+    "Nilo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual rio sustentava a civilização egípcia? A, Tigre. B, Eufrates. C, Nilo.",
+   "pergunta_fala": "Qual rio sustentava a civilização egípcia?"
+  },
+  {
+   "pergunta": "Qual faraó tinha uma máscara de ouro famosa?",
+   "opcoes": [
+    "Tutancâmon",
+    "Ramsés II",
+    "Quéops"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual faraó tinha uma máscara de ouro famosa? A, Tutancâmon. B, Ramsés II. C, Quéops.",
+   "pergunta_fala": "Qual faraó tinha uma máscara de ouro famosa?"
+  },
+  {
+   "pergunta": "Qual pedra ajudou a decifrar os hieróglifos?",
+   "opcoes": [
+    "Pedra Negra",
+    "Pedra de Roseta",
+    "Pedra do Sol"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual pedra ajudou a decifrar os hieróglifos? A, Pedra Negra. B, Pedra de Roseta. C, Pedra do Sol.",
+   "pergunta_fala": "Qual pedra ajudou a decifrar os hieróglifos?"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Egito Antigo #Shorts",
+  "descricao": "Quiz de Egito Antigo em 1 minuto. Será que você acerta tudo? Novo quiz todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_142.png"
+ }
+}

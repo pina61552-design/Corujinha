@@ -1,0 +1,98 @@
+{
+ "video_id": "quiz_151",
+ "tipo": "tematico",
+ "titulo": "Pegadinha na 1ª: Quiz de Literatura Brasileira",
+ "tema": "Literatura Brasileira",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>literatura brasileira</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de literatura brasileira engana muita gente. Você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Quem escreveu Dom Casmurro?",
+   "opcoes": [
+    "José de Alencar",
+    "Machado de Assis",
+    "Lima Barreto"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem escreveu Dom Casmurro? A, José de Alencar. B, Machado de Assis. C, Lima Barreto.",
+   "pergunta_fala": "Quem escreveu Dom Casmurro?"
+  },
+  {
+   "pergunta": "Quem escreveu A Hora da Estrela?",
+   "opcoes": [
+    "Cecília Meireles",
+    "Rachel de Queiroz",
+    "Clarice Lispector"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem escreveu A Hora da Estrela? A, Cecília Meireles. B, Rachel de Queiroz. C, Clarice Lispector.",
+   "pergunta_fala": "Quem escreveu A Hora da Estrela?"
+  },
+  {
+   "pergunta": "Qual livro de Guimarães Rosa é um clássico do sertão?",
+   "opcoes": [
+    "Grande Sertão: Veredas",
+    "Vidas Secas",
+    "O Quinze"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual livro de Guimarães Rosa é um clássico do sertão? A, Grande Sertão: Veredas. B, Vidas Secas. C, O Quinze.",
+   "pergunta_fala": "Qual livro de Guimarães Rosa é um clássico do sertão?"
+  },
+  {
+   "pergunta": "Quem escreveu O Cortiço?",
+   "opcoes": [
+    "Raul Pompeia",
+    "Aluísio Azevedo",
+    "Lima Barreto"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem escreveu O Cortiço? A, Raul Pompeia. B, Aluísio Azevedo. C, Lima Barreto.",
+   "pergunta_fala": "Quem escreveu O Cortiço?"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Literatura Brasileira #Shorts",
+  "descricao": "Quiz de Literatura Brasileira em 1 minuto. Será que você acerta tudo? Novo quiz todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_151.png"
+ }
+}

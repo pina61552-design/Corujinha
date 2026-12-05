@@ -24,7 +24,7 @@ def clip(txt, speed):
 
 HOOK = V['gancho_fala']; CONC = V['conclusao_fala']
 LEAD, TAILQ, REV, GAPQ, GAPO = 0.12, 0.30, 1700, 0.12, 0.08
-curto = V.get('categoria') == 'short'
+curto = V.get('categoria') == 'short' and not V.get('duracao_livre')   # duracao_livre: Pagina e YouTube Shorts (60 a 90 s, sem encurtar)
 ALVO = int(round(V.get('duracao_alvo_s', 60) * 1000))
 
 def montar(speed):

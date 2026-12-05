@@ -1,0 +1,98 @@
+{
+ "video_id": "quiz_121",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo?: Quiz de Oceanos e Rios",
+ "tema": "Oceanos e Rios",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as 4 perguntas de <b>oceanos e rios</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as 4 perguntas de oceanos e rios. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o rio mais caudaloso do mundo?",
+   "opcoes": [
+    "Amazonas",
+    "Nilo",
+    "Congo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o rio mais caudaloso do mundo? A, Amazonas. B, Nilo. C, Congo.",
+   "pergunta_fala": "Qual é o rio mais caudaloso do mundo?"
+  },
+  {
+   "pergunta": "Qual mar permite flutuar sem esforço?",
+   "opcoes": [
+    "Mar Vermelho",
+    "Mar Morto",
+    "Mar Negro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual mar permite flutuar sem esforço? A, Mar Vermelho. B, Mar Morto. C, Mar Negro.",
+   "pergunta_fala": "Qual mar permite flutuar sem esforço?"
+  },
+  {
+   "pergunta": "Qual é o ponto mais profundo dos oceanos?",
+   "opcoes": [
+    "Fossa de Tonga",
+    "Mar Egeu",
+    "Fossa das Marianas"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o ponto mais profundo dos oceanos? A, Fossa de Tonga. B, Mar Egeu. C, Fossa das Marianas.",
+   "pergunta_fala": "Qual é o ponto mais profundo dos oceanos?"
+  },
+  {
+   "pergunta": "Qual é o maior lago de água doce em superfície?",
+   "opcoes": [
+    "Lago Superior",
+    "Lago Vitória",
+    "Lago Baikal"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior lago de água doce em superfície? A, Lago Superior. B, Lago Vitória. C, Lago Baikal.",
+   "pergunta_fala": "Qual é o maior lago de água doce em superfície?"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Mandou bem! O Corujinha está orgulhoso de você.",
+ "conclusao_texto": "MANDOU BEM!",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Oceanos e Rios",
+  "descricao": "Quiz de Oceanos e Rios em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#oceanoserios"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_121.png"
+ }
+}

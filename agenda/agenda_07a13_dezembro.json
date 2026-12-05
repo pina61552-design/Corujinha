@@ -7,7 +7,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Múltipla escolha",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_101.json"
  },
  {
   "quando_utc": "2026-12-07T15:00:00Z",
@@ -17,7 +18,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_141.json"
  },
  {
   "quando_utc": "2026-12-07T15:30:00Z",
@@ -27,7 +29,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_121.json"
  },
  {
   "quando_utc": "2026-12-07T18:00:00Z",
@@ -47,7 +50,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Verdadeiro ou Falso",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_102.json"
  },
  {
   "quando_utc": "2026-12-07T20:30:00Z",
@@ -57,7 +61,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_122.json"
  },
  {
   "quando_utc": "2026-12-07T21:30:00Z",
@@ -67,7 +72,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_142.json"
  },
  {
   "quando_utc": "2026-12-07T22:30:00Z",
@@ -87,7 +93,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Níveis",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_103.json"
  },
  {
   "quando_utc": "2026-12-08T15:00:00Z",
@@ -97,7 +104,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_143.json"
  },
  {
   "quando_utc": "2026-12-08T15:30:00Z",
@@ -107,7 +115,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_123.json"
  },
  {
   "quando_utc": "2026-12-08T18:00:00Z",
@@ -127,7 +136,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Temático",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_104.json"
  },
  {
   "quando_utc": "2026-12-08T20:30:00Z",
@@ -137,7 +147,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_124.json"
  },
  {
   "quando_utc": "2026-12-08T21:30:00Z",
@@ -147,7 +158,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_144.json"
  },
  {
   "quando_utc": "2026-12-08T22:30:00Z",
@@ -167,7 +179,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Bandeiras",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_105.json"
  },
  {
   "quando_utc": "2026-12-09T15:00:00Z",
@@ -177,7 +190,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_145.json"
  },
  {
   "quando_utc": "2026-12-09T15:30:00Z",
@@ -187,7 +201,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_125.json"
  },
  {
   "quando_utc": "2026-12-09T18:00:00Z",
@@ -207,7 +222,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Emojis",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_106.json"
  },
  {
   "quando_utc": "2026-12-09T20:30:00Z",
@@ -217,7 +233,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_126.json"
  },
  {
   "quando_utc": "2026-12-09T21:30:00Z",
@@ -227,7 +244,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_146.json"
  },
  {
   "quando_utc": "2026-12-09T22:30:00Z",
@@ -247,7 +265,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Complete a palavra",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_107.json"
  },
  {
   "quando_utc": "2026-12-10T15:00:00Z",
@@ -257,7 +276,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_147.json"
  },
  {
   "quando_utc": "2026-12-10T15:30:00Z",
@@ -267,7 +287,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_127.json"
  },
  {
   "quando_utc": "2026-12-10T18:00:00Z",
@@ -287,7 +308,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Quem sou eu?",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_108.json"
  },
  {
   "quando_utc": "2026-12-10T20:30:00Z",
@@ -297,7 +319,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_128.json"
  },
  {
   "quando_utc": "2026-12-10T21:30:00Z",
@@ -307,7 +330,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_148.json"
  },
  {
   "quando_utc": "2026-12-10T22:30:00Z",
@@ -327,7 +351,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Relâmpago",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_109.json"
  },
  {
   "quando_utc": "2026-12-11T15:00:00Z",
@@ -337,7 +362,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_149.json"
  },
  {
   "quando_utc": "2026-12-11T15:30:00Z",
@@ -347,7 +373,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_129.json"
  },
  {
   "quando_utc": "2026-12-11T18:00:00Z",
@@ -367,7 +394,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Verdade ou Mentira",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_110.json"
  },
  {
   "quando_utc": "2026-12-11T20:30:00Z",
@@ -377,7 +405,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_130.json"
  },
  {
   "quando_utc": "2026-12-11T21:30:00Z",
@@ -387,7 +416,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_150.json"
  },
  {
   "quando_utc": "2026-12-11T22:30:00Z",
@@ -407,7 +437,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Zoom",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_111.json"
  },
  {
   "quando_utc": "2026-12-12T15:00:00Z",
@@ -417,7 +448,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_151.json"
  },
  {
   "quando_utc": "2026-12-12T15:30:00Z",
@@ -427,7 +459,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_131.json"
  },
  {
   "quando_utc": "2026-12-12T17:30:00Z",
@@ -437,7 +470,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Ache o erro",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_112.json"
  },
  {
   "quando_utc": "2026-12-12T18:00:00Z",
@@ -457,7 +491,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Sombra",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_113.json"
  },
  {
   "quando_utc": "2026-12-12T20:30:00Z",
@@ -467,7 +502,8 @@
   "plataforma": "pagina",
   "tipo": "Vídeo de 1 min, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_132.json"
  },
  {
   "quando_utc": "2026-12-12T21:30:00Z",
@@ -477,7 +513,8 @@
   "plataforma": "youtube",
   "tipo": "Short, 4 perguntas",
   "modelo": null,
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_152.json"
  },
  {
   "quando_utc": "2026-12-12T22:30:00Z",
@@ -497,7 +534,8 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Logotipo",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_114.json"
  },
  {
   "quando_utc": "2026-12-13T20:30:00Z",
@@ -507,6 +545,7 @@
   "plataforma": "perfil",
   "tipo": "1 min, 4 perguntas, 3 opções",
   "modelo": "Personalidade",
-  "estado": "por_criar"
+  "estado": "criado",
+  "json": "data/lote_07a13/quiz_115.json"
  }
 ]

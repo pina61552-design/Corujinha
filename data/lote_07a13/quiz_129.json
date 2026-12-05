@@ -1,0 +1,98 @@
+{
+ "video_id": "quiz_129",
+ "tipo": "multipla",
+ "titulo": "5 segundos. sem erros.: Quiz de Corpo Humano",
+ "tema": "Corpo Humano",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 75,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Quantos litros de sangue tem um adulto?",
+   "opcoes": [
+    "3 litros",
+    "8 litros",
+    "5 litros"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quantos litros de sangue tem um adulto? A, 3 litros. B, 8 litros. C, 5 litros.",
+   "pergunta_fala": "Quantos litros de sangue tem um adulto?"
+  },
+  {
+   "pergunta": "Qual parte do olho controla a entrada de luz?",
+   "opcoes": [
+    "Íris",
+    "Retina",
+    "Córnea"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual parte do olho controla a entrada de luz? A, Íris. B, Retina. C, Córnea.",
+   "pergunta_fala": "Qual parte do olho controla a entrada de luz?"
+  },
+  {
+   "pergunta": "Qual célula do sangue combate infecções?",
+   "opcoes": [
+    "Glóbulo vermelho",
+    "Glóbulo branco",
+    "Plaqueta"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual célula do sangue combate infecções? A, Glóbulo vermelho. B, Glóbulo branco. C, Plaqueta.",
+   "pergunta_fala": "Qual célula do sangue combate infecções?"
+  },
+  {
+   "pergunta": "Quantas câmaras tem o coração humano?",
+   "opcoes": [
+    "Três",
+    "Duas",
+    "Quatro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quantas câmaras tem o coração humano? A, Três. B, Duas. C, Quatro.",
+   "pergunta_fala": "Quantas câmaras tem o coração humano?"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Corpo Humano",
+  "descricao": "Quiz de Corpo Humano em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#corpohumano"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_129.png"
+ }
+}

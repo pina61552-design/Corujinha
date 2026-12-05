@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_103",
+ "tipo": "tematico",
+ "titulo": "Pegadinha na 1ª: Quiz de Espaço",
+ "tema": "Espaço",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>espaço</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de espaço engana muita gente. Você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual planeta tem o dia mais longo?",
+   "opcoes": [
+    "Mercúrio",
+    "Júpiter",
+    "Vênus"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual planeta tem o dia mais longo? A, Mercúrio. B, Júpiter. C, Vênus.",
+   "pergunta_fala": "Qual planeta tem o dia mais longo?"
+  },
+  {
+   "pergunta": "Qual é a estrela mais próxima depois do Sol?",
+   "opcoes": [
+    "Próxima Centauri",
+    "Sirius",
+    "Betelgeuse"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a estrela mais próxima depois do Sol? A, Próxima Centauri. B, Sirius. C, Betelgeuse.",
+   "pergunta_fala": "Qual é a estrela mais próxima depois do Sol?"
+  },
+  {
+   "pergunta": "Qual missão levou o primeiro humano à Lua?",
+   "opcoes": [
+    "Apollo 13",
+    "Apollo 11",
+    "Gemini 4"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual missão levou o primeiro humano à Lua? A, Apollo 13. B, Apollo 11. C, Gemini 4.",
+   "pergunta_fala": "Qual missão levou o primeiro humano à Lua?"
+  },
+  {
+   "pergunta": "Qual lua de Saturno tem atmosfera densa?",
+   "opcoes": [
+    "Encélado",
+    "Mimas",
+    "Titã"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual lua de Saturno tem atmosfera densa? A, Encélado. B, Mimas. C, Titã.",
+   "pergunta_fala": "Qual lua de Saturno tem atmosfera densa?"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "O próximo quiz vai ser ainda mais difícil. Prepare-se!",
+ "conclusao_texto": "O PRÓXIMO É MAIS DIFÍCIL",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Espaço",
+  "descricao": "Quiz de Espaço em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#espaço"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_103.png"
+ }
+}
