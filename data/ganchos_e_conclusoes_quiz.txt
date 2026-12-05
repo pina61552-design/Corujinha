@@ -1,5 +1,17 @@
 GANCHOS E CONCLUSÕES - TESTE O SEU CONHECIMENTO
 =================================================
+=================================================================
+ATUALIZAÇÃO (05/12/2026) - FACEBOOK vs YOUTUBE
+=================================================================
+FACEBOOK (perfil e Página): NÃO usar a PARTE 2 abaixo. O Facebook reduz o alcance
+de vídeos que pedem comentar, partilhar, reagir, votar ou marcar (isca de engajamento,
+também no áudio). Usar os finais variados de data/finais_facebook.json
+(escolhidos por scripts/escolher_final.py; nunca o mesmo tipo duas vezes seguidas).
+O ecrã final do Facebook mostra só "SEGUE o perfil".
+Gancho 2 também mudou: já não pede "comenta EU ERREI".
+YOUTUBE: a PARTE 2 e o fecho de subscrever em 3D ficam exatamente como estão.
+=================================================================
+
 
 ESTRUTURA FIXA DE TODOS OS VÍDEOS
 Gancho (3 a 4 s) -> Perguntas -> Conclusão (cerca de 7 s)

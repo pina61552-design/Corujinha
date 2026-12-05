@@ -1,0 +1,82 @@
+{
+ "regra": "Só Facebook (perfil e Página). Nenhuma frase pede comentar, partilhar, reagir, votar ou marcar. YouTube não usa este ficheiro.",
+ "tipos": {
+  "1_curiosidade": [
+   {
+    "fala": "Curiosidade final: quem acerta isso já sabe mais do que muita gente em {TEMA}.",
+    "ecra": "CURIOSIDADE FINAL"
+   },
+   {
+    "fala": "Uma última curiosidade de {TEMA}: sempre tem algo novo para descobrir.",
+    "ecra": "SEMPRE HÁ MAIS PARA DESCOBRIR"
+   }
+  ],
+  "2_elogio": [
+   {
+    "fala": "Mandou bem! O Corujinha está orgulhoso de você.",
+    "ecra": "MANDOU BEM!"
+   },
+   {
+    "fala": "Quem chegou até aqui já merece o título de especialista em {TEMA}.",
+    "ecra": "ESPECIALISTA EM {TEMA}"
+   }
+  ],
+  "3_desafio": [
+   {
+    "fala": "O próximo quiz vai ser ainda mais difícil. Prepare-se!",
+    "ecra": "O PRÓXIMO É MAIS DIFÍCIL"
+   },
+   {
+    "fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+    "ecra": "AMANHÃ TEM MAIS"
+   }
+  ],
+  "4_resumo": [
+   {
+    "fala": "Resumindo: hoje de {TEMA} você viu respostas que costumam surpreender.",
+    "ecra": "RESUMINDO"
+   },
+   {
+    "fala": "Para guardar: em {TEMA}, nem sempre a primeira ideia é a certa.",
+    "ecra": "PARA GUARDAR"
+   }
+  ],
+  "5_reflexao": [
+   {
+    "fala": "Será que você acertaria tudo sem pensar duas vezes?",
+    "ecra": "SERÁ QUE SIM?"
+   },
+   {
+    "fala": "E se a próxima pergunta fosse ainda mais difícil?",
+    "ecra": "E SE FOSSE MAIS DIFÍCIL?"
+   }
+  ],
+  "6_teaser": [
+   {
+    "fala": "No próximo quiz tem um tema novo que vai surpreender você.",
+    "ecra": "EM BREVE: NOVO QUIZ"
+   },
+   {
+    "fala": "Volte amanhã: o Corujinha já preparou outro desafio.",
+    "ecra": "AMANHÃ, OUTRO DESAFIO"
+   }
+  ],
+  "7_piada": [
+   {
+    "fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+    "ecra": "O CORUJINHA NÃO CONTA"
+   },
+   {
+    "fala": "Até as corujas erram, só que elas fazem isso de noite.",
+    "ecra": "ATÉ AS CORUJAS ERRAM"
+   }
+  ],
+  "8_so_animacao": [
+   {
+    "fala": "",
+    "ecra": "ATÉ O PRÓXIMO QUIZ",
+    "nota": "Sem fala. voz.py ainda não aceita conclusao_fala vazia; por isso o escolher_final.py ignora este tipo até isso ser ajustado."
+   }
+  ]
+ }
+}

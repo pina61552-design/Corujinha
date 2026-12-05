@@ -14,7 +14,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ABERTURA_MS = 3000;     // intro: gancho + Corujinha
-const FINAL_MS = 7000;        // fecho: comenta, segue, partilha, desafia
+const FINAL_MS = 7000;        // fecho: Facebook = texto do final + SEGUE o perfil (sem pedir interação); YouTube = subscrever
 const PALAVRAS_POR_S = 2.6;   // ritmo da voz a 1.0x (estimativa)
 const PAUSA_FRASE_S = 0.22;   // pausa extra ao fim de cada frase
 

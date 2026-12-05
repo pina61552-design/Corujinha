@@ -1,5 +1,5 @@
 /* =====================================================================
-   cenas.css · Abertura (3 s, com gancho) e Fecho (7 s: Comenta, Segue, Partilha, Desafia)
+   cenas.css · Abertura (3 s, com gancho) e Fecho (7 s: Facebook só com SEGUE o perfil; YouTube com botão de subscrever)
    Iguais nos 15 modelos. Elementos sempre "vivos", sem texto a girar.
    ===================================================================== */
 .cena{position:absolute;inset:0;z-index:20;display:none;flex-direction:column;align-items:center;justify-content:center;gap:34px;text-align:center;
@@ -35,6 +35,7 @@
 .cta b{font-weight:900;font-size:44px;letter-spacing:.02em}
 .cta span{font-weight:700;font-size:28px;color:var(--suave)}
 .cta.c-comenta{animation-delay:.4s,.4s}.cta.c-segue{animation-delay:.9s,.9s}
+.ctas.um,.stage[data-formato="16x9"] .ctas.um{grid-template-columns:1fr;max-width:520px}
 .cta.c-partilha{animation-delay:1.4s,1.4s}.cta.c-desafia{animation-delay:1.9s,1.9s}
 .cta.c-segue i{background:#EF2B2B}.cta.c-segue svg{stroke:#fff}
 @keyframes flutua{from{transform:translateY(0)}to{transform:translateY(-10px)}}

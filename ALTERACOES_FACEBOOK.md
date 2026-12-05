@@ -8,3 +8,10 @@
 - Movimento constante (câmara, luz, Corujinha, relógio, partículas) + teste: `sh scripts/testar_movimento.sh output/<video>.mp4`.
 - Só o exemplo do Modelo 1 foi encurtado até caber em 58,5 s. Os outros exemplos ainda passam de 60 s porque têm perguntas/narrações longas: o aviso da linha do tempo diz quais.
 - Por fazer: voz (Speko), legendas, música e imagens reais.
+
+## Atualização 05/12/2026 - sem isca de engajamento (só Facebook)
+- Fecho do Facebook: já não mostra Comenta/Partilha/Desafia; só o texto do final + cartão "SEGUE o perfil" (src/engine/player.js, cenas.css).
+- Gancho 2 já não pede "comenta EU ERREI".
+- Novos finais variados: data/finais_facebook.json (8 tipos) e scripts/escolher_final.py. Guia em docs/tipos_de_final.pdf.
+- YouTube (fecho: "youtube") não foi alterado.
+- Por fazer: tipo 8 (só animação) precisa que voz.py aceite conclusao_fala vazia; vídeos já feitos (quiz_003, 011, 015, 016...) mantêm o fecho antigo.

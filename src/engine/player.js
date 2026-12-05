@@ -42,7 +42,7 @@
 
   const GANCHOS = {
     1: 'Só <b>1%</b> acerta tudo! Será que és tu?',
-    2: 'Se errares a 1ª, comenta <b>EU ERREI</b>!',
+    2: 'Aposto que erras <b>pelo menos uma</b>. Prova que estou errado!',
     3: 'A pergunta <b>3</b> vai te deixar de boca aberta!',
     4: 'Não passes sem responder, a <b>2ª</b> é impossível!'
   };
@@ -157,17 +157,15 @@
         window.__yt3d = criarYT3D($('canvas.yt3d', cena), br);
         return;
       }
-      const l1 = V.conclusao_texto || (V.modelo === 12 ? (br ? 'Qual foi o seu perfil?' : 'Qual foi o teu perfil?') : (br ? 'Quantas você acertou?' : 'Quantas acertaste?'));
+      /* Facebook: o fecho não pede comentar, partilhar, reagir nem marcar (isca de engajamento).
+         Só mostra o texto do final (campo conclusao_texto) e o cartão SEGUE o perfil. */
+      const l1 = V.conclusao_texto || (br ? 'Gostou do desafio?' : 'Gostaste do desafio?');
       const IC = {
-        comenta: '<svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>',
-        segue: '<svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 20c0-4 3-6 7-6s7 2 7 6M19 7v6M16 10h6"/></svg>',
-        partilha: '<svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v14"/></svg>',
-        desafia: '<svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>'
+        segue: '<svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M3 20c0-4 3-6 7-6s7 2 7 6M19 7v6M16 10h6"/></svg>'
       };
       const cartao = (k, nome, txt) => '<div class="cta c-' + k + '"><i>' + IC[k] + '</i><b>' + nome + '</b><span>' + txt + '</span></div>';
       cena.innerHTML = '<div class="coruja-grande acena">' + OWL() + '</div><div class="l1">' + l1 + '</div>' +
-        '<div class="ctas">' + cartao('comenta', 'COMENTA', br ? 'o seu resultado' : 'o teu resultado') + cartao('segue', 'SEGUE', 'o perfil') +
-        cartao('partilha', br ? 'COMPARTILHA' : 'PARTILHA', br ? 'com os amigos' : 'com amigos') + cartao('desafia', 'DESAFIA', 'um amigo') + '</div>';
+        '<div class="ctas um">' + cartao('segue', 'SEGUE', 'o perfil') + '</div>';
     }
   }
   function sinceAttr(el, ms) { el.dataset.since = String(Math.round(ms)); }
