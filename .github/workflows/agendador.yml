@@ -34,7 +34,7 @@ jobs:
                       if not pronto(it['json']): print('espera o render de', it['json']); continue
                       subprocess.run(['gh', 'workflow', 'run', 'publicar.yml', '-f', 'json=' + it['json'], '-f', 'destinos=' + it['destinos'], '-f', 'privado=false'], check=True)
                   else:
-                      if renders >= 3: continue   # no maximo 3 renders por passagem (poupa minutos e jobs em paralelo)
+                      if renders >= 40: continue   # lote da semana: renderizar tudo de uma vez
                       renders += 1
                       subprocess.run(['gh', 'workflow', 'run', 'render.yml', '-f', 'json=' + it['json'], '-f', 'formato=' + it.get('formato', '9x16')], check=True)
                   it['feito'] = agora.isoformat(); mudou = True; print('lancado', it['json'])

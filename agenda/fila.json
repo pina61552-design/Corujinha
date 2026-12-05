@@ -54,7 +54,7 @@
   "feito": "2026-12-05T19:55:08.868690+00:00"
  },
  {
-  "quando_utc": "2026-12-05T18:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_107.json",
   "formato": "9x16",
@@ -62,7 +62,7 @@
   "slot_utc": "2026-12-10T14:30:00Z"
  },
  {
-  "quando_utc": "2026-12-05T19:00:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_108.json",
   "formato": "9x16",
@@ -70,7 +70,7 @@
   "slot_utc": "2026-12-10T20:30:00Z"
  },
  {
-  "quando_utc": "2026-12-05T19:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_109.json",
   "formato": "9x16",
@@ -86,7 +86,7 @@
   "slot_utc": "2026-12-11T20:30:00Z"
  },
  {
-  "quando_utc": "2026-12-05T20:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_111.json",
   "formato": "9x16",
@@ -94,7 +94,7 @@
   "slot_utc": "2026-12-12T14:30:00Z"
  },
  {
-  "quando_utc": "2026-12-05T21:00:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_112.json",
   "formato": "9x16",
@@ -102,7 +102,7 @@
   "slot_utc": "2026-12-12T17:30:00Z"
  },
  {
-  "quando_utc": "2026-12-05T21:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_113.json",
   "formato": "9x16",
@@ -110,7 +110,7 @@
   "slot_utc": "2026-12-12T20:30:00Z"
  },
  {
-  "quando_utc": "2026-12-05T22:00:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_114.json",
   "formato": "9x16",
@@ -118,7 +118,7 @@
   "slot_utc": "2026-12-13T14:30:00Z"
  },
  {
-  "quando_utc": "2026-12-05T22:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_115.json",
   "formato": "9x16",
@@ -126,7 +126,7 @@
   "slot_utc": "2026-12-13T20:30:00Z"
  },
  {
-  "quando_utc": "2026-12-07T12:00:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_141.json",
   "formato": "9x16",
@@ -134,7 +134,7 @@
   "slot_utc": "2026-12-07T15:00:00Z"
  },
  {
-  "quando_utc": "2026-12-07T12:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_121.json",
   "formato": "9x16",
@@ -142,7 +142,7 @@
   "slot_utc": "2026-12-07T15:30:00Z"
  },
  {
-  "quando_utc": "2026-12-07T17:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_122.json",
   "formato": "9x16",
@@ -150,7 +150,7 @@
   "slot_utc": "2026-12-07T20:30:00Z"
  },
  {
-  "quando_utc": "2026-12-07T18:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_142.json",
   "formato": "9x16",
@@ -158,7 +158,7 @@
   "slot_utc": "2026-12-07T21:30:00Z"
  },
  {
-  "quando_utc": "2026-12-08T12:00:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_143.json",
   "formato": "9x16",
@@ -166,7 +166,7 @@
   "slot_utc": "2026-12-08T15:00:00Z"
  },
  {
-  "quando_utc": "2026-12-08T12:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_123.json",
   "formato": "9x16",
@@ -174,7 +174,7 @@
   "slot_utc": "2026-12-08T15:30:00Z"
  },
  {
-  "quando_utc": "2026-12-08T17:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_124.json",
   "formato": "9x16",
@@ -182,7 +182,7 @@
   "slot_utc": "2026-12-08T20:30:00Z"
  },
  {
-  "quando_utc": "2026-12-08T18:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_144.json",
   "formato": "9x16",
@@ -190,7 +190,7 @@
   "slot_utc": "2026-12-08T21:30:00Z"
  },
  {
-  "quando_utc": "2026-12-09T12:00:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_145.json",
   "formato": "9x16",
@@ -198,7 +198,7 @@
   "slot_utc": "2026-12-09T15:00:00Z"
  },
  {
-  "quando_utc": "2026-12-09T12:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_125.json",
   "formato": "9x16",
@@ -206,7 +206,7 @@
   "slot_utc": "2026-12-09T15:30:00Z"
  },
  {
-  "quando_utc": "2026-12-09T17:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_126.json",
   "formato": "9x16",
@@ -214,7 +214,7 @@
   "slot_utc": "2026-12-09T20:30:00Z"
  },
  {
-  "quando_utc": "2026-12-09T18:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_146.json",
   "formato": "9x16",
@@ -222,7 +222,7 @@
   "slot_utc": "2026-12-09T21:30:00Z"
  },
  {
-  "quando_utc": "2026-12-10T12:00:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_147.json",
   "formato": "9x16",
@@ -230,7 +230,7 @@
   "slot_utc": "2026-12-10T15:00:00Z"
  },
  {
-  "quando_utc": "2026-12-10T12:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_127.json",
   "formato": "9x16",
@@ -238,7 +238,7 @@
   "slot_utc": "2026-12-10T15:30:00Z"
  },
  {
-  "quando_utc": "2026-12-10T17:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_128.json",
   "formato": "9x16",
@@ -246,7 +246,7 @@
   "slot_utc": "2026-12-10T20:30:00Z"
  },
  {
-  "quando_utc": "2026-12-10T18:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_148.json",
   "formato": "9x16",
@@ -254,7 +254,7 @@
   "slot_utc": "2026-12-10T21:30:00Z"
  },
  {
-  "quando_utc": "2026-12-11T12:00:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_149.json",
   "formato": "9x16",
@@ -262,7 +262,7 @@
   "slot_utc": "2026-12-11T15:00:00Z"
  },
  {
-  "quando_utc": "2026-12-11T12:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_129.json",
   "formato": "9x16",
@@ -270,7 +270,7 @@
   "slot_utc": "2026-12-11T15:30:00Z"
  },
  {
-  "quando_utc": "2026-12-11T17:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_130.json",
   "formato": "9x16",
@@ -278,7 +278,7 @@
   "slot_utc": "2026-12-11T20:30:00Z"
  },
  {
-  "quando_utc": "2026-12-11T18:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_150.json",
   "formato": "9x16",
@@ -286,7 +286,7 @@
   "slot_utc": "2026-12-11T21:30:00Z"
  },
  {
-  "quando_utc": "2026-12-12T12:00:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_151.json",
   "formato": "9x16",
@@ -294,7 +294,7 @@
   "slot_utc": "2026-12-12T15:00:00Z"
  },
  {
-  "quando_utc": "2026-12-12T12:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_131.json",
   "formato": "9x16",
@@ -302,7 +302,7 @@
   "slot_utc": "2026-12-12T15:30:00Z"
  },
  {
-  "quando_utc": "2026-12-12T17:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_132.json",
   "formato": "9x16",
@@ -310,7 +310,7 @@
   "slot_utc": "2026-12-12T20:30:00Z"
  },
  {
-  "quando_utc": "2026-12-12T18:30:00Z",
+  "quando_utc": "2026-12-05T20:00:00Z",
   "acao": "render",
   "json": "data/lote_07a13/quiz_152.json",
   "formato": "9x16",
