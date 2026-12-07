@@ -120,7 +120,7 @@ L = ['[Script Info]', 'ScriptType: v4.00+', 'PlayResX: %d' % LW, 'PlayResY: %d' 
      'Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding',
      'Style: Leg,Inter,%d,&H0000E5FF,&H00FFFFFF,&H00201010,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,90,90,%d,1' % (FS, MV),
      '', '[Events]', 'Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text']
-for txt, at, dur in ([] if H16 else falas):   # 16:9: a barra inferior já mostra o texto; legendas ficavam por cima
+for txt, at, dur in ([] if (H16 or V.get('categoria') == 'longo') else falas):   # 16:9: a barra inferior já mostra o texto; legendas ficavam por cima
     pal = limpa(txt).replace('!', '! ').replace('?', '? ').split()
     pesos = [max(2, len(re.sub(r'\W', '', w))) for w in pal]; tot = float(sum(pesos)); acc = 0.0; partes = []
     for w, pe in zip(pal, pesos):
