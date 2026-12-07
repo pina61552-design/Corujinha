@@ -29,7 +29,7 @@ const MUSICA_POR_MODELO = {
   5: 'misterio', 6: 'misterio', 9: 'misterio',
   8: 'leve-divertida', 11: 'leve-divertida', 12: 'leve-divertida'
 };
-const LETRAS = ['A', 'B', 'C'];   // Facebook: 3 opções
+const LETRAS = ['A', 'B', 'C', 'D'];   // 3 opções (Facebook) ou 4 (longo); a contagem é validada por opcoes()
 const TEMPO_FB = 5;               // relógio fixo: 5 s
 const PERGUNTAS_FB = 4;           // shorts de 1 minuto: 4 perguntas
 
@@ -82,7 +82,7 @@ const REGRAS = {
   1(it, p, v, err) { // múltipla
     if (!txt(it.pergunta)) return err(`${p} falta "pergunta".`);
     if (palavras(it.pergunta) > 12) err(`${p} a pergunta tem ${palavras(it.pergunta)} palavras (máximo 12).`);
-    if (!opcoes(it, 3, p, err)) return;
+    if (!opcoes(it, v.categoria === 'longo' ? 4 : 3, p, err)) return;   // longo (YouTube/Página): 4 opções
     it.opcoes.forEach((o) => {
       if (palavras(o) > 3) err(`${p} a opção "${o}" tem mais de 3 palavras.`);
       if (/todas as anteriores|nenhuma das anteriores/i.test(o)) err(`${p} nunca uses "todas as anteriores".`);
@@ -251,8 +251,7 @@ function validar(v, ctx = {}) {
     if (v.duracao_livre) { if (v.duracao_alvo_s < 50 || v.duracao_alvo_s > 90) err(`Um short da Página/YouTube dura de 50 a 90 s; veio ${v.duracao_alvo_s} s.`); }
     else if (v.duracao_alvo_s < 50 || v.duracao_alvo_s > 60) err(`Um short dura cerca de 1 minuto (50 a 60 s); veio ${v.duracao_alvo_s} s.`);
   } else {
-    if (v.duracao_alvo_s < 300 || v.duracao_alvo_s > 600) err(`Um vídeo longo dura de 5 a 10 minutos (300 a 600 s); veio ${v.duracao_alvo_s} s.`);
-    else if (Math.abs(v.duracao_alvo_s - 480) > 60) av('A maioria dos vídeos longos deve ter cerca de 8 minutos (480 s).');
+    if (v.duracao_alvo_s < 180 || v.duracao_alvo_s > 600) err(`Um vídeo longo dura de 3 a 10 minutos (180 a 600 s); veio ${v.duracao_alvo_s} s.`);
   }
 
   // língua, voz, música, gancho
@@ -274,6 +273,7 @@ function validar(v, ctx = {}) {
     }
     const m = v.modelo;
     if (v.categoria === 'short' && v.conteudo.length !== PERGUNTAS_FB) err(`Um short de 1 minuto tem exatamente ${PERGUNTAS_FB} perguntas (tem ${v.conteudo.length}).`);
+    if (v.categoria === 'longo' && (v.conteudo.length < 8 || v.conteudo.length > 14)) err(`Um vídeo longo tem de 8 a 14 perguntas (tem ${v.conteudo.length}).`);
     if (m === 3 && v.categoria !== 'short' && v.conteudo.length !== 5) err('Os Níveis têm exatamente 5 perguntas (Fácil a Impossível).');
     if (m === 4 && v.categoria !== 'short' && v.conteudo.length !== 5) err('O Temático tem exatamente 5 perguntas do mesmo tema.');
     if (m === 12 && v.conteudo.length !== PERGUNTAS_FB) err('A Personalidade tem exatamente 4 perguntas.');
@@ -284,7 +284,8 @@ function validar(v, ctx = {}) {
         const p = `${NOME_ITEM[m]} ${i + 1}:`;
         if (!it || typeof it !== 'object') return err(`${p} não é um objeto.`);
         if (!txt(it.narracao)) err(`${p} falta "narracao" (a voz só lê o que está aqui).`);
-        if (it.tempo !== TEMPO_FB) err(`${p} "tempo" tem de ser ${TEMPO_FB} (o relógio conta sempre 5 s).`);
+        const TEMPO_V = v.categoria === 'longo' ? 10 : TEMPO_FB;   // longo: relógio de 10 s
+        if (it.tempo !== TEMPO_V) err(`${p} "tempo" tem de ser ${TEMPO_V} (o relógio conta ${TEMPO_V} s neste tipo de vídeo).`);
         if (it.explicacao !== undefined && !txt(it.explicacao)) err(`${p} "explicacao" está vazia (tira o campo ou escreve a curiosidade).`);
         REGRAS[m](it, p, v, err, av, i);
       });

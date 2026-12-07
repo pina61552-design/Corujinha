@@ -1,0 +1,217 @@
+{
+ "video_id": "quiz_201",
+ "tipo": "multipla",
+ "titulo": "Quiz de Geografia: 12 perguntas, quantas você acerta?",
+ "tema": "Geografia do Mundo",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 280,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Doze perguntas de <b>geografia</b>. Será que você acerta todas?",
+ "gancho_fala": "Doze perguntas de geografia. Será que você acerta todas?",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 12,
+ "paleta": {
+  "a": "#041a3a",
+  "b": "#1d6fd1",
+  "c": "#031530",
+  "vidro": "rgba(80,160,255,.20)",
+  "sombra": "rgba(2,12,40,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "capa": {
+  "texto": "12 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_201.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Geografia: 12 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de geografia com 12 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#geografia",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior país do mundo em área?",
+   "opcoes": [
+    "China",
+    "Canadá",
+    "Rússia",
+    "Estados Unidos"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o maior país do mundo em área? A, China. B, Canadá. C, Rússia. D, Estados Unidos.",
+   "pergunta_fala": "Qual é o maior país do mundo em área?",
+   "explicacao": "A Rússia ocupa cerca de 17 milhões de km²."
+  },
+  {
+   "pergunta": "Qual é a capital do Canadá?",
+   "opcoes": [
+    "Toronto",
+    "Ottawa",
+    "Montreal",
+    "Vancouver"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a capital do Canadá? A, Toronto. B, Ottawa. C, Montreal. D, Vancouver.",
+   "pergunta_fala": "Qual é a capital do Canadá?",
+   "explicacao": "Ottawa é a capital, não Toronto."
+  },
+  {
+   "pergunta": "Qual é o rio mais extenso da América do Sul?",
+   "opcoes": [
+    "Orinoco",
+    "Paraná",
+    "São Francisco",
+    "Amazonas"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o rio mais extenso da América do Sul? A, Orinoco. B, Paraná. C, São Francisco. D, Amazonas.",
+   "pergunta_fala": "Qual é o rio mais extenso da América do Sul?",
+   "explicacao": "O Amazonas é o mais caudaloso do planeta."
+  },
+  {
+   "pergunta": "Qual é o menor país do mundo?",
+   "opcoes": [
+    "Mônaco",
+    "Vaticano",
+    "San Marino",
+    "Malta"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o menor país do mundo? A, Mônaco. B, Vaticano. C, San Marino. D, Malta.",
+   "pergunta_fala": "Qual é o menor país do mundo?",
+   "explicacao": "O Vaticano tem cerca de 0,44 km²."
+  },
+  {
+   "pergunta": "Qual é o maior deserto quente do mundo?",
+   "opcoes": [
+    "Saara",
+    "Gobi",
+    "Kalahari",
+    "Atacama"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o maior deserto quente do mundo? A, Saara. B, Gobi. C, Kalahari. D, Atacama.",
+   "pergunta_fala": "Qual é o maior deserto quente do mundo?",
+   "explicacao": "O Saara cobre quase toda a África do Norte."
+  },
+  {
+   "pergunta": "Em que continente fica o Monte Kilimanjaro?",
+   "opcoes": [
+    "Ásia",
+    "América do Sul",
+    "Oceania",
+    "África"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Em que continente fica o Monte Kilimanjaro? A, Ásia. B, América do Sul. C, Oceania. D, África.",
+   "pergunta_fala": "Em que continente fica o Monte Kilimanjaro?",
+   "explicacao": "Fica na Tanzânia e tem 5.895 metros."
+  },
+  {
+   "pergunta": "Qual é a capital da Austrália?",
+   "opcoes": [
+    "Sydney",
+    "Camberra",
+    "Melbourne",
+    "Perth"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a capital da Austrália? A, Sydney. B, Camberra. C, Melbourne. D, Perth.",
+   "pergunta_fala": "Qual é a capital da Austrália?",
+   "explicacao": "Camberra foi planejada para ser a capital."
+  },
+  {
+   "pergunta": "Qual é o oceano mais profundo do planeta?",
+   "opcoes": [
+    "Atlântico",
+    "Índico",
+    "Ártico",
+    "Pacífico"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o oceano mais profundo do planeta? A, Atlântico. B, Índico. C, Ártico. D, Pacífico.",
+   "pergunta_fala": "Qual é o oceano mais profundo do planeta?",
+   "explicacao": "A Fossa das Marianas fica no Pacífico."
+  },
+  {
+   "pergunta": "Qual país tem o maior número de ilhas?",
+   "opcoes": [
+    "Indonésia",
+    "Suécia",
+    "Filipinas",
+    "Canadá"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual país tem o maior número de ilhas? A, Indonésia. B, Suécia. C, Filipinas. D, Canadá.",
+   "pergunta_fala": "Qual país tem o maior número de ilhas?",
+   "explicacao": "A Suécia tem mais de 260 mil ilhas."
+  },
+  {
+   "pergunta": "Qual é a capital da Turquia?",
+   "opcoes": [
+    "Istambul",
+    "Izmir",
+    "Bursa",
+    "Ancara"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é a capital da Turquia? A, Istambul. B, Izmir. C, Bursa. D, Ancara.",
+   "pergunta_fala": "Qual é a capital da Turquia?",
+   "explicacao": "Istambul é maior, mas a capital é Ancara."
+  },
+  {
+   "pergunta": "Qual é o lago mais profundo do mundo?",
+   "opcoes": [
+    "Baikal",
+    "Tanganica",
+    "Vitória",
+    "Superior"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o lago mais profundo do mundo? A, Baikal. B, Tanganica. C, Vitória. D, Superior.",
+   "pergunta_fala": "Qual é o lago mais profundo do mundo?",
+   "explicacao": "O Baikal, na Rússia, passa de 1.600 metros."
+  },
+  {
+   "pergunta": "Qual país africano tem mais habitantes?",
+   "opcoes": [
+    "Etiópia",
+    "Egito",
+    "África do Sul",
+    "Nigéria"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual país africano tem mais habitantes? A, Etiópia. B, Egito. C, África do Sul. D, Nigéria.",
+   "pergunta_fala": "Qual país africano tem mais habitantes?",
+   "explicacao": "A Nigéria tem mais de 200 milhões de pessoas."
+  }
+ ]
+}
