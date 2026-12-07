@@ -5,8 +5,12 @@ R2.MOUTH=[R.ref,(0.8*R2.HALF+0.2*R.ref).astype(np.float32),(0.5*R2.HALF+0.5*R2.W
 import os
 Q=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','out')
 random.seed(5); FPS=30
-SC=0.42; X0,Y0,CW,CH=0,1050,1080,870            # recorte do ecra onde vive o Corujinha
-OX=850-SC*576; OY=(1290-Y0)-SC*325
+if os.environ.get('FORMATO')=='16x9':
+    SC=0.25; X0,Y0,CW,CH=1440,660,480,420        # 16:9: busto no canto inferior direito (abaixo do relogio)
+    OX=250-SC*576; OY=(705-Y0)-SC*325
+else:
+    SC=0.42; X0,Y0,CW,CH=0,1050,1080,870        # recorte do ecra onde vive o Corujinha (vertical)
+    OX=850-SC*576; OY=(1290-Y0)-SC*325
 TL=json.load(open(os.path.join(Q,'timeline.json'))); N=int(TL['duracao_ms']/1000*FPS)
 # ---- boca: envelope da voz + formas do Rhubarb (lead 0)
 def envelope():
@@ -101,7 +105,7 @@ if __name__=='__main__':
         base,out,de,ate=sys.argv[2],sys.argv[3],float(sys.argv[4]),float(sys.argv[5])
         a,b=int(round(de*FPS)),min(N,int(round(ate*FPS)))
         p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-i',base,'-f','rawvideo','-pix_fmt','bgra','-s',f'{CW}x{CH}','-r','30','-i','-',
-          '-filter_complex',f'[0:v][1:v]overlay=0:{Y0}:format=auto:shortest=1,format=yuv420p[v]','-map','[v]','-c:v','libx264','-preset','medium','-crf','20',
+          '-filter_complex',f'[0:v][1:v]overlay={X0}:{Y0}:format=auto:shortest=1,format=yuv420p[v]','-map','[v]','-c:v','libx264','-preset','medium','-crf','20',
           '-movflags','+faststart',out],stdin=subprocess.PIPE)
         for i in range(a,b):
             p.stdin.write(frame(i).tobytes())

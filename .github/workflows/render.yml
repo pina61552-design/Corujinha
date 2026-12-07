@@ -5,7 +5,7 @@ on:
       json:      { description: 'JSON do video (ex. data/quiz_016.json)', required: true, default: 'data/quiz_016.json' }
       formato:   { description: '9x16 ou 16x9', required: true, default: '9x16' }
       ate:       { description: 'So os primeiros N segundos (vazio = video todo)', required: false, default: '' }
-      animado:   { description: 'Corujinha animado por cima (so 9x16)', type: boolean, default: true }
+      animado:   { description: 'Corujinha animado por cima (9x16 e 16x9)', type: boolean, default: true }
 
 jobs:
   voz:
@@ -104,15 +104,15 @@ jobs:
       - name: Renderizar troço
         run: |
           EXTRA=""
-          if [ "${{ inputs.animado }}" = "true" ] && [ "${{ inputs.formato }}" = "9x16" ]; then EXTRA="--sem-coruja"; fi
+          if [ "${{ inputs.animado }}" = "true" ]; then EXTRA="--sem-coruja"; fi
           node src/engine/renderer.js "${{ inputs.json }}" --formato "${{ inputs.formato }}" \
             --de ${{ matrix.de }} --ate ${{ matrix.ate }} --sem-musica $EXTRA --saida out/troco_${{ matrix.i }}.mp4
       - name: Corujinha animado por cima do troço
-        if: ${{ inputs.animado && inputs.formato == '9x16' }}
+        if: ${{ inputs.animado }}
         run: |
           pip install -q opencv-python-headless numpy soundfile
           cd rig && python3 align.py > /dev/null
-          python3 overlay.py overlay ../out/troco_${{ matrix.i }}.mp4 ../out/troco_${{ matrix.i }}_c.mp4 ${{ matrix.de }} ${{ matrix.ate }}
+          FORMATO="${{ inputs.formato }}" python3 overlay.py overlay ../out/troco_${{ matrix.i }}.mp4 ../out/troco_${{ matrix.i }}_c.mp4 ${{ matrix.de }} ${{ matrix.ate }}
           mv ../out/troco_${{ matrix.i }}_c.mp4 ../out/troco_${{ matrix.i }}.mp4
       - uses: actions/upload-artifact@v4
         with:
