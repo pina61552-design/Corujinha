@@ -34,10 +34,12 @@ def montar(speed):
         ops = [clip('%s, %s.' % (LETRAS[i], o), speed) for i, o in enumerate(it['opcoes'])]
         kx = LETRAS.index(it['correta'])
         r = clip('É a %s, %s!' % (it['correta'], it['opcoes'][kx]), speed)
+        e = clip(it['explicacao'], speed) if (V.get('categoria') == 'longo' and it.get('explicacao')) else None
+        rev = REV if e is None else max(REV, round((0.08 + len(r) / SR + 0.30 + len(e) / SR + 0.50) * 1000))   # longo: resposta + curiosidade lida
         pos = LEAD + len(q) / SR + GAPQ; offs = []
         for o in ops:
             offs.append(pos); pos += len(o) / SR + GAPO
-        its.append(dict(q=q, ops=ops, r=r, offs=offs, leit=round((pos - GAPO + TAILQ) * 1000),
+        its.append(dict(q=q, ops=ops, r=r, e=e, rev=rev, offs=offs, leit=round((pos - GAPO + TAILQ) * 1000),
                         cont=int(it.get('tempo', 5)) * 1000))
     return h, c, its
 
@@ -45,7 +47,7 @@ velocidades = (1.0, 1.04, 1.08, 1.12, 1.16) if curto else (1.0,)
 for speed in velocidades:
     h, c, its = montar(speed)
     ab = round((len(h) / SR + 0.30) * 1000); fin_min = round((len(c) / SR + 0.15 + 0.35) * 1000)
-    corpo = ab + sum(i['leit'] + i['cont'] + REV for i in its)
+    corpo = ab + sum(i['leit'] + i['cont'] + i['rev'] for i in its)
     tot = corpo + fin_min
     print('velocidade', speed, 'total minimo', tot)
     if not curto or tot <= ALVO: break
@@ -63,11 +65,13 @@ put(h, 0.05); pos = ab / 1000; marcas = {'itens': []}
 for it in its:
     put(it['q'], pos + LEAD); fala(V['conteudo'][len(marcas['itens'])]['pergunta_fala'], it['q'], pos + LEAD); ev['whoosh'].append(pos)
     for o, off in zip(it['ops'], it['offs']): put(o, pos + off)
-    marcas['itens'].append({'leitura_ms': it['leit'], 'revelacao_ms': REV,
+    marcas['itens'].append({'leitura_ms': it['leit'], 'revelacao_ms': it['rev'],
                             'opcoes_ms': [max(0, round((off - 0.06) * 1000)) for off in it['offs']]})
     t0 = pos + it['leit'] / 1000
     ev['tick'] += [t0 + j for j in range(it['cont'] // 1000)]
-    pos += it['leit'] / 1000 + it['cont'] / 1000; ev['ding'].append(pos); put(it['r'], pos + 0.08); pos += REV / 1000
+    pos += it['leit'] / 1000 + it['cont'] / 1000; ev['ding'].append(pos); put(it['r'], pos + 0.08)
+    if it['e'] is not None: put(it['e'], pos + 0.08 + len(it['r']) / SR + 0.30)   # curiosidade lida depois da resposta (só vídeos longos)
+    pos += it['rev'] / 1000
 put(c, pos + 0.15); ev['fim'].append(pos)
 marcas['abertura_ms'] = ab; marcas['final_ms'] = fin
 buf = buf[:int(total / 1000 * SR)]

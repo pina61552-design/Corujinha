@@ -273,7 +273,7 @@ function validar(v, ctx = {}) {
     }
     const m = v.modelo;
     if (v.categoria === 'short' && v.conteudo.length !== PERGUNTAS_FB) err(`Um short de 1 minuto tem exatamente ${PERGUNTAS_FB} perguntas (tem ${v.conteudo.length}).`);
-    if (v.categoria === 'longo' && (v.conteudo.length < 8 || v.conteudo.length > 14)) err(`Um vídeo longo tem de 8 a 14 perguntas (tem ${v.conteudo.length}).`);
+    if (v.categoria === 'longo' && (v.conteudo.length < 8 || v.conteudo.length > 20)) err(`Um vídeo longo tem de 8 a 20 perguntas (tem ${v.conteudo.length}).`);
     if (m === 3 && v.categoria !== 'short' && v.conteudo.length !== 5) err('Os Níveis têm exatamente 5 perguntas (Fácil a Impossível).');
     if (m === 4 && v.categoria !== 'short' && v.conteudo.length !== 5) err('O Temático tem exatamente 5 perguntas do mesmo tema.');
     if (m === 12 && v.conteudo.length !== PERGUNTAS_FB) err('A Personalidade tem exatamente 4 perguntas.');

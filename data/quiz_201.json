@@ -1,26 +1,26 @@
 {
  "video_id": "quiz_201",
  "tipo": "multipla",
- "titulo": "Quiz de Geografia: 12 perguntas, quantas você acerta?",
+ "titulo": "Quiz de Geografia: 15 perguntas, quantas você acerta?",
  "tema": "Geografia do Mundo",
  "modelo": 1,
  "formato": [
   "16:9"
  ],
  "categoria": "longo",
- "duracao_alvo_s": 280,
+ "duracao_alvo_s": 450,
  "lingua": "pt-AO",
  "lingua_ecra": "pt-BR",
  "voz": "Kokoro pm_alex",
  "musica": "curiosidade-leve",
  "musica_db": -18,
  "gancho": 3,
- "gancho_texto": "Doze perguntas de <b>geografia</b>. Será que você acerta todas?",
- "gancho_fala": "Doze perguntas de geografia. Será que você acerta todas?",
+ "gancho_texto": "Quinze perguntas de <b>geografia</b>. Será que você acerta todas?",
+ "gancho_fala": "Quinze perguntas de geografia. Será que você acerta todas?",
  "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
  "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
  "fecho": "youtube",
- "total_perguntas": 12,
+ "total_perguntas": 15,
  "paleta": {
   "a": "#041a3a",
   "b": "#1d6fd1",
@@ -30,13 +30,13 @@
  },
  "cor_tema": "#22D3EE",
  "capa": {
-  "texto": "12 PERGUNTAS",
+  "texto": "15 PERGUNTAS",
   "cor": "#facc15",
   "imagem": "assets/capas/quiz_201.png"
  },
  "publicacao": {
-  "titulo_youtube": "Quiz de Geografia: 12 perguntas, quantas você acerta?",
-  "descricao": "Teste seu conhecimento de geografia com 12 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "titulo_youtube": "Quiz de Geografia: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de geografia com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
   "hashtags": [
    "#quiz",
    "#geografia",
@@ -212,6 +212,48 @@
    "narracao": "Qual país africano tem mais habitantes? A, Etiópia. B, Egito. C, África do Sul. D, Nigéria.",
    "pergunta_fala": "Qual país africano tem mais habitantes?",
    "explicacao": "A Nigéria tem mais de 200 milhões de pessoas."
+  },
+  {
+   "pergunta": "Qual é o rio mais longo da Europa?",
+   "opcoes": [
+    "Danúbio",
+    "Reno",
+    "Volga",
+    "Sena"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o rio mais longo da Europa? A, Danúbio. B, Reno. C, Volga. D, Sena.",
+   "pergunta_fala": "Qual é o rio mais longo da Europa?",
+   "explicacao": "O Volga tem cerca de 3.500 quilômetros e corre pela Rússia."
+  },
+  {
+   "pergunta": "Qual é o país mais populoso do mundo?",
+   "opcoes": [
+    "Índia",
+    "China",
+    "Estados Unidos",
+    "Indonésia"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o país mais populoso do mundo? A, Índia. B, China. C, Estados Unidos. D, Indonésia.",
+   "pergunta_fala": "Qual é o país mais populoso do mundo?",
+   "explicacao": "A Índia passou a China em 2023."
+  },
+  {
+   "pergunta": "Qual é a capital da Nova Zelândia?",
+   "opcoes": [
+    "Auckland",
+    "Wellington",
+    "Christchurch",
+    "Dunedin"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a capital da Nova Zelândia? A, Auckland. B, Wellington. C, Christchurch. D, Dunedin.",
+   "pergunta_fala": "Qual é a capital da Nova Zelândia?",
+   "explicacao": "Auckland é maior, mas a capital é Wellington."
   }
  ]
 }
