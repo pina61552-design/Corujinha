@@ -33,7 +33,7 @@
 /* Modelo 1 · Múltipla escolha. Só sabe desenhar UMA pergunta com 4 opções.
    Quem decide o que mostrar e quando é o player + a timeline. */
 const $ = (id) => document.getElementById(id);
-const L = ['A', 'B', 'C'];
+const L = ['A', 'B', 'C', 'D'];
 window.Template = {
   montar(i) {
     const it = VIDEO.conteudo[i], st = $('stage');
@@ -56,7 +56,7 @@ window.Template = {
     if (f.tipo !== 'revelacao') {
       st.classList.remove('revelando');
       $('faixa').className = 'faixa vidro'; $('ficone').textContent = '?';
-      $('ftexto').innerHTML = ((window.VIDEO && window.VIDEO.lingua_ecra === 'pt-BR') ? 'Escolha a sua resposta: <b>A</b>, <b>B</b> ou <b>C</b>. Você tem <b>' + it.tempo + ' segundos</b>!' : 'Escolhe a tua resposta: <b>A</b>, <b>B</b> ou <b>C</b>. Tens <b>' + it.tempo + ' segundos</b>!');
+      $('ftexto').innerHTML = ((window.VIDEO && window.VIDEO.lingua_ecra === 'pt-BR') ? 'Escolha a sua resposta: ' + (it.opcoes.length > 3 ? '<b>A</b>, <b>B</b>, <b>C</b> ou <b>D</b>' : '<b>A</b>, <b>B</b> ou <b>C</b>') + '. Você tem <b>' + it.tempo + ' segundos</b>!' : 'Escolhe a tua resposta: ' + (it.opcoes.length > 3 ? '<b>A</b>, <b>B</b>, <b>C</b> ou <b>D</b>' : '<b>A</b>, <b>B</b> ou <b>C</b>') + '. Tens <b>' + it.tempo + ' segundos</b>!');
       $('coruja').classList.remove('festa'); $('boa').classList.remove('on');
       $('coruja').dataset.estado = f.tipo === 'contagem' ? 'p' : 'n';
       ops.forEach((o) => { o.classList.remove('certa', 'errada', 'destaque'); o.classList.add('pop-entrada'); since(o, leitura.ini); });
@@ -69,7 +69,7 @@ window.Template = {
       const dur = f.fim - f.ini;
       ops.forEach((o, k) => {
         if (pos[k] < 0) return;
-        const ini = dur * (pos[k] / total), fim = k < 3 && pos[k + 1] > 0 ? dur * (pos[k + 1] / total) : dur;
+        const ini = dur * (pos[k] / total), fim = k < ops.length - 1 && pos[k + 1] > 0 ? dur * (pos[k + 1] / total) : dur;
         o.classList.toggle('destaque', local >= ini && local < fim);
       });
     }

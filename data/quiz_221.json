@@ -1,0 +1,188 @@
+{
+ "video_id": "quiz_221",
+ "tipo": "multipla",
+ "titulo": "Quiz de História: 10 perguntas, quantas você acerta?",
+ "tema": "História",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas de <b>história</b>. Poucas pessoas acertam todas!",
+ "gancho_fala": "Dez perguntas de história. Poucas pessoas acertam todas!",
+ "conclusao_texto": "Você sabia mais do que imaginava?",
+ "conclusao_fala": "Que viagem pela história! Volte amanhã, tem um novo desafio esperando por você.",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#2a1204",
+  "b": "#c2570c",
+  "c": "#1c0d03",
+  "vidro": "rgba(255,170,80,.20)",
+  "sombra": "rgba(40,16,2,.6)"
+ },
+ "cor_tema": "#F59E0B",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_221.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de História: 10 perguntas, quantas você acerta?",
+  "descricao": "Quiz de história com 10 perguntas de 4 opções e 10 segundos para responder. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#historia",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Em que ano o Brasil foi descoberto pelos portugueses?",
+   "opcoes": [
+    "1492",
+    "1500",
+    "1530",
+    "1822"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Em que ano o Brasil foi descoberto pelos portugueses? A, 1492. B, 1500. C, 1530. D, 1822.",
+   "pergunta_fala": "Em que ano o Brasil foi descoberto pelos portugueses?",
+   "explicacao": "Pedro Álvares Cabral chegou em 1500."
+  },
+  {
+   "pergunta": "Quem foi o primeiro imperador de Roma?",
+   "opcoes": [
+    "Júlio César",
+    "Nero",
+    "Augusto",
+    "Calígula"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem foi o primeiro imperador de Roma? A, Júlio César. B, Nero. C, Augusto. D, Calígula.",
+   "pergunta_fala": "Quem foi o primeiro imperador de Roma?",
+   "explicacao": "Augusto governou de 27 a.C. a 14 d.C."
+  },
+  {
+   "pergunta": "Em que ano caiu o Muro de Berlim?",
+   "opcoes": [
+    "1961",
+    "1989",
+    "1991",
+    "1975"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Em que ano caiu o Muro de Berlim? A, 1961. B, 1989. C, 1991. D, 1975.",
+   "pergunta_fala": "Em que ano caiu o Muro de Berlim?",
+   "explicacao": "A queda foi em 9 de novembro de 1989."
+  },
+  {
+   "pergunta": "Qual civilização construiu Machu Picchu?",
+   "opcoes": [
+    "Maia",
+    "Asteca",
+    "Inca",
+    "Olmeca"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual civilização construiu Machu Picchu? A, Maia. B, Asteca. C, Inca. D, Olmeca.",
+   "pergunta_fala": "Qual civilização construiu Machu Picchu?",
+   "explicacao": "Os incas a ergueram no século XV."
+  },
+  {
+   "pergunta": "Quem foi o primeiro homem a pisar na Lua?",
+   "opcoes": [
+    "Buzz Aldrin",
+    "Neil Armstrong",
+    "Yuri Gagarin",
+    "Alan Shepard"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem foi o primeiro homem a pisar na Lua? A, Buzz Aldrin. B, Neil Armstrong. C, Yuri Gagarin. D, Alan Shepard.",
+   "pergunta_fala": "Quem foi o primeiro homem a pisar na Lua?",
+   "explicacao": "Foi em 1969, na missão Apollo 11."
+  },
+  {
+   "pergunta": "Em que ano começou a Primeira Guerra Mundial?",
+   "opcoes": [
+    "1905",
+    "1914",
+    "1918",
+    "1939"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Em que ano começou a Primeira Guerra Mundial? A, 1905. B, 1914. C, 1918. D, 1939.",
+   "pergunta_fala": "Em que ano começou a Primeira Guerra Mundial?",
+   "explicacao": "Começou em 1914 e acabou em 1918."
+  },
+  {
+   "pergunta": "Quem pintou a Mona Lisa?",
+   "opcoes": [
+    "Michelangelo",
+    "Rafael",
+    "Da Vinci",
+    "Botticelli"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem pintou a Mona Lisa? A, Michelangelo. B, Rafael. C, Da Vinci. D, Botticelli.",
+   "pergunta_fala": "Quem pintou a Mona Lisa?",
+   "explicacao": "Leonardo da Vinci a pintou há cerca de 500 anos."
+  },
+  {
+   "pergunta": "Que império tinha Constantinopla como capital?",
+   "opcoes": [
+    "Persa",
+    "Bizantino",
+    "Otomano antigo",
+    "Mongol"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Que império tinha Constantinopla como capital? A, Persa. B, Bizantino. C, Otomano antigo. D, Mongol.",
+   "pergunta_fala": "Que império tinha Constantinopla como capital?",
+   "explicacao": "Hoje a cidade se chama Istambul."
+  },
+  {
+   "pergunta": "Em que ano foi proclamada a República do Brasil?",
+   "opcoes": [
+    "1822",
+    "1889",
+    "1930",
+    "1964"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Em que ano foi proclamada a República do Brasil? A, 1822. B, 1889. C, 1930. D, 1964.",
+   "pergunta_fala": "Em que ano foi proclamada a República do Brasil?",
+   "explicacao": "A República foi proclamada em 15 de novembro de 1889."
+  },
+  {
+   "pergunta": "Qual faraó é famoso pela tumba descoberta em 1922?",
+   "opcoes": [
+    "Ramsés II",
+    "Quéops",
+    "Tutancâmon",
+    "Akhenaton"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual faraó é famoso pela tumba descoberta em 1922? A, Ramsés II. B, Quéops. C, Tutancâmon. D, Akhenaton.",
+   "pergunta_fala": "Qual faraó é famoso pela tumba descoberta em 1922?",
+   "explicacao": "Howard Carter achou a tumba de Tutancâmon."
+  }
+ ]
+}

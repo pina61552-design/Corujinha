@@ -136,7 +136,7 @@
           stage.classList.remove('revelando');
           $('faixa').className = 'faixa vidro'; $('ficone').textContent = cfg.iconeInstrucao || '?';
           $('ftexto').innerHTML = cfg.instrucao ? cfg.instrucao(it, tempo) :
-            ((window.VIDEO && window.VIDEO.lingua_ecra === 'pt-BR') ? 'Escolha a sua resposta: <b>A</b>, <b>B</b> ou <b>C</b>. Você tem <b>' + tempo + ' segundos</b>!' : 'Escolhe a tua resposta: <b>A</b>, <b>B</b> ou <b>C</b>. Tens <b>' + tempo + ' segundos</b>!');
+            ((window.VIDEO && window.VIDEO.lingua_ecra === 'pt-BR') ? 'Escolha a sua resposta: ' + (it.opcoes.length > 3 ? '<b>A</b>, <b>B</b>, <b>C</b> ou <b>D</b>' : '<b>A</b>, <b>B</b> ou <b>C</b>') + '. Você tem <b>' + tempo + ' segundos</b>!' : 'Escolhe a tua resposta: ' + (it.opcoes.length > 3 ? '<b>A</b>, <b>B</b>, <b>C</b> ou <b>D</b>' : '<b>A</b>, <b>B</b> ou <b>C</b>') + '. Tens <b>' + tempo + ' segundos</b>!');
           $('coruja').classList.remove('festa'); $('boa').classList.remove('on');
           $('coruja').dataset.estado = f.tipo === 'contagem' ? 'p' : 'n';
           ops.forEach((o) => { o.classList.remove('certa', 'errada', 'destaque'); o.classList.add('pop-entrada'); window.since(o, leitura.ini); });
