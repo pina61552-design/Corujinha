@@ -41,7 +41,7 @@ window.Template = {
     $('contador').innerHTML = 'Pergunta <b>' + (i + 1) + '</b>/' + VIDEO.conteudo.length;
     $('ptexto').textContent = it.pergunta;
     $('cartao').classList.toggle('longa', it.pergunta.length > 70);
-    $('opcoes').classList.add('tres'); $('opcoes').innerHTML = it.opcoes.map((o, k) => '<div class="opcao pop-entrada" style="--i:' + (k + 1) + '"><div class="letra">' + L[k] + '</div><div class="texto' + (o.length > 22 ? ' sm' : '') + '">' + o + '</div><div class="marca">✓</div></div>').join('');
+    $('opcoes').classList.add('tres'); $('opcoes').classList.toggle('quatro', it.opcoes.length === 4); $('opcoes').innerHTML = it.opcoes.map((o, k) => '<div class="opcao pop-entrada" style="--i:' + (k + 1) + '"><div class="letra">' + L[k] + '</div><div class="texto' + (o.length > 22 ? ' sm' : '') + '">' + o + '</div><div class="marca">✓</div></div>').join('');
     const t = $('timer'); t.className = 'timer'; t.style.cssText = '--total:' + it.tempo + ';--dur:' + it.tempo + 's;--seg:' + it.tempo;
     const n = VIDEO.conteudo.length, maxPontos = Math.min(n, 10);
     $('prog').innerHTML = '<span class="rotulo"></span><div class="trilha">' + Array.from({ length: n }, (_, k) => '<i class="seg ' + (k < i ? 'feito' : k === i ? 'agora' : '') + '"></i>').join('') + '</div>';

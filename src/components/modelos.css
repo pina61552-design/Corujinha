@@ -134,3 +134,10 @@
 .stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao .texto{font-size:58px}
 .stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao .texto.sm{font-size:50px}
 .stage[data-formato="9x16"][data-modelo="7"].tem-midia .cartao-pergunta{padding:18px 40px 18px 50px}
+
+/* longo vertical (Página): 4 opções maiores, a ocupar o espaço livre */
+.stage[data-formato="9x16"] .opcoes.quatro{grid-auto-rows:minmax(0,200px)!important;gap:22px;align-content:start}
+.stage[data-formato="9x16"] .opcoes.quatro .opcao{min-height:0}
+.stage[data-formato="9x16"] .opcoes.quatro .letra{width:124px;height:124px;font-size:70px;border-radius:30px}
+.stage[data-formato="9x16"] .opcoes.quatro .texto{font-size:60px}
+.stage[data-formato="9x16"] .opcoes.quatro .texto.sm{font-size:48px}
