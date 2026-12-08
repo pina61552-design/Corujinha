@@ -90,7 +90,7 @@ async function main() {
     '.stage[data-formato="16x9"] .boa{top:auto!important;bottom:360px!important;right:430px!important}' +
     '.stage[data-formato="16x9"] .cena{padding-bottom:calc(var(--base) + 420px)!important}' });   // o Corujinha animado é posto por cima (rig)
   if (a['sem-coruja'] && video.categoria === 'longo') await page.addStyleTag({ content:
-    '.stage[data-formato="9x16"]{--h-opcao:90px!important;--h-pergunta:165px!important}' });   // 4 opcoes acima da coruja animada
+    '.stage[data-formato="9x16"] .opcoes .opcao:nth-child(4){margin-right:440px!important}' });   // a opcao D fica ao lado da coruja animada
   await page.evaluate(() => document.fonts.ready);
   await page.evaluate(() => window.__imagensProntas || true);   // imagens carregadas antes do 1.º fotograma
 
