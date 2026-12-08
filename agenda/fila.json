@@ -538,7 +538,8 @@
   "acao": "publicar",
   "json": "data/quiz_201.json",
   "destinos": "youtube",
-  "plataforma": "youtube"
+  "plataforma": "youtube",
+  "feito": "2026-12-08T18:01:14.485825+00:00"
  },
  {
   "quando_utc": "2026-12-08T08:00:00Z",
