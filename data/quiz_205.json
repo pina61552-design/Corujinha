@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_205",
+ "tipo": "multipla",
+ "titulo": "Quiz de Informática: 15 perguntas, quantas você acerta?",
+ "tema": "Informática",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 450,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Quinze perguntas de <b>informática</b>. Teste agora o seu nível!",
+ "gancho_fala": "Quinze perguntas de informática. Teste agora o seu nível!",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_205.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Informática: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste o seu conhecimento de informática com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#informática",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "O que significa a sigla CPU?",
+   "opcoes": [
+    "Central de Pesquisa",
+    "Computador Pessoal Unificado",
+    "Controle de Programas",
+    "Unidade de Processamento"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "O que significa a sigla CPU? A, Central de Pesquisa. B, Computador Pessoal Unificado. C, Controle de Programas. D, Unidade de Processamento.",
+   "pergunta_fala": "O que significa a sigla CPU?",
+   "explicacao": "A CPU é o cérebro do computador."
+  },
+  {
+   "pergunta": "Qual memória do computador apaga tudo ao desligar?",
+   "opcoes": [
+    "Pen drive",
+    "HD",
+    "SSD",
+    "Memória RAM"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual memória do computador apaga tudo ao desligar? A, Pen drive. B, HD. C, SSD. D, Memória RAM.",
+   "pergunta_fala": "Qual memória do computador apaga tudo ao desligar?",
+   "explicacao": "A RAM guarda os dados do que está em uso."
+  },
+  {
+   "pergunta": "O que significa a sigla USB?",
+   "opcoes": [
+    "United Serial Board",
+    "Unique Storage Bus",
+    "Universal Serial Bus",
+    "Universal System Base"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "O que significa a sigla USB? A, United Serial Board. B, Unique Storage Bus. C, Universal Serial Bus. D, Universal System Base.",
+   "pergunta_fala": "O que significa a sigla USB?",
+   "explicacao": "É a entrada usada para pen drives e carregadores."
+  },
+  {
+   "pergunta": "Qual empresa criou o sistema operacional Windows?",
+   "opcoes": [
+    "Google",
+    "Microsoft",
+    "Apple",
+    "IBM"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual empresa criou o sistema operacional Windows? A, Google. B, Microsoft. C, Apple. D, IBM.",
+   "pergunta_fala": "Qual empresa criou o sistema operacional Windows?",
+   "explicacao": "O Windows foi lançado em 1985."
+  },
+  {
+   "pergunta": "O que significa o www nos endereços de sites?",
+   "opcoes": [
+    "Wide Window Web",
+    "World Wide Web",
+    "World Web Wire",
+    "Web Wide Work"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "O que significa o www nos endereços de sites? A, Wide Window Web. B, World Wide Web. C, World Web Wire. D, Web Wide Work.",
+   "pergunta_fala": "O que significa o www nos endereços de sites?",
+   "explicacao": "Em português: rede mundial de computadores."
+  },
+  {
+   "pergunta": "Quantos megabytes tem 1 gigabyte, em computação?",
+   "opcoes": [
+    "100",
+    "512",
+    "1024",
+    "1000000"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quantos megabytes tem 1 gigabyte, em computação? A, 100. B, 512. C, 1024. D, 1000000.",
+   "pergunta_fala": "Quantos megabytes tem 1 gigabyte, em computação?",
+   "explicacao": "Em computação, cada nível vale 1024 do anterior."
+  },
+  {
+   "pergunta": "Qual destes é uma linguagem de programação?",
+   "opcoes": [
+    "Excel",
+    "Chrome",
+    "Python",
+    "Wi-Fi"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual destes é uma linguagem de programação? A, Excel. B, Chrome. C, Python. D, Wi-Fi.",
+   "pergunta_fala": "Qual destes é uma linguagem de programação?",
+   "explicacao": "Python é muito usada em ciência de dados e IA."
+  },
+  {
+   "pergunta": "Qual é a função de um antivírus?",
+   "opcoes": [
+    "Acelerar a internet",
+    "Esfriar o processador",
+    "Guardar fotos online",
+    "Remover programas maliciosos"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é a função de um antivírus? A, Acelerar a internet. B, Esfriar o processador. C, Guardar fotos online. D, Remover programas maliciosos.",
+   "pergunta_fala": "Qual é a função de um antivírus?",
+   "explicacao": "Ele protege o computador contra ameaças."
+  },
+  {
+   "pergunta": "O que é um bug em programação?",
+   "opcoes": [
+    "Uma rede social",
+    "Um vírus",
+    "Um erro",
+    "Um teclado"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "O que é um bug em programação? A, Uma rede social. B, Um vírus. C, Um erro. D, Um teclado.",
+   "pergunta_fala": "O que é um bug em programação?",
+   "explicacao": "O termo ficou famoso quando um inseto travou um computador antigo."
+  },
+  {
+   "pergunta": "Quem é considerado o criador da World Wide Web?",
+   "opcoes": [
+    "Tim Berners-Lee",
+    "Mark Zuckerberg",
+    "Steve Jobs",
+    "Bill Gates"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quem é considerado o criador da World Wide Web? A, Tim Berners-Lee. B, Mark Zuckerberg. C, Steve Jobs. D, Bill Gates.",
+   "pergunta_fala": "Quem é considerado o criador da World Wide Web?",
+   "explicacao": "Ele propôs a web em 1989."
+  },
+  {
+   "pergunta": "Qual tecnologia liga aparelhos à internet sem cabos?",
+   "opcoes": [
+    "Ethernet",
+    "Wi-Fi",
+    "HDMI",
+    "VGA"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual tecnologia liga aparelhos à internet sem cabos? A, Ethernet. B, Wi-Fi. C, HDMI. D, VGA.",
+   "pergunta_fala": "Qual tecnologia liga aparelhos à internet sem cabos?",
+   "explicacao": "A Ethernet usa cabo de rede."
+  },
+  {
+   "pergunta": "Qual aparelho mostra as imagens do computador?",
+   "opcoes": [
+    "Teclado",
+    "Monitor",
+    "Impressora",
+    "Mouse"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual aparelho mostra as imagens do computador? A, Teclado. B, Monitor. C, Impressora. D, Mouse.",
+   "pergunta_fala": "Qual aparelho mostra as imagens do computador?",
+   "explicacao": "O monitor é a tela do computador."
+  },
+  {
+   "pergunta": "Qual navegador foi criado pelo Google?",
+   "opcoes": [
+    "Chrome",
+    "Safari",
+    "Edge",
+    "Firefox"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual navegador foi criado pelo Google? A, Chrome. B, Safari. C, Edge. D, Firefox.",
+   "pergunta_fala": "Qual navegador foi criado pelo Google?",
+   "explicacao": "O Chrome foi lançado em 2008."
+  },
+  {
+   "pergunta": "Qual sistema numérico os computadores usam por dentro?",
+   "opcoes": [
+    "Romano",
+    "Fracionário",
+    "Binário",
+    "Decimal"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual sistema numérico os computadores usam por dentro? A, Romano. B, Fracionário. C, Binário. D, Decimal.",
+   "pergunta_fala": "Qual sistema numérico os computadores usam por dentro?",
+   "explicacao": "Tudo é feito só de zeros e uns."
+  },
+  {
+   "pergunta": "O que significa a sigla PDF?",
+   "opcoes": [
+    "Print Digital Form",
+    "Portable Document Format",
+    "Public Document File",
+    "Personal Data File"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "O que significa a sigla PDF? A, Print Digital Form. B, Portable Document Format. C, Public Document File. D, Personal Data File.",
+   "pergunta_fala": "O que significa a sigla PDF?",
+   "explicacao": "Em português: formato de documento portátil."
+  }
+ ]
+}

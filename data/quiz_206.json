@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_206",
+ "tipo": "multipla",
+ "titulo": "Quiz de Corpo Humano: 15 perguntas, quantas você acerta?",
+ "tema": "Corpo Humano",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 450,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Quinze perguntas sobre o <b>corpo humano</b>. Você conhece o seu?",
+ "gancho_fala": "Quinze perguntas sobre o corpo humano. Você conhece o seu?",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_206.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Corpo Humano: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste o seu conhecimento de corpo humano com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#corpohumano",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Quantos ossos tem o corpo de um adulto?",
+   "opcoes": [
+    "156",
+    "206",
+    "256",
+    "306"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quantos ossos tem o corpo de um adulto? A, 156. B, 206. C, 256. D, 306.",
+   "pergunta_fala": "Quantos ossos tem o corpo de um adulto?",
+   "explicacao": "Os bebês nascem com mais de 300 ossos, que se juntam depois."
+  },
+  {
+   "pergunta": "Qual é o maior órgão do corpo humano?",
+   "opcoes": [
+    "Pele",
+    "Pulmão",
+    "Coração",
+    "Fígado"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o maior órgão do corpo humano? A, Pele. B, Pulmão. C, Coração. D, Fígado.",
+   "pergunta_fala": "Qual é o maior órgão do corpo humano?",
+   "explicacao": "A pele cobre o corpo todo."
+  },
+  {
+   "pergunta": "Qual órgão bombeia o sangue pelo corpo?",
+   "opcoes": [
+    "Fígado",
+    "Coração",
+    "Rim",
+    "Pulmão"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual órgão bombeia o sangue pelo corpo? A, Fígado. B, Coração. C, Rim. D, Pulmão.",
+   "pergunta_fala": "Qual órgão bombeia o sangue pelo corpo?",
+   "explicacao": "O coração bate cerca de cem mil vezes por dia."
+  },
+  {
+   "pergunta": "Quantas câmaras tem o coração humano?",
+   "opcoes": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quantas câmaras tem o coração humano? A, 2. B, 3. C, 4. D, 5.",
+   "pergunta_fala": "Quantas câmaras tem o coração humano?",
+   "explicacao": "São dois átrios e dois ventrículos."
+  },
+  {
+   "pergunta": "Qual é o osso mais longo do corpo humano?",
+   "opcoes": [
+    "Costela",
+    "Fêmur",
+    "Tíbia",
+    "Úmero"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o osso mais longo do corpo humano? A, Costela. B, Fêmur. C, Tíbia. D, Úmero.",
+   "pergunta_fala": "Qual é o osso mais longo do corpo humano?",
+   "explicacao": "O fêmur fica na coxa."
+  },
+  {
+   "pergunta": "Qual gás o sangue leva dos pulmões para as células?",
+   "opcoes": [
+    "Nitrogênio",
+    "Gás carbônico",
+    "Oxigênio",
+    "Hélio"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual gás o sangue leva dos pulmões para as células? A, Nitrogênio. B, Gás carbônico. C, Oxigênio. D, Hélio.",
+   "pergunta_fala": "Qual gás o sangue leva dos pulmões para as células?",
+   "explicacao": "As células usam o oxigênio para gerar energia."
+  },
+  {
+   "pergunta": "Qual é a função dos rins?",
+   "opcoes": [
+    "Bombear o sangue",
+    "Filtrar o sangue",
+    "Digerir proteínas",
+    "Produzir bile"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a função dos rins? A, Bombear o sangue. B, Filtrar o sangue. C, Digerir proteínas. D, Produzir bile.",
+   "pergunta_fala": "Qual é a função dos rins?",
+   "explicacao": "Os rins filtram o sangue e produzem urina. Temos dois."
+  },
+  {
+   "pergunta": "Qual vitamina o corpo produz com a luz do sol?",
+   "opcoes": [
+    "Vitamina C",
+    "Vitamina A",
+    "Vitamina D",
+    "Vitamina B12"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual vitamina o corpo produz com a luz do sol? A, Vitamina C. B, Vitamina A. C, Vitamina D. D, Vitamina B12.",
+   "pergunta_fala": "Qual vitamina o corpo produz com a luz do sol?",
+   "explicacao": "A vitamina D ajuda a fixar o cálcio nos ossos."
+  },
+  {
+   "pergunta": "Qual parte do cérebro controla o equilíbrio e a coordenação?",
+   "opcoes": [
+    "Hipófise",
+    "Lobo occipital",
+    "Cerebelo",
+    "Bulbo"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual parte do cérebro controla o equilíbrio e a coordenação? A, Hipófise. B, Lobo occipital. C, Cerebelo. D, Bulbo.",
+   "pergunta_fala": "Qual parte do cérebro controla o equilíbrio e a coordenação?",
+   "explicacao": "O cerebelo fica na parte de trás da cabeça."
+  },
+  {
+   "pergunta": "Quantos dentes tem um adulto com dentição completa?",
+   "opcoes": [
+    "28",
+    "30",
+    "32",
+    "36"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quantos dentes tem um adulto com dentição completa? A, 28. B, 30. C, 32. D, 36.",
+   "pergunta_fala": "Quantos dentes tem um adulto com dentição completa?",
+   "explicacao": "Isso inclui os quatro dentes do siso."
+  },
+  {
+   "pergunta": "Qual é o menor osso do corpo humano?",
+   "opcoes": [
+    "Estribo",
+    "Rádio",
+    "Costela",
+    "Clavícula"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o menor osso do corpo humano? A, Estribo. B, Rádio. C, Costela. D, Clavícula.",
+   "pergunta_fala": "Qual é o menor osso do corpo humano?",
+   "explicacao": "O estribo fica dentro do ouvido."
+  },
+  {
+   "pergunta": "Qual tipo de sangue é considerado doador universal?",
+   "opcoes": [
+    "O negativo",
+    "AB positivo",
+    "B negativo",
+    "A positivo"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual tipo de sangue é considerado doador universal? A, O negativo. B, AB positivo. C, B negativo. D, A positivo.",
+   "pergunta_fala": "Qual tipo de sangue é considerado doador universal?",
+   "explicacao": "O sangue O negativo pode ser doado a quase todos."
+  },
+  {
+   "pergunta": "Onde acontece a maior parte da absorção de nutrientes?",
+   "opcoes": [
+    "Esôfago",
+    "Estômago",
+    "Intestino delgado",
+    "Intestino grosso"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Onde acontece a maior parte da absorção de nutrientes? A, Esôfago. B, Estômago. C, Intestino delgado. D, Intestino grosso.",
+   "pergunta_fala": "Onde acontece a maior parte da absorção de nutrientes?",
+   "explicacao": "O intestino delgado tem cerca de seis metros."
+  },
+  {
+   "pergunta": "Qual parte do olho controla a quantidade de luz que entra?",
+   "opcoes": [
+    "Retina",
+    "Íris",
+    "Córnea",
+    "Cristalino"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual parte do olho controla a quantidade de luz que entra? A, Retina. B, Íris. C, Córnea. D, Cristalino.",
+   "pergunta_fala": "Qual parte do olho controla a quantidade de luz que entra?",
+   "explicacao": "A íris muda o tamanho da pupila."
+  },
+  {
+   "pergunta": "Quantos litros de sangue tem, em média, um adulto?",
+   "opcoes": [
+    "2 litros",
+    "5 litros",
+    "8 litros",
+    "10 litros"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quantos litros de sangue tem, em média, um adulto? A, 2 litros. B, 5 litros. C, 8 litros. D, 10 litros.",
+   "pergunta_fala": "Quantos litros de sangue tem, em média, um adulto?",
+   "explicacao": "São cerca de cinco litros de sangue."
+  }
+ ]
+}

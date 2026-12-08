@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_202",
+ "tipo": "multipla",
+ "titulo": "Quiz de História: 15 perguntas, quantas você acerta?",
+ "tema": "História",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 450,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Quinze perguntas de <b>história</b>. Você consegue acertar todas?",
+ "gancho_fala": "Quinze perguntas de história. Você consegue acertar todas?",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#2a1204",
+  "b": "#c2570c",
+  "c": "#1c0d03",
+  "vidro": "rgba(255,170,80,.20)",
+  "sombra": "rgba(40,16,2,.6)"
+ },
+ "cor_tema": "#F59E0B",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_202.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de História: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste o seu conhecimento de história com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#história",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Em que ano começou a Primeira Guerra Mundial?",
+   "opcoes": [
+    "1905",
+    "1914",
+    "1918",
+    "1939"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Em que ano começou a Primeira Guerra Mundial? A, 1905. B, 1914. C, 1918. D, 1939.",
+   "pergunta_fala": "Em que ano começou a Primeira Guerra Mundial?",
+   "explicacao": "A guerra começou em 1914, depois do assassinato do arquiduque Francisco Fernando."
+  },
+  {
+   "pergunta": "Quem foi o primeiro presidente dos Estados Unidos?",
+   "opcoes": [
+    "Abraham Lincoln",
+    "Thomas Jefferson",
+    "John Adams",
+    "George Washington"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem foi o primeiro presidente dos Estados Unidos? A, Abraham Lincoln. B, Thomas Jefferson. C, John Adams. D, George Washington.",
+   "pergunta_fala": "Quem foi o primeiro presidente dos Estados Unidos?",
+   "explicacao": "George Washington governou de 1789 a 1797."
+  },
+  {
+   "pergunta": "Qual civilização construiu as pirâmides de Gizé?",
+   "opcoes": [
+    "Grega",
+    "Maia",
+    "Romana",
+    "Egípcia"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual civilização construiu as pirâmides de Gizé? A, Grega. B, Maia. C, Romana. D, Egípcia.",
+   "pergunta_fala": "Qual civilização construiu as pirâmides de Gizé?",
+   "explicacao": "Os egípcios as construíram há mais de quatro mil anos."
+  },
+  {
+   "pergunta": "Em que ano o ser humano pisou na Lua pela primeira vez?",
+   "opcoes": [
+    "1959",
+    "1965",
+    "1969",
+    "1975"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Em que ano o ser humano pisou na Lua pela primeira vez? A, 1959. B, 1965. C, 1969. D, 1975.",
+   "pergunta_fala": "Em que ano o ser humano pisou na Lua pela primeira vez?",
+   "explicacao": "A missão Apollo 11 chegou à Lua em 1969."
+  },
+  {
+   "pergunta": "Qual foi a capital do Império Romano?",
+   "opcoes": [
+    "Alexandria",
+    "Cartago",
+    "Atenas",
+    "Roma"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual foi a capital do Império Romano? A, Alexandria. B, Cartago. C, Atenas. D, Roma.",
+   "pergunta_fala": "Qual foi a capital do Império Romano?",
+   "explicacao": "Roma foi o centro do império durante séculos."
+  },
+  {
+   "pergunta": "Quem chegou à América em 1492, navegando pela Espanha?",
+   "opcoes": [
+    "Américo Vespúcio",
+    "Vasco da Gama",
+    "Fernão de Magalhães",
+    "Cristóvão Colombo"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem chegou à América em 1492, navegando pela Espanha? A, Américo Vespúcio. B, Vasco da Gama. C, Fernão de Magalhães. D, Cristóvão Colombo.",
+   "pergunta_fala": "Quem chegou à América em 1492, navegando pela Espanha?",
+   "explicacao": "Colombo chegou ao continente americano em 1492."
+  },
+  {
+   "pergunta": "Em que ano caiu o Muro de Berlim?",
+   "opcoes": [
+    "1979",
+    "1985",
+    "1989",
+    "1991"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Em que ano caiu o Muro de Berlim? A, 1979. B, 1985. C, 1989. D, 1991.",
+   "pergunta_fala": "Em que ano caiu o Muro de Berlim?",
+   "explicacao": "O muro caiu em 9 de novembro de 1989."
+  },
+  {
+   "pergunta": "Quem liderou a luta pacífica pela independência da Índia?",
+   "opcoes": [
+    "Napoleão",
+    "Simón Bolívar",
+    "Mahatma Gandhi",
+    "Gengis Khan"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem liderou a luta pacífica pela independência da Índia? A, Napoleão. B, Simón Bolívar. C, Mahatma Gandhi. D, Gengis Khan.",
+   "pergunta_fala": "Quem liderou a luta pacífica pela independência da Índia?",
+   "explicacao": "A Índia tornou-se independente em 1947."
+  },
+  {
+   "pergunta": "Qual navio famoso afundou em 1912, na viagem inaugural?",
+   "opcoes": [
+    "Lusitania",
+    "Titanic",
+    "Britannic",
+    "Bismarck"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual navio famoso afundou em 1912, na viagem inaugural? A, Lusitania. B, Titanic. C, Britannic. D, Bismarck.",
+   "pergunta_fala": "Qual navio famoso afundou em 1912, na viagem inaugural?",
+   "explicacao": "O Titanic bateu num iceberg em abril de 1912."
+  },
+  {
+   "pergunta": "Em que século aconteceu a Revolução Francesa?",
+   "opcoes": [
+    "Século 16",
+    "Século 19",
+    "Século 17",
+    "Século 18"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Em que século aconteceu a Revolução Francesa? A, Século 16. B, Século 19. C, Século 17. D, Século 18.",
+   "pergunta_fala": "Em que século aconteceu a Revolução Francesa?",
+   "explicacao": "Ela começou em 1789, no século 18."
+  },
+  {
+   "pergunta": "Qual país colonizou Angola?",
+   "opcoes": [
+    "Espanha",
+    "Portugal",
+    "Reino Unido",
+    "França"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual país colonizou Angola? A, Espanha. B, Portugal. C, Reino Unido. D, França.",
+   "pergunta_fala": "Qual país colonizou Angola?",
+   "explicacao": "Angola tornou-se independente de Portugal em 1975."
+  },
+  {
+   "pergunta": "Qual povo construiu a cidade de Machu Picchu?",
+   "opcoes": [
+    "Incas",
+    "Maias",
+    "Astecas",
+    "Olmecas"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual povo construiu a cidade de Machu Picchu? A, Incas. B, Maias. C, Astecas. D, Olmecas.",
+   "pergunta_fala": "Qual povo construiu a cidade de Machu Picchu?",
+   "explicacao": "Machu Picchu fica nos Andes, no Peru."
+  },
+  {
+   "pergunta": "Como se chamava o regime de segregação racial na África do Sul?",
+   "opcoes": [
+    "Colonialismo",
+    "Fascismo",
+    "Apartheid",
+    "Feudalismo"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Como se chamava o regime de segregação racial na África do Sul? A, Colonialismo. B, Fascismo. C, Apartheid. D, Feudalismo.",
+   "pergunta_fala": "Como se chamava o regime de segregação racial na África do Sul?",
+   "explicacao": "O apartheid terminou na década de 1990."
+  },
+  {
+   "pergunta": "Em que ano terminou a Segunda Guerra Mundial?",
+   "opcoes": [
+    "1943",
+    "1945",
+    "1948",
+    "1950"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Em que ano terminou a Segunda Guerra Mundial? A, 1943. B, 1945. C, 1948. D, 1950.",
+   "pergunta_fala": "Em que ano terminou a Segunda Guerra Mundial?",
+   "explicacao": "A guerra acabou em 1945."
+  },
+  {
+   "pergunta": "Quem foi o primeiro ser humano a viajar ao espaço?",
+   "opcoes": [
+    "Alan Shepard",
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Iuri Gagarin"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem foi o primeiro ser humano a viajar ao espaço? A, Alan Shepard. B, Neil Armstrong. C, Buzz Aldrin. D, Iuri Gagarin.",
+   "pergunta_fala": "Quem foi o primeiro ser humano a viajar ao espaço?",
+   "explicacao": "Gagarin deu uma volta à Terra em 1961."
+  }
+ ]
+}

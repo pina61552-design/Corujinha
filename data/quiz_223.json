@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_223",
+ "tipo": "multipla",
+ "titulo": "Quiz de Química: 10 perguntas, quantas você acerta?",
+ "tema": "Química",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas de <b>química</b>. Você lembra das aulas?",
+ "gancho_fala": "Dez perguntas de química. Você lembra das aulas?",
+ "conclusao_texto": "AMANHÃ, OUTRO DESAFIO",
+ "conclusao_fala": "Volte amanhã: o Corujinha já preparou outro desafio.",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#041a3a",
+  "b": "#1d6fd1",
+  "c": "#031530",
+  "vidro": "rgba(80,160,255,.20)",
+  "sombra": "rgba(2,12,40,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_223.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Química: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste o seu conhecimento de química com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#química",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é o símbolo químico do oxigênio?",
+   "opcoes": [
+    "Ox",
+    "Oi",
+    "O",
+    "Og"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o símbolo químico do oxigênio? A, Ox. B, Oi. C, O. D, Og.",
+   "pergunta_fala": "Qual é o símbolo químico do oxigênio?",
+   "explicacao": "O oxigênio é essencial à vida."
+  },
+  {
+   "pergunta": "Qual é o símbolo químico da prata?",
+   "opcoes": [
+    "Si",
+    "Ag",
+    "Pr",
+    "Pt"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o símbolo químico da prata? A, Si. B, Ag. C, Pr. D, Pt.",
+   "pergunta_fala": "Qual é o símbolo químico da prata?",
+   "explicacao": "Ag vem do latim argentum."
+  },
+  {
+   "pergunta": "Qual gás as plantas liberam na fotossíntese?",
+   "opcoes": [
+    "Oxigênio",
+    "Gás carbônico",
+    "Metano",
+    "Nitrogênio"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual gás as plantas liberam na fotossíntese? A, Oxigênio. B, Gás carbônico. C, Metano. D, Nitrogênio.",
+   "pergunta_fala": "Qual gás as plantas liberam na fotossíntese?",
+   "explicacao": "Elas absorvem gás carbônico e liberam oxigênio."
+  },
+  {
+   "pergunta": "Quantos átomos de hidrogênio tem uma molécula de água?",
+   "opcoes": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quantos átomos de hidrogênio tem uma molécula de água? A, 1. B, 2. C, 3. D, 4.",
+   "pergunta_fala": "Quantos átomos de hidrogênio tem uma molécula de água?",
+   "explicacao": "A fórmula é H2O."
+  },
+  {
+   "pergunta": "Qual é o elemento mais leve que existe?",
+   "opcoes": [
+    "Hidrogênio",
+    "Lítio",
+    "Carbono",
+    "Hélio"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o elemento mais leve que existe? A, Hidrogênio. B, Lítio. C, Carbono. D, Hélio.",
+   "pergunta_fala": "Qual é o elemento mais leve que existe?",
+   "explicacao": "Ele tem apenas um próton."
+  },
+  {
+   "pergunta": "Como se chama a passagem da água líquida para vapor?",
+   "opcoes": [
+    "Condensação",
+    "Fusão",
+    "Evaporação",
+    "Solidificação"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Como se chama a passagem da água líquida para vapor? A, Condensação. B, Fusão. C, Evaporação. D, Solidificação.",
+   "pergunta_fala": "Como se chama a passagem da água líquida para vapor?",
+   "explicacao": "O calor acelera a evaporação."
+  },
+  {
+   "pergunta": "O diamante é feito de qual elemento?",
+   "opcoes": [
+    "Silício",
+    "Cálcio",
+    "Carbono",
+    "Ouro"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "O diamante é feito de qual elemento? A, Silício. B, Cálcio. C, Carbono. D, Ouro.",
+   "pergunta_fala": "O diamante é feito de qual elemento?",
+   "explicacao": "O grafite do lápis também é feito de carbono."
+  },
+  {
+   "pergunta": "Qual é o nome químico do sal de cozinha?",
+   "opcoes": [
+    "Cloreto de sódio",
+    "Sulfato de cobre",
+    "Bicarbonato de sódio",
+    "Carbonato de cálcio"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o nome químico do sal de cozinha? A, Cloreto de sódio. B, Sulfato de cobre. C, Bicarbonato de sódio. D, Carbonato de cálcio.",
+   "pergunta_fala": "Qual é o nome químico do sal de cozinha?",
+   "explicacao": "É formado por sódio e cloro."
+  },
+  {
+   "pergunta": "Qual valor de pH indica uma substância ácida?",
+   "opcoes": [
+    "Igual a 14",
+    "Igual a 7",
+    "Maior que 7",
+    "Menor que 7"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual valor de pH indica uma substância ácida? A, Igual a 14. B, Igual a 7. C, Maior que 7. D, Menor que 7.",
+   "pergunta_fala": "Qual valor de pH indica uma substância ácida?",
+   "explicacao": "O limão é um bom exemplo de ácido."
+  },
+  {
+   "pergunta": "Qual metal é mais usado em fios elétricos?",
+   "opcoes": [
+    "Zinco",
+    "Chumbo",
+    "Cobre",
+    "Mercúrio"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual metal é mais usado em fios elétricos? A, Zinco. B, Chumbo. C, Cobre. D, Mercúrio.",
+   "pergunta_fala": "Qual metal é mais usado em fios elétricos?",
+   "explicacao": "O cobre conduz muito bem a eletricidade."
+  }
+ ],
+ "final_tipo": "6_teaser"
+}

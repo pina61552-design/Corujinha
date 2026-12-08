@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_226",
+ "tipo": "multipla",
+ "titulo": "Quiz de Animais: 10 perguntas, quantas você acerta?",
+ "tema": "Animais",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas sobre <b>animais</b>. Qual será o seu resultado?",
+ "gancho_fala": "Dez perguntas sobre animais. Qual será o seu resultado?",
+ "conclusao_texto": "E SE FOSSE MAIS DIFÍCIL?",
+ "conclusao_fala": "E se a próxima pergunta fosse ainda mais difícil?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#2a1204",
+  "b": "#c2570c",
+  "c": "#1c0d03",
+  "vidro": "rgba(255,170,80,.20)",
+  "sombra": "rgba(40,16,2,.6)"
+ },
+ "cor_tema": "#F59E0B",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_226.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Animais: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste o seu conhecimento de animais com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#animais",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é o animal terrestre mais rápido?",
+   "opcoes": [
+    "Cavalo",
+    "Antílope",
+    "Leão",
+    "Guepardo"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o animal terrestre mais rápido? A, Cavalo. B, Antílope. C, Leão. D, Guepardo.",
+   "pergunta_fala": "Qual é o animal terrestre mais rápido?",
+   "explicacao": "O guepardo passa de 100 km por hora."
+  },
+  {
+   "pergunta": "Qual é o maior felino do mundo?",
+   "opcoes": [
+    "Leão",
+    "Tigre",
+    "Leopardo",
+    "Onça-pintada"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o maior felino do mundo? A, Leão. B, Tigre. C, Leopardo. D, Onça-pintada.",
+   "pergunta_fala": "Qual é o maior felino do mundo?",
+   "explicacao": "O tigre-de-bengala pode passar de 200 quilos."
+  },
+  {
+   "pergunta": "Qual ave não voa e vive na Antártida?",
+   "opcoes": [
+    "Avestruz",
+    "Pavão",
+    "Flamingo",
+    "Pinguim"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual ave não voa e vive na Antártida? A, Avestruz. B, Pavão. C, Flamingo. D, Pinguim.",
+   "pergunta_fala": "Qual ave não voa e vive na Antártida?",
+   "explicacao": "O pinguim nada muito bem."
+  },
+  {
+   "pergunta": "Quantas patas tem uma aranha?",
+   "opcoes": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quantas patas tem uma aranha? A, 4. B, 6. C, 8. D, 10.",
+   "pergunta_fala": "Quantas patas tem uma aranha?",
+   "explicacao": "Os insetos têm seis patas."
+  },
+  {
+   "pergunta": "Qual mamífero põe ovos?",
+   "opcoes": [
+    "Morcego",
+    "Canguru",
+    "Ornitorrinco",
+    "Golfinho"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual mamífero põe ovos? A, Morcego. B, Canguru. C, Ornitorrinco. D, Golfinho.",
+   "pergunta_fala": "Qual mamífero põe ovos?",
+   "explicacao": "Ele vive na Austrália."
+  },
+  {
+   "pergunta": "Qual animal carrega o filhote numa bolsa e anda aos pulos?",
+   "opcoes": [
+    "Esquilo",
+    "Lobo",
+    "Coelho",
+    "Canguru"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual animal carrega o filhote numa bolsa e anda aos pulos? A, Esquilo. B, Lobo. C, Coelho. D, Canguru.",
+   "pergunta_fala": "Qual animal carrega o filhote numa bolsa e anda aos pulos?",
+   "explicacao": "O filhote de canguru é muito pequeno ao nascer."
+  },
+  {
+   "pergunta": "Qual é o único mamífero que voa de verdade?",
+   "opcoes": [
+    "Esquilo-voador",
+    "Morcego",
+    "Pinguim",
+    "Gambá"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o único mamífero que voa de verdade? A, Esquilo-voador. B, Morcego. C, Pinguim. D, Gambá.",
+   "pergunta_fala": "Qual é o único mamífero que voa de verdade?",
+   "explicacao": "O esquilo-voador apenas plana."
+  },
+  {
+   "pergunta": "Qual animal produz mel?",
+   "opcoes": [
+    "Joaninha",
+    "Vespa",
+    "Abelha",
+    "Formiga"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual animal produz mel? A, Joaninha. B, Vespa. C, Abelha. D, Formiga.",
+   "pergunta_fala": "Qual animal produz mel?",
+   "explicacao": "As abelhas fazem mel com o néctar das flores."
+  },
+  {
+   "pergunta": "Qual é o maior animal terrestre?",
+   "opcoes": [
+    "Hipopótamo",
+    "Rinoceronte",
+    "Girafa",
+    "Elefante-africano"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o maior animal terrestre? A, Hipopótamo. B, Rinoceronte. C, Girafa. D, Elefante-africano.",
+   "pergunta_fala": "Qual é o maior animal terrestre?",
+   "explicacao": "Ele pode pesar mais de 6 toneladas."
+  },
+  {
+   "pergunta": "Qual animal tem o corpo com listras pretas e brancas?",
+   "opcoes": [
+    "Onça",
+    "Panda",
+    "Leopardo",
+    "Zebra"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual animal tem o corpo com listras pretas e brancas? A, Onça. B, Panda. C, Leopardo. D, Zebra.",
+   "pergunta_fala": "Qual animal tem o corpo com listras pretas e brancas?",
+   "explicacao": "Cada zebra tem um padrão de listras único."
+  }
+ ],
+ "final_tipo": "5_reflexao"
+}

@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_225",
+ "tipo": "multipla",
+ "titulo": "Quiz de Ciência: 10 perguntas, quantas você acerta?",
+ "tema": "Ciência",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas de <b>ciência</b>. Poucos acertam tudo!",
+ "gancho_fala": "Dez perguntas de ciência. Poucos acertam tudo!",
+ "conclusao_texto": "PARA GUARDAR",
+ "conclusao_fala": "Para guardar: em ciência, nem sempre a primeira ideia é a certa.",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_225.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Ciência: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste o seu conhecimento de ciência com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#ciência",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual planeta é conhecido como planeta vermelho?",
+   "opcoes": [
+    "Júpiter",
+    "Marte",
+    "Saturno",
+    "Vênus"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual planeta é conhecido como planeta vermelho? A, Júpiter. B, Marte. C, Saturno. D, Vênus.",
+   "pergunta_fala": "Qual planeta é conhecido como planeta vermelho?",
+   "explicacao": "A cor vem do óxido de ferro na superfície."
+  },
+  {
+   "pergunta": "Qual é o planeta mais próximo do Sol?",
+   "opcoes": [
+    "Marte",
+    "Mercúrio",
+    "Vênus",
+    "Terra"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o planeta mais próximo do Sol? A, Marte. B, Mercúrio. C, Vênus. D, Terra.",
+   "pergunta_fala": "Qual é o planeta mais próximo do Sol?",
+   "explicacao": "Mercúrio dá uma volta no Sol em 88 dias."
+  },
+  {
+   "pergunta": "Quantos planetas tem o Sistema Solar?",
+   "opcoes": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quantos planetas tem o Sistema Solar? A, 7. B, 8. C, 9. D, 10.",
+   "pergunta_fala": "Quantos planetas tem o Sistema Solar?",
+   "explicacao": "Plutão hoje é considerado planeta anão."
+  },
+  {
+   "pergunta": "Qual é a estrela do nosso Sistema Solar?",
+   "opcoes": [
+    "Sol",
+    "Vênus",
+    "Lua",
+    "Polaris"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é a estrela do nosso Sistema Solar? A, Sol. B, Vênus. C, Lua. D, Polaris.",
+   "pergunta_fala": "Qual é a estrela do nosso Sistema Solar?",
+   "explicacao": "O Sol contém quase toda a massa do sistema."
+  },
+  {
+   "pergunta": "Qual é o maior planeta do Sistema Solar?",
+   "opcoes": [
+    "Júpiter",
+    "Saturno",
+    "Netuno",
+    "Terra"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o maior planeta do Sistema Solar? A, Júpiter. B, Saturno. C, Netuno. D, Terra.",
+   "pergunta_fala": "Qual é o maior planeta do Sistema Solar?",
+   "explicacao": "Cabem mais de mil Terras dentro de Júpiter."
+  },
+  {
+   "pergunta": "Qual satélite natural gira ao redor da Terra?",
+   "opcoes": [
+    "Europa",
+    "Titã",
+    "Fobos",
+    "Lua"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual satélite natural gira ao redor da Terra? A, Europa. B, Titã. C, Fobos. D, Lua.",
+   "pergunta_fala": "Qual satélite natural gira ao redor da Terra?",
+   "explicacao": "A Lua leva cerca de 27 dias para dar uma volta."
+  },
+  {
+   "pergunta": "Como se chama a nossa galáxia?",
+   "opcoes": [
+    "Sombreiro",
+    "Andrômeda",
+    "Via Láctea",
+    "Triângulo"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Como se chama a nossa galáxia? A, Sombreiro. B, Andrômeda. C, Via Láctea. D, Triângulo.",
+   "pergunta_fala": "Como se chama a nossa galáxia?",
+   "explicacao": "A Via Láctea tem bilhões de estrelas."
+  },
+  {
+   "pergunta": "Qual planeta é famoso pelos seus anéis?",
+   "opcoes": [
+    "Vênus",
+    "Marte",
+    "Mercúrio",
+    "Saturno"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual planeta é famoso pelos seus anéis? A, Vênus. B, Marte. C, Mercúrio. D, Saturno.",
+   "pergunta_fala": "Qual planeta é famoso pelos seus anéis?",
+   "explicacao": "Os anéis são feitos de gelo e rocha."
+  },
+  {
+   "pergunta": "Qual animal é o maior do mundo?",
+   "opcoes": [
+    "Baleia-azul",
+    "Elefante-africano",
+    "Girafa",
+    "Tubarão-baleia"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual animal é o maior do mundo? A, Baleia-azul. B, Elefante-africano. C, Girafa. D, Tubarão-baleia.",
+   "pergunta_fala": "Qual animal é o maior do mundo?",
+   "explicacao": "A baleia-azul pode passar de 25 metros."
+  },
+  {
+   "pergunta": "Quem descobriu a penicilina?",
+   "opcoes": [
+    "Charles Darwin",
+    "Marie Curie",
+    "Alexander Fleming",
+    "Louis Pasteur"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem descobriu a penicilina? A, Charles Darwin. B, Marie Curie. C, Alexander Fleming. D, Louis Pasteur.",
+   "pergunta_fala": "Quem descobriu a penicilina?",
+   "explicacao": "A descoberta foi em 1928."
+  }
+ ],
+ "final_tipo": "4_resumo"
+}

@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_203",
+ "tipo": "multipla",
+ "titulo": "Quiz de Física: 15 perguntas, quantas você acerta?",
+ "tema": "Física",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 450,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Quinze perguntas de <b>física</b>. Será que você aguenta?",
+ "gancho_fala": "Quinze perguntas de física. Será que você aguenta?",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_203.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Física: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste o seu conhecimento de física com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#física",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é a unidade de força no Sistema Internacional?",
+   "opcoes": [
+    "Newton",
+    "Pascal",
+    "Watt",
+    "Joule"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é a unidade de força no Sistema Internacional? A, Newton. B, Pascal. C, Watt. D, Joule.",
+   "pergunta_fala": "Qual é a unidade de força no Sistema Internacional?",
+   "explicacao": "A unidade homenageia Isaac Newton."
+  },
+  {
+   "pergunta": "Qual é a velocidade aproximada da luz no vácuo?",
+   "opcoes": [
+    "3 milhões km/s",
+    "300 mil km/s",
+    "150 mil km/s",
+    "30 mil km/s"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a velocidade aproximada da luz no vácuo? A, 3 milhões km/s. B, 300 mil km/s. C, 150 mil km/s. D, 30 mil km/s.",
+   "pergunta_fala": "Qual é a velocidade aproximada da luz no vácuo?",
+   "explicacao": "A luz percorre cerca de 300 mil quilômetros por segundo."
+  },
+  {
+   "pergunta": "Quem formulou a lei da gravitação universal?",
+   "opcoes": [
+    "Galileu Galilei",
+    "Isaac Newton",
+    "Albert Einstein",
+    "Nikola Tesla"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem formulou a lei da gravitação universal? A, Galileu Galilei. B, Isaac Newton. C, Albert Einstein. D, Nikola Tesla.",
+   "pergunta_fala": "Quem formulou a lei da gravitação universal?",
+   "explicacao": "Newton explicou a gravidade no século 17."
+  },
+  {
+   "pergunta": "Qual estado da matéria tem forma e volume definidos?",
+   "opcoes": [
+    "Sólido",
+    "Plasma",
+    "Líquido",
+    "Gasoso"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual estado da matéria tem forma e volume definidos? A, Sólido. B, Plasma. C, Líquido. D, Gasoso.",
+   "pergunta_fala": "Qual estado da matéria tem forma e volume definidos?",
+   "explicacao": "Nos sólidos as partículas ficam bem presas."
+  },
+  {
+   "pergunta": "Qual grandeza mede o quanto algo está quente ou frio?",
+   "opcoes": [
+    "Densidade",
+    "Temperatura",
+    "Velocidade",
+    "Pressão"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual grandeza mede o quanto algo está quente ou frio? A, Densidade. B, Temperatura. C, Velocidade. D, Pressão.",
+   "pergunta_fala": "Qual grandeza mede o quanto algo está quente ou frio?",
+   "explicacao": "A temperatura mede a agitação das partículas."
+  },
+  {
+   "pergunta": "A que temperatura a água ferve ao nível do mar?",
+   "opcoes": [
+    "80 graus Celsius",
+    "90 graus Celsius",
+    "100 graus Celsius",
+    "120 graus Celsius"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "A que temperatura a água ferve ao nível do mar? A, 80 graus Celsius. B, 90 graus Celsius. C, 100 graus Celsius. D, 120 graus Celsius.",
+   "pergunta_fala": "A que temperatura a água ferve ao nível do mar?",
+   "explicacao": "Em altitudes maiores ela ferve a uma temperatura menor."
+  },
+  {
+   "pergunta": "O som se propaga no vácuo?",
+   "opcoes": [
+    "Sim",
+    "Só de dia",
+    "Não",
+    "Só à noite"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "O som se propaga no vácuo? A, Sim. B, Só de dia. C, Não. D, Só à noite.",
+   "pergunta_fala": "O som se propaga no vácuo?",
+   "explicacao": "O som precisa de ar, água ou outro meio para viajar."
+  },
+  {
+   "pergunta": "Quem criou a teoria da relatividade?",
+   "opcoes": [
+    "Isaac Newton",
+    "Marie Curie",
+    "Stephen Hawking",
+    "Albert Einstein"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem criou a teoria da relatividade? A, Isaac Newton. B, Marie Curie. C, Stephen Hawking. D, Albert Einstein.",
+   "pergunta_fala": "Quem criou a teoria da relatividade?",
+   "explicacao": "Einstein publicou a relatividade restrita em 1905."
+  },
+  {
+   "pergunta": "Qual é a aceleração da gravidade na Terra?",
+   "opcoes": [
+    "1,6 m/s²",
+    "3,7 m/s²",
+    "9,8 m/s²",
+    "24,8 m/s²"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é a aceleração da gravidade na Terra? A, 1,6 m/s². B, 3,7 m/s². C, 9,8 m/s². D, 24,8 m/s².",
+   "pergunta_fala": "Qual é a aceleração da gravidade na Terra?",
+   "explicacao": "Na Lua ela é só 1,6 m/s²."
+  },
+  {
+   "pergunta": "Como se chama a energia associada ao movimento?",
+   "opcoes": [
+    "Energia química",
+    "Energia cinética",
+    "Energia potencial",
+    "Energia nuclear"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Como se chama a energia associada ao movimento? A, Energia química. B, Energia cinética. C, Energia potencial. D, Energia nuclear.",
+   "pergunta_fala": "Como se chama a energia associada ao movimento?",
+   "explicacao": "Quanto mais rápido, maior a energia cinética."
+  },
+  {
+   "pergunta": "Qual cor da luz desvia menos ao passar por um prisma?",
+   "opcoes": [
+    "Verde",
+    "Azul",
+    "Vermelha",
+    "Violeta"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual cor da luz desvia menos ao passar por um prisma? A, Verde. B, Azul. C, Vermelha. D, Violeta.",
+   "pergunta_fala": "Qual cor da luz desvia menos ao passar por um prisma?",
+   "explicacao": "A violeta é a que mais desvia."
+  },
+  {
+   "pergunta": "Qual instrumento mede a pressão atmosférica?",
+   "opcoes": [
+    "Anemômetro",
+    "Termômetro",
+    "Higrômetro",
+    "Barômetro"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual instrumento mede a pressão atmosférica? A, Anemômetro. B, Termômetro. C, Higrômetro. D, Barômetro.",
+   "pergunta_fala": "Qual instrumento mede a pressão atmosférica?",
+   "explicacao": "O anemômetro mede a velocidade do vento."
+  },
+  {
+   "pergunta": "O que acontece com a velocidade na queda livre?",
+   "opcoes": [
+    "Aumenta constantemente",
+    "É sempre zero",
+    "Diminui",
+    "Fica constante"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "O que acontece com a velocidade na queda livre? A, Aumenta constantemente. B, É sempre zero. C, Diminui. D, Fica constante.",
+   "pergunta_fala": "O que acontece com a velocidade na queda livre?",
+   "explicacao": "Ela aumenta cerca de 9,8 m/s a cada segundo."
+  },
+  {
+   "pergunta": "Qual partícula do átomo tem carga negativa?",
+   "opcoes": [
+    "Próton",
+    "Elétron",
+    "Fóton",
+    "Nêutron"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual partícula do átomo tem carga negativa? A, Próton. B, Elétron. C, Fóton. D, Nêutron.",
+   "pergunta_fala": "Qual partícula do átomo tem carga negativa?",
+   "explicacao": "Os elétrons giram ao redor do núcleo."
+  },
+  {
+   "pergunta": "Como se chama o desvio da luz ao mudar de meio?",
+   "opcoes": [
+    "Refração",
+    "Reflexão",
+    "Absorção",
+    "Difusão"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Como se chama o desvio da luz ao mudar de meio? A, Refração. B, Reflexão. C, Absorção. D, Difusão.",
+   "pergunta_fala": "Como se chama o desvio da luz ao mudar de meio?",
+   "explicacao": "É por isso que um canudo parece torto dentro do copo."
+  }
+ ]
+}

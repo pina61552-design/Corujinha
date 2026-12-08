@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_204",
+ "tipo": "multipla",
+ "titulo": "Quiz de Química: 15 perguntas, quantas você acerta?",
+ "tema": "Química",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 450,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Quinze perguntas de <b>química</b>. Quantas você acerta?",
+ "gancho_fala": "Quinze perguntas de química. Quantas você acerta?",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_204.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Química: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste o seu conhecimento de química com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#química",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é o símbolo químico do ouro?",
+   "opcoes": [
+    "Fe",
+    "Go",
+    "Ag",
+    "Au"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o símbolo químico do ouro? A, Fe. B, Go. C, Ag. D, Au.",
+   "pergunta_fala": "Qual é o símbolo químico do ouro?",
+   "explicacao": "Au vem do latim aurum."
+  },
+  {
+   "pergunta": "Qual gás é essencial para a respiração humana?",
+   "opcoes": [
+    "Nitrogênio",
+    "Oxigênio",
+    "Hélio",
+    "Hidrogênio"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual gás é essencial para a respiração humana? A, Nitrogênio. B, Oxigênio. C, Hélio. D, Hidrogênio.",
+   "pergunta_fala": "Qual gás é essencial para a respiração humana?",
+   "explicacao": "Respiramos oxigênio para produzir energia nas células."
+  },
+  {
+   "pergunta": "Qual é a fórmula química da água?",
+   "opcoes": [
+    "O2",
+    "NaCl",
+    "H2O",
+    "CO2"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é a fórmula química da água? A, O2. B, NaCl. C, H2O. D, CO2.",
+   "pergunta_fala": "Qual é a fórmula química da água?",
+   "explicacao": "Cada molécula tem dois átomos de hidrogênio e um de oxigênio."
+  },
+  {
+   "pergunta": "Qual elemento tem número atômico 1?",
+   "opcoes": [
+    "Carbono",
+    "Hélio",
+    "Hidrogênio",
+    "Oxigênio"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual elemento tem número atômico 1? A, Carbono. B, Hélio. C, Hidrogênio. D, Oxigênio.",
+   "pergunta_fala": "Qual elemento tem número atômico 1?",
+   "explicacao": "É o elemento mais simples que existe."
+  },
+  {
+   "pergunta": "Qual é o pH da água pura a 25 graus Celsius?",
+   "opcoes": [
+    "1",
+    "7",
+    "10",
+    "14"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o pH da água pura a 25 graus Celsius? A, 1. B, 7. C, 10. D, 14.",
+   "pergunta_fala": "Qual é o pH da água pura a 25 graus Celsius?",
+   "explicacao": "O pH 7 é neutro."
+  },
+  {
+   "pergunta": "Qual é o símbolo químico do sódio?",
+   "opcoes": [
+    "Sd",
+    "S",
+    "So",
+    "Na"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o símbolo químico do sódio? A, Sd. B, S. C, So. D, Na.",
+   "pergunta_fala": "Qual é o símbolo químico do sódio?",
+   "explicacao": "Na vem do latim natrium."
+  },
+  {
+   "pergunta": "Qual gás forma a maior parte da atmosfera da Terra?",
+   "opcoes": [
+    "Gás carbônico",
+    "Argônio",
+    "Nitrogênio",
+    "Oxigênio"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual gás forma a maior parte da atmosfera da Terra? A, Gás carbônico. B, Argônio. C, Nitrogênio. D, Oxigênio.",
+   "pergunta_fala": "Qual gás forma a maior parte da atmosfera da Terra?",
+   "explicacao": "O nitrogênio ocupa cerca de 78% do ar."
+  },
+  {
+   "pergunta": "Qual metal é líquido à temperatura ambiente?",
+   "opcoes": [
+    "Cobre",
+    "Mercúrio",
+    "Ferro",
+    "Alumínio"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual metal é líquido à temperatura ambiente? A, Cobre. B, Mercúrio. C, Ferro. D, Alumínio.",
+   "pergunta_fala": "Qual metal é líquido à temperatura ambiente?",
+   "explicacao": "O mercúrio é muito tóxico."
+  },
+  {
+   "pergunta": "Quais elementos formam o sal de cozinha?",
+   "opcoes": [
+    "Ferro e oxigênio",
+    "Sódio e cloro",
+    "Potássio e cloro",
+    "Sódio e cálcio"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quais elementos formam o sal de cozinha? A, Ferro e oxigênio. B, Sódio e cloro. C, Potássio e cloro. D, Sódio e cálcio.",
+   "pergunta_fala": "Quais elementos formam o sal de cozinha?",
+   "explicacao": "O nome químico é cloreto de sódio."
+  },
+  {
+   "pergunta": "Qual é o elemento mais abundante no universo?",
+   "opcoes": [
+    "Hélio",
+    "Oxigênio",
+    "Hidrogênio",
+    "Carbono"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o elemento mais abundante no universo? A, Hélio. B, Oxigênio. C, Hidrogênio. D, Carbono.",
+   "pergunta_fala": "Qual é o elemento mais abundante no universo?",
+   "explicacao": "As estrelas são feitas principalmente de hidrogênio."
+  },
+  {
+   "pergunta": "Como se chama a passagem direta do estado sólido para o gasoso?",
+   "opcoes": [
+    "Fusão",
+    "Condensação",
+    "Sublimação",
+    "Solidificação"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Como se chama a passagem direta do estado sólido para o gasoso? A, Fusão. B, Condensação. C, Sublimação. D, Solidificação.",
+   "pergunta_fala": "Como se chama a passagem direta do estado sólido para o gasoso?",
+   "explicacao": "O gelo-seco faz isso."
+  },
+  {
+   "pergunta": "Qual é a fórmula do gás carbônico?",
+   "opcoes": [
+    "CO2",
+    "CH4",
+    "CO",
+    "O3"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é a fórmula do gás carbônico? A, CO2. B, CH4. C, CO. D, O3.",
+   "pergunta_fala": "Qual é a fórmula do gás carbônico?",
+   "explicacao": "Cada molécula tem um carbono e dois oxigênios."
+  },
+  {
+   "pergunta": "Qual gás deixa a voz fininha quando é inalado de um balão?",
+   "opcoes": [
+    "Neônio",
+    "Hélio",
+    "Argônio",
+    "Oxigênio"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual gás deixa a voz fininha quando é inalado de um balão? A, Neônio. B, Hélio. C, Argônio. D, Oxigênio.",
+   "pergunta_fala": "Qual gás deixa a voz fininha quando é inalado de um balão?",
+   "explicacao": "O hélio é mais leve que o ar."
+  },
+  {
+   "pergunta": "Qual é o símbolo químico do ferro?",
+   "opcoes": [
+    "Fr",
+    "Fo",
+    "F",
+    "Fe"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o símbolo químico do ferro? A, Fr. B, Fo. C, F. D, Fe.",
+   "pergunta_fala": "Qual é o símbolo químico do ferro?",
+   "explicacao": "Fe vem do latim ferrum."
+  },
+  {
+   "pergunta": "Quem organizou a tabela periódica em 1869?",
+   "opcoes": [
+    "Dmitri Mendeleiev",
+    "Antoine Lavoisier",
+    "John Dalton",
+    "Marie Curie"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quem organizou a tabela periódica em 1869? A, Dmitri Mendeleiev. B, Antoine Lavoisier. C, John Dalton. D, Marie Curie.",
+   "pergunta_fala": "Quem organizou a tabela periódica em 1869?",
+   "explicacao": "Mendeleiev até previu elementos que ainda não existiam na tabela."
+  }
+ ]
+}

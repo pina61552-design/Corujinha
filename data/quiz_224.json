@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_224",
+ "tipo": "multipla",
+ "titulo": "Quiz de Informática: 10 perguntas, quantas você acerta?",
+ "tema": "Informática",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas de <b>informática</b>. Vai errar alguma?",
+ "gancho_fala": "Dez perguntas de informática. Vai errar alguma?",
+ "conclusao_texto": "ESPECIALISTA EM INFORMÁTICA",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em informática.",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_224.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Informática: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste o seu conhecimento de informática com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#informática",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual aparelho usamos para digitar?",
+   "opcoes": [
+    "Teclado",
+    "Webcam",
+    "Caixa de som",
+    "Monitor"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual aparelho usamos para digitar? A, Teclado. B, Webcam. C, Caixa de som. D, Monitor.",
+   "pergunta_fala": "Qual aparelho usamos para digitar?",
+   "explicacao": "O teclado tem letras, números e símbolos."
+  },
+  {
+   "pergunta": "O que significa a sigla HD em um computador?",
+   "opcoes": [
+    "Hard Disk",
+    "Home Display",
+    "High Data",
+    "Hyper Drive"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "O que significa a sigla HD em um computador? A, Hard Disk. B, Home Display. C, High Data. D, Hyper Drive.",
+   "pergunta_fala": "O que significa a sigla HD em um computador?",
+   "explicacao": "É o disco rígido, onde ficam guardados seus arquivos."
+  },
+  {
+   "pergunta": "Qual empresa criou o iPhone?",
+   "opcoes": [
+    "Microsoft",
+    "Apple",
+    "Samsung",
+    "Google"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual empresa criou o iPhone? A, Microsoft. B, Apple. C, Samsung. D, Google.",
+   "pergunta_fala": "Qual empresa criou o iPhone?",
+   "explicacao": "O primeiro iPhone saiu em 2007."
+  },
+  {
+   "pergunta": "O que é um link na internet?",
+   "opcoes": [
+    "Um endereço web",
+    "Um vírus",
+    "Uma moeda",
+    "Um aparelho"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "O que é um link na internet? A, Um endereço web. B, Um vírus. C, Uma moeda. D, Um aparelho.",
+   "pergunta_fala": "O que é um link na internet?",
+   "explicacao": "É só clicar para abrir a página."
+  },
+  {
+   "pergunta": "Qual destes é um site de busca na internet?",
+   "opcoes": [
+    "Excel",
+    "Google",
+    "Paint",
+    "Word"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual destes é um site de busca na internet? A, Excel. B, Google. C, Paint. D, Word.",
+   "pergunta_fala": "Qual destes é um site de busca na internet?",
+   "explicacao": "Word e Excel são programas de escritório."
+  },
+  {
+   "pergunta": "Qual é o atalho do teclado para copiar?",
+   "opcoes": [
+    "Ctrl + Z",
+    "Ctrl + V",
+    "Ctrl + X",
+    "Ctrl + C"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o atalho do teclado para copiar? A, Ctrl + Z. B, Ctrl + V. C, Ctrl + X. D, Ctrl + C.",
+   "pergunta_fala": "Qual é o atalho do teclado para copiar?",
+   "explicacao": "O C vem de copiar."
+  },
+  {
+   "pergunta": "Qual é o atalho do teclado para colar?",
+   "opcoes": [
+    "Ctrl + C",
+    "Ctrl + A",
+    "Ctrl + P",
+    "Ctrl + V"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o atalho do teclado para colar? A, Ctrl + C. B, Ctrl + A. C, Ctrl + P. D, Ctrl + V.",
+   "pergunta_fala": "Qual é o atalho do teclado para colar?",
+   "explicacao": "Depois de copiar, use Ctrl + V para colar."
+  },
+  {
+   "pergunta": "O que significa a sigla GB?",
+   "opcoes": [
+    "Giga Banda",
+    "Gigabyte",
+    "Grande Bit",
+    "Gigabit Base"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "O que significa a sigla GB? A, Giga Banda. B, Gigabyte. C, Grande Bit. D, Gigabit Base.",
+   "pergunta_fala": "O que significa a sigla GB?",
+   "explicacao": "É uma unidade de armazenamento de dados."
+  },
+  {
+   "pergunta": "Para que serve o Wi-Fi?",
+   "opcoes": [
+    "Imprimir documentos",
+    "Internet sem fios",
+    "Carregar a bateria",
+    "Esfriar o computador"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Para que serve o Wi-Fi? A, Imprimir documentos. B, Internet sem fios. C, Carregar a bateria. D, Esfriar o computador.",
+   "pergunta_fala": "Para que serve o Wi-Fi?",
+   "explicacao": "O roteador envia o sinal pelo ar."
+  },
+  {
+   "pergunta": "Qual é o nome do assistente de inteligência artificial criado pela Anthropic?",
+   "opcoes": [
+    "Siri",
+    "Cortana",
+    "Alexa",
+    "Claude"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o nome do assistente de inteligência artificial criado pela Anthropic? A, Siri. B, Cortana. C, Alexa. D, Claude.",
+   "pergunta_fala": "Qual é o nome do assistente de inteligência artificial criado pela Anthropic?",
+   "explicacao": "A Anthropic é a empresa criadora do Claude."
+  }
+ ],
+ "final_tipo": "2_elogio"
+}

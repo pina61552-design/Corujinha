@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_222",
+ "tipo": "multipla",
+ "titulo": "Quiz de Brasil: 10 perguntas, quantas você acerta?",
+ "tema": "Brasil",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas sobre o <b>Brasil</b>. Será que você acerta todas?",
+ "gancho_fala": "Dez perguntas sobre o Brasil. Será que você acerta todas?",
+ "conclusao_texto": "ATÉ AS CORUJAS ERRAM",
+ "conclusao_fala": "Até as corujas erram, só que elas fazem isso de noite.",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_222.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Brasil: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste o seu conhecimento de Brasil com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#Brasil",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital do Brasil?",
+   "opcoes": [
+    "Brasília",
+    "Salvador",
+    "São Paulo",
+    "Rio de Janeiro"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é a capital do Brasil? A, Brasília. B, Salvador. C, São Paulo. D, Rio de Janeiro.",
+   "pergunta_fala": "Qual é a capital do Brasil?",
+   "explicacao": "Brasília foi inaugurada em 1960."
+  },
+  {
+   "pergunta": "Qual é o maior rio do Brasil?",
+   "opcoes": [
+    "Paraná",
+    "Tocantins",
+    "Amazonas",
+    "São Francisco"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o maior rio do Brasil? A, Paraná. B, Tocantins. C, Amazonas. D, São Francisco.",
+   "pergunta_fala": "Qual é o maior rio do Brasil?",
+   "explicacao": "O Amazonas é o rio mais caudaloso do mundo."
+  },
+  {
+   "pergunta": "Quantos estados tem o Brasil, sem contar o Distrito Federal?",
+   "opcoes": [
+    "24",
+    "25",
+    "26",
+    "27"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quantos estados tem o Brasil, sem contar o Distrito Federal? A, 24. B, 25. C, 26. D, 27.",
+   "pergunta_fala": "Quantos estados tem o Brasil, sem contar o Distrito Federal?",
+   "explicacao": "São 26 estados mais o Distrito Federal."
+  },
+  {
+   "pergunta": "Qual é o ponto mais alto do Brasil?",
+   "opcoes": [
+    "Pico Paraná",
+    "Pico da Neblina",
+    "Monte Roraima",
+    "Pico da Bandeira"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o ponto mais alto do Brasil? A, Pico Paraná. B, Pico da Neblina. C, Monte Roraima. D, Pico da Bandeira.",
+   "pergunta_fala": "Qual é o ponto mais alto do Brasil?",
+   "explicacao": "Ele fica no Amazonas, com quase 3 mil metros."
+  },
+  {
+   "pergunta": "Qual região do Brasil tem mais estados?",
+   "opcoes": [
+    "Norte",
+    "Sudeste",
+    "Sul",
+    "Nordeste"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual região do Brasil tem mais estados? A, Norte. B, Sudeste. C, Sul. D, Nordeste.",
+   "pergunta_fala": "Qual região do Brasil tem mais estados?",
+   "explicacao": "O Nordeste tem nove estados."
+  },
+  {
+   "pergunta": "Qual é o maior bioma do Brasil?",
+   "opcoes": [
+    "Amazônia",
+    "Caatinga",
+    "Mata Atlântica",
+    "Cerrado"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o maior bioma do Brasil? A, Amazônia. B, Caatinga. C, Mata Atlântica. D, Cerrado.",
+   "pergunta_fala": "Qual é o maior bioma do Brasil?",
+   "explicacao": "A Amazônia cobre quase metade do território."
+  },
+  {
+   "pergunta": "Em qual cidade fica o Cristo Redentor?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Recife",
+    "São Paulo",
+    "Salvador"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Em qual cidade fica o Cristo Redentor? A, Rio de Janeiro. B, Recife. C, São Paulo. D, Salvador.",
+   "pergunta_fala": "Em qual cidade fica o Cristo Redentor?",
+   "explicacao": "Ele está no alto do Corcovado."
+  },
+  {
+   "pergunta": "Qual é o maior estado do Brasil em área?",
+   "opcoes": [
+    "Mato Grosso",
+    "Pará",
+    "Amazonas",
+    "Minas Gerais"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o maior estado do Brasil em área? A, Mato Grosso. B, Pará. C, Amazonas. D, Minas Gerais.",
+   "pergunta_fala": "Qual é o maior estado do Brasil em área?",
+   "explicacao": "O Amazonas é maior que muitos países."
+  },
+  {
+   "pergunta": "Qual oceano banha o litoral do Brasil?",
+   "opcoes": [
+    "Pacífico",
+    "Ártico",
+    "Atlântico",
+    "Índico"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual oceano banha o litoral do Brasil? A, Pacífico. B, Ártico. C, Atlântico. D, Índico.",
+   "pergunta_fala": "Qual oceano banha o litoral do Brasil?",
+   "explicacao": "O litoral brasileiro tem mais de 7 mil quilômetros."
+  },
+  {
+   "pergunta": "Qual é a cidade mais populosa do Brasil?",
+   "opcoes": [
+    "São Paulo",
+    "Brasília",
+    "Salvador",
+    "Rio de Janeiro"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é a cidade mais populosa do Brasil? A, São Paulo. B, Brasília. C, Salvador. D, Rio de Janeiro.",
+   "pergunta_fala": "Qual é a cidade mais populosa do Brasil?",
+   "explicacao": "São Paulo tem mais de 11 milhões de habitantes."
+  }
+ ],
+ "final_tipo": "7_piada"
+}
