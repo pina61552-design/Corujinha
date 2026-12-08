@@ -7,7 +7,7 @@ Q=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','out')
 random.seed(5); FPS=30
 if os.environ.get('FORMATO')=='16x9':
     SC=0.25; X0,Y0,CW,CH=1440,660,480,420        # 16:9: busto no canto inferior direito (abaixo do relogio)
-    OX=250-SC*576; OY=(705-Y0)-SC*325
+    OX=250-SC*576; OY=(730-Y0)-SC*325
 else:
     SC=0.42; X0,Y0,CW,CH=0,1050,1080,870        # recorte do ecra onde vive o Corujinha (vertical)
     OX=850-SC*576; OY=(1290-Y0)-SC*325

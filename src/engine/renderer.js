@@ -88,7 +88,7 @@ async function main() {
     '.stage[data-formato="9x16"] .cena{padding-bottom:calc(var(--base) + 760px)!important}' +
     '.stage[data-formato="16x9"] .layout{grid-template-areas:"header header" "pergunta lado" "opcoes lado" "revelacao ."!important}' +
     '.stage[data-formato="16x9"] .boa{top:auto!important;bottom:360px!important;right:430px!important}' +
-    '.stage[data-formato="16x9"] .cena{padding-bottom:calc(var(--base) + 260px)!important}' });   // o Corujinha animado é posto por cima (rig)
+    '.stage[data-formato="16x9"] .cena{padding-bottom:calc(var(--base) + 420px)!important}' });   // o Corujinha animado é posto por cima (rig)
   await page.evaluate(() => document.fonts.ready);
   await page.evaluate(() => window.__imagensProntas || true);   // imagens carregadas antes do 1.º fotograma
 
