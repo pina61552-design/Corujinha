@@ -628,7 +628,8 @@
   "acao": "publicar",
   "json": "data/quiz_221.json",
   "destinos": "facebook_pagina",
-  "plataforma": "pagina"
+  "plataforma": "pagina",
+  "feito": "2026-12-08T22:31:33.586506+00:00"
  },
  {
   "quando_utc": "2026-12-09T22:30:00Z",
