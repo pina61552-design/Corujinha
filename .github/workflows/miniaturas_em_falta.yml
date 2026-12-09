@@ -1,0 +1,26 @@
+name: Miniaturas em falta (YouTube)
+on:
+  workflow_dispatch:
+    inputs:
+      jsons: { description: 'Lista de JSON separados por espaco (vazio = todos os videos YouTube da fila)', required: false, default: '' }
+jobs:
+  miniaturas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - env: { GH_TOKEN: '${{ secrets.PUBLICAR_TOKEN }}' }
+        run: |
+          LISTA="${{ inputs.jsons }}"
+          if [ -z "$LISTA" ]; then
+            LISTA=$(python3 -c "import json;print(' '.join(sorted({x['json'] for x in json.load(open('agenda/fila.json')) if x.get('acao')=='publicar' and 'youtube' in x.get('destinos','')})))")
+          fi
+          for J in $LISTA; do
+            ID=$(python3 -c "import json;print(json.load(open('$J'))['video_id'])")
+            python3 scripts/miniatura.py "$J" "$ID.jpg" || continue
+            if gh release view "$ID" --repo pina61552-design/corujinha-videos >/dev/null 2>&1; then
+              gh release upload "$ID" "$ID.jpg" --repo pina61552-design/corujinha-videos --clobber && echo "miniatura juntada a $ID"
+            else
+              echo "ainda sem release publica para $ID (a miniatura vai no proximo render)"
+            fi
+          done

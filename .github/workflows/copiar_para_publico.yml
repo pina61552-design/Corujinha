@@ -15,6 +15,7 @@ jobs:
           ID=$(python3 -c "import json;print(json.load(open('${{ inputs.json }}'))['video_id'])")
           gh release download "${{ inputs.tag }}" --repo "${{ github.repository }}" --pattern '*.mp4' --output "$ID.mp4"
           python3 scripts/capa.py "${{ inputs.json }}" "$ID.png"
+          python3 scripts/miniatura.py "${{ inputs.json }}" "$ID.jpg" || true
           gh release delete "$ID" --repo pina61552-design/corujinha-videos --yes --cleanup-tag 2>/dev/null || true
-          gh release create "$ID" "$ID.mp4" "$ID.png" --repo pina61552-design/corujinha-videos --title "$ID" --notes "pronto a publicar"
+          gh release create "$ID" "$ID.mp4" "$ID.png" $( [ -f "$ID.jpg" ] && echo "$ID.jpg" ) --repo pina61552-design/corujinha-videos --title "$ID" --notes "pronto a publicar"
           echo "https://github.com/pina61552-design/corujinha-videos/releases/download/$ID/$ID.mp4"
