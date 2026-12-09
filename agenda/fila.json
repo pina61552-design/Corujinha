@@ -443,7 +443,8 @@
   "acao": "publicar",
   "json": "data/lote_07a13/quiz_146.json",
   "destinos": "youtube",
-  "plataforma": "youtube"
+  "plataforma": "youtube",
+  "feito": "2026-12-09T21:31:34.654339+00:00"
  },
  {
   "quando_utc": "2026-12-10T15:00:00Z",
