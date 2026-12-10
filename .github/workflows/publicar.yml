@@ -17,7 +17,7 @@ jobs:
           import json, os, urllib.request
           v = json.load(open('${{ inputs.json }}')); i = v['video_id']; base = 'https://github.com/pina61552-design/corujinha-videos/releases/download/' + i + '/'
           p = v.get('publicacao', {})
-          corpo = {'video_id': i, 'video_url': base + i + '.mp4', 'capa_url': base + i + '.png', 'miniatura_url': base + i + '.jpg',
+          corpo = {'video_id': i, 'video_url': base + i + '.mp4', 'capa_url': base + i + '.png', 'miniatura_url': 'https://raw.githubusercontent.com/pina61552-design/corujinha-videos/main/miniaturas/' + i + '.jpg',
                    'titulo': p.get('titulo_youtube', v.get('titulo', i)), 'descricao': p.get('descricao', ''),
                    'hashtags': ' '.join(p.get('hashtags', [])), 'destinos': '${{ inputs.destinos }}', 'privado': '${{ inputs.privado }}'}
           corpo['legenda'] = (corpo['descricao'] + '\n\n' + corpo['hashtags']).strip()

@@ -178,7 +178,7 @@ jobs:
           [ -f "output/capas/$ID.png" ] && F="$F output/capas/$ID.png"
           # miniatura do YouTube (JPG, letras grandes + Corujinha): 1280x720 nos longos, 1080x1920 nos shorts
           pip install -q pillow
-          if python3 scripts/miniatura.py "${{ inputs.json }}" "$ID.jpg"; then F="$F $ID.jpg"; else echo "aviso: miniatura nao gerada"; fi
+          if python3 scripts/miniatura.py "${{ inputs.json }}" "$ID.jpg"; then F="$F $ID.jpg"; scripts/subir_miniatura.sh "$ID.jpg" "$ID" || echo "aviso: miniatura nao subiu"; else echo "aviso: miniatura nao gerada"; fi
           gh release delete "$ID" --repo pina61552-design/corujinha-videos --yes --cleanup-tag 2>/dev/null || true
           gh release create "$ID" $F --repo pina61552-design/corujinha-videos --title "$ID" --notes "pronto a publicar"
           echo "https://github.com/pina61552-design/corujinha-videos/releases/download/$ID/$ID.mp4"

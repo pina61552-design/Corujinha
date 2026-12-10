@@ -18,6 +18,7 @@ jobs:
           for J in $LISTA; do
             ID=$(python3 -c "import json;print(json.load(open('$J'))['video_id'])")
             python3 scripts/miniatura.py "$J" "$ID.jpg" || continue
+            scripts/subir_miniatura.sh "$ID.jpg" "$ID" || echo "aviso: nao subiu $ID"
             if gh release view "$ID" --repo pina61552-design/corujinha-videos >/dev/null 2>&1; then
               gh release upload "$ID" "$ID.jpg" --repo pina61552-design/corujinha-videos --clobber && echo "miniatura juntada a $ID"
             else
