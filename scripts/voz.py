@@ -7,7 +7,9 @@ Outros videos: duracao natural (fecho = fala + 2 s).
 """
 import json, sys, os, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
-from pedalboard import Pedalboard, HighpassFilter, Compressor, Gain, Reverb, Limiter, PeakFilter, LowShelfFilter
+from pedalboard import Pedalboard, HighpassFilter, Compressor, Reverb, Limiter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import voz_expressiva   # entoacao de ? e !, pronuncia corrigida, vozes misturadas
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 V = json.load(open(sys.argv[1]))
@@ -16,11 +18,7 @@ k = Kokoro(os.path.join(RAIZ, 'rig', 'kokoro.onnx'), os.path.join(RAIZ, 'rig', '
 LETRAS = 'ABCD'
 
 def clip(txt, speed):
-    s, sr = k.create(txt, voice='pm_alex', speed=speed, lang='pt-br'); s = np.asarray(s, np.float32)
-    idx = np.where(np.abs(s) > 0.012)[0]
-    a = max(0, idx[0] - int(.03 * sr)); b = min(len(s), idx[-1] + int(.06 * sr)); s = s[a:b]
-    n = int(.01 * sr); s[:n] *= np.linspace(0, 1, n); s[-n:] *= np.linspace(1, 0, n)
-    return s
+    return voz_expressiva.sintetizar(k, txt, speed)
 
 HOOK = V['gancho_fala']; CONC = V['conclusao_fala']
 LEAD, TAILQ, REV, GAPQ, GAPO = 0.12, 0.30, 1700, 0.12, 0.08
@@ -77,9 +75,8 @@ marcas['abertura_ms'] = ab; marcas['final_ms'] = fin
 buf = buf[:int(total / 1000 * SR)]
 os.makedirs(os.path.join(RAIZ, 'data'), exist_ok=True); os.makedirs(os.path.join(RAIZ, 'out'), exist_ok=True)
 json.dump(marcas, open(os.path.join(RAIZ, 'data', VID + '.marcas.json'), 'w'), indent=1)
-board = Pedalboard([HighpassFilter(85), LowShelfFilter(180, gain_db=2.0), PeakFilter(3200, gain_db=2.5, q=0.9),
-                    Compressor(threshold_db=-21, ratio=3.2, attack_ms=6, release_ms=90), Gain(3),
-                    Reverb(room_size=0.07, damping=0.6, wet_level=0.05, dry_level=0.95), Limiter(threshold_db=-1.0)])
+board = Pedalboard([HighpassFilter(95), Compressor(threshold_db=-22, ratio=2.5, attack_ms=8, release_ms=110),
+                    Reverb(room_size=0.05, damping=0.7, wet_level=0.03, dry_level=0.97), Limiter(threshold_db=-1.0)])
 out = board(buf.reshape(1, -1), SR)[0]
 sf.write(os.path.join(RAIZ, 'out', 'voz_bruta.wav'), out, SR)
 import subprocess   # melhoria final: limpeza, brilho, 48 kHz e -16 LUFS

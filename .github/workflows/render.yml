@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
-      - run: pip install -q kokoro-onnx soundfile numpy pedalboard pillow
+      - run: pip install -q kokoro-onnx num2words soundfile numpy pedalboard pillow
       - uses: actions/cache@v4
         id: modelo
         with:
