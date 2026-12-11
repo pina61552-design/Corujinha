@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_418",
+ "tipo": "multipla",
+ "titulo": "Pegadinha na 1ª Quiz de Animais Curiosos",
+ "tema": "Animais Curiosos",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>animais curiosos</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de animais curiosos engana muita gente. Você cai nela?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Qual mamífero põe ovos?",
+   "opcoes": [
+    "Canguru",
+    "Morcego",
+    "Ornitorrinco"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual mamífero põe ovos? A, Canguru. B, Morcego. C, Ornitorrinco.",
+   "pergunta_fala": "Qual mamífero põe ovos?"
+  },
+  {
+   "pergunta": "Qual é o maior felino do mundo?",
+   "opcoes": [
+    "Tigre",
+    "Leão",
+    "Onça-pintada"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior felino do mundo? A, Tigre. B, Leão. C, Onça-pintada.",
+   "pergunta_fala": "Qual é o maior felino do mundo?"
+  },
+  {
+   "pergunta": "Qual é o animal terrestre mais rápido?",
+   "opcoes": [
+    "Leão",
+    "Guepardo",
+    "Antílope"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o animal terrestre mais rápido? A, Leão. B, Guepardo. C, Antílope.",
+   "pergunta_fala": "Qual é o animal terrestre mais rápido?"
+  },
+  {
+   "pergunta": "Quantos corações tem um polvo?",
+   "opcoes": [
+    "Dois",
+    "Quatro",
+    "Três"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quantos corações tem um polvo? A, Dois. B, Quatro. C, Três.",
+   "pergunta_fala": "Quantos corações tem um polvo?"
+  },
+  {
+   "pergunta": "Qual é o único mamífero capaz de voar?",
+   "opcoes": [
+    "Morcego",
+    "Esquilo-voador",
+    "Colibri"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o único mamífero capaz de voar? A, Morcego. B, Esquilo-voador. C, Colibri.",
+   "pergunta_fala": "Qual é o único mamífero capaz de voar?"
+  },
+  {
+   "pergunta": "Qual é a maior ave do mundo?",
+   "opcoes": [
+    "Condor",
+    "Avestruz",
+    "Emu"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a maior ave do mundo? A, Condor. B, Avestruz. C, Emu.",
+   "pergunta_fala": "Qual é a maior ave do mundo?"
+  },
+  {
+   "pergunta": "Qual animal tem a mordida mais forte já medida?",
+   "opcoes": [
+    "Leão",
+    "Tubarão-branco",
+    "Crocodilo-de-água-salgada"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual animal tem a mordida mais forte já medida? A, Leão. B, Tubarão-branco. C, Crocodilo-de-água-salgada.",
+   "pergunta_fala": "Qual animal tem a mordida mais forte já medida?"
+  },
+  {
+   "pergunta": "Quantas horas por dia dorme um coala?",
+   "opcoes": [
+    "20 horas",
+    "8 horas",
+    "12 horas"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantas horas por dia dorme um coala? A, 20 horas. B, 8 horas. C, 12 horas.",
+   "pergunta_fala": "Quantas horas por dia dorme um coala?"
+  },
+  {
+   "pergunta": "Qual animal tem impressões digitais parecidas com as humanas?",
+   "opcoes": [
+    "Macaco",
+    "Coala",
+    "Cachorro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual animal tem impressões digitais parecidas com as humanas? A, Macaco. B, Coala. C, Cachorro.",
+   "pergunta_fala": "Qual animal tem impressões digitais parecidas com as humanas?"
+  },
+  {
+   "pergunta": "Qual inseto produz mel?",
+   "opcoes": [
+    "Vespa",
+    "Formiga",
+    "Abelha"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual inseto produz mel? A, Vespa. B, Formiga. C, Abelha.",
+   "pergunta_fala": "Qual inseto produz mel?"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em animais curiosos, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª Quiz de Animais Curiosos",
+  "descricao": "Quiz de Animais Curiosos com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#animaiscuriosos"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_418.png"
+ }
+}

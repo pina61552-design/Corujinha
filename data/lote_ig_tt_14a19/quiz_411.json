@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_411",
+ "tipo": "tematico",
+ "titulo": "Você acerta tudo? Quiz de Copas do Mundo",
+ "tema": "Copas do Mundo",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as dez perguntas de <b>copas do mundo</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as dez perguntas de copas do mundo. Será que você consegue?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Em que ano foi disputada a primeira Copa do Mundo?",
+   "opcoes": [
+    "1950",
+    "1930",
+    "1934"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em que ano foi disputada a primeira Copa do Mundo? A, 1950. B, 1930. C, 1934.",
+   "pergunta_fala": "Em que ano foi disputada a primeira Copa do Mundo?"
+  },
+  {
+   "pergunta": "Qual seleção tem mais títulos de Copa do Mundo?",
+   "opcoes": [
+    "Alemanha",
+    "Itália",
+    "Brasil"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual seleção tem mais títulos de Copa do Mundo? A, Alemanha. B, Itália. C, Brasil.",
+   "pergunta_fala": "Qual seleção tem mais títulos de Copa do Mundo?"
+  },
+  {
+   "pergunta": "Quantas Copas do Mundo o Brasil ganhou?",
+   "opcoes": [
+    "Cinco",
+    "Quatro",
+    "Seis"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantas Copas do Mundo o Brasil ganhou? A, Cinco. B, Quatro. C, Seis.",
+   "pergunta_fala": "Quantas Copas do Mundo o Brasil ganhou?"
+  },
+  {
+   "pergunta": "Qual país sediou a Copa de 2022?",
+   "opcoes": [
+    "Rússia",
+    "Catar",
+    "Brasil"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual país sediou a Copa de 2022? A, Rússia. B, Catar. C, Brasil.",
+   "pergunta_fala": "Qual país sediou a Copa de 2022?"
+  },
+  {
+   "pergunta": "Quem foi campeão da Copa de 2022?",
+   "opcoes": [
+    "França",
+    "Croácia",
+    "Argentina"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem foi campeão da Copa de 2022? A, França. B, Croácia. C, Argentina.",
+   "pergunta_fala": "Quem foi campeão da Copa de 2022?"
+  },
+  {
+   "pergunta": "Quem foi campeão da Copa de 1994?",
+   "opcoes": [
+    "Brasil",
+    "Itália",
+    "Suécia"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem foi campeão da Copa de 1994? A, Brasil. B, Itália. C, Suécia.",
+   "pergunta_fala": "Quem foi campeão da Copa de 1994?"
+  },
+  {
+   "pergunta": "Em qual cidade foi a final da Copa de 2014?",
+   "opcoes": [
+    "São Paulo",
+    "Rio de Janeiro",
+    "Brasília"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em qual cidade foi a final da Copa de 2014? A, São Paulo. B, Rio de Janeiro. C, Brasília.",
+   "pergunta_fala": "Em qual cidade foi a final da Copa de 2014?"
+  },
+  {
+   "pergunta": "Quem foi campeão da Copa de 2014?",
+   "opcoes": [
+    "Argentina",
+    "Holanda",
+    "Alemanha"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem foi campeão da Copa de 2014? A, Argentina. B, Holanda. C, Alemanha.",
+   "pergunta_fala": "Quem foi campeão da Copa de 2014?"
+  },
+  {
+   "pergunta": "Qual país sediou a Copa de 2018?",
+   "opcoes": [
+    "Rússia",
+    "Brasil",
+    "Alemanha"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual país sediou a Copa de 2018? A, Rússia. B, Brasil. C, Alemanha.",
+   "pergunta_fala": "Qual país sediou a Copa de 2018?"
+  },
+  {
+   "pergunta": "Quem foi campeão do mundo aos 17 anos, em 1958?",
+   "opcoes": [
+    "Garrincha",
+    "Pelé",
+    "Zagallo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem foi campeão do mundo aos 17 anos, em 1958? A, Garrincha. B, Pelé. C, Zagallo.",
+   "pergunta_fala": "Quem foi campeão do mundo aos 17 anos, em 1958?"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Resumindo: hoje de copas do mundo você viu respostas que costumam surpreender.",
+ "conclusao_texto": "RESUMINDO",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo? Quiz de Copas do Mundo",
+  "descricao": "Quiz de Copas do Mundo com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#copasdomundo"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_411.png"
+ }
+}

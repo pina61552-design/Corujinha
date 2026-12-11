@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_402",
+ "tipo": "multipla",
+ "titulo": "Aposto que você erra Quiz de Corpo Humano",
+ "tema": "Corpo Humano",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de corpo humano. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de corpo humano. Prove que estou errado!",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Quantos ossos tem o corpo de um adulto?",
+   "opcoes": [
+    "186",
+    "206",
+    "226"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos ossos tem o corpo de um adulto? A, 186. B, 206. C, 226.",
+   "pergunta_fala": "Quantos ossos tem o corpo de um adulto?"
+  },
+  {
+   "pergunta": "Qual é o maior órgão do corpo humano?",
+   "opcoes": [
+    "Fígado",
+    "Intestino",
+    "Pele"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o maior órgão do corpo humano? A, Fígado. B, Intestino. C, Pele.",
+   "pergunta_fala": "Qual é o maior órgão do corpo humano?"
+  },
+  {
+   "pergunta": "Qual é o osso mais longo do corpo?",
+   "opcoes": [
+    "Fêmur",
+    "Tíbia",
+    "Úmero"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o osso mais longo do corpo? A, Fêmur. B, Tíbia. C, Úmero.",
+   "pergunta_fala": "Qual é o osso mais longo do corpo?"
+  },
+  {
+   "pergunta": "Qual é o menor osso do corpo humano?",
+   "opcoes": [
+    "Martelo",
+    "Estribo",
+    "Falange"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o menor osso do corpo humano? A, Martelo. B, Estribo. C, Falange.",
+   "pergunta_fala": "Qual é o menor osso do corpo humano?"
+  },
+  {
+   "pergunta": "Qual célula do sangue transporta oxigênio?",
+   "opcoes": [
+    "Plaqueta",
+    "Leucócito",
+    "Hemácia"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual célula do sangue transporta oxigênio? A, Plaqueta. B, Leucócito. C, Hemácia.",
+   "pergunta_fala": "Qual célula do sangue transporta oxigênio?"
+  },
+  {
+   "pergunta": "Quantas câmaras tem o coração humano?",
+   "opcoes": [
+    "Quatro",
+    "Três",
+    "Duas"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantas câmaras tem o coração humano? A, Quatro. B, Três. C, Duas.",
+   "pergunta_fala": "Quantas câmaras tem o coração humano?"
+  },
+  {
+   "pergunta": "Qual órgão produz a insulina?",
+   "opcoes": [
+    "Fígado",
+    "Pâncreas",
+    "Rim"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual órgão produz a insulina? A, Fígado. B, Pâncreas. C, Rim.",
+   "pergunta_fala": "Qual órgão produz a insulina?"
+  },
+  {
+   "pergunta": "Onde ocorre a maior parte da absorção de nutrientes?",
+   "opcoes": [
+    "Estômago",
+    "Intestino grosso",
+    "Intestino delgado"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Onde ocorre a maior parte da absorção de nutrientes? A, Estômago. B, Intestino grosso. C, Intestino delgado.",
+   "pergunta_fala": "Onde ocorre a maior parte da absorção de nutrientes?"
+  },
+  {
+   "pergunta": "Qual vitamina o corpo produz com a luz do sol?",
+   "opcoes": [
+    "Vitamina D",
+    "Vitamina C",
+    "Vitamina K"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual vitamina o corpo produz com a luz do sol? A, Vitamina D. B, Vitamina C. C, Vitamina K.",
+   "pergunta_fala": "Qual vitamina o corpo produz com a luz do sol?"
+  },
+  {
+   "pergunta": "Qual músculo é o principal da respiração?",
+   "opcoes": [
+    "Bíceps",
+    "Diafragma",
+    "Deltoide"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual músculo é o principal da respiração? A, Bíceps. B, Diafragma. C, Deltoide.",
+   "pergunta_fala": "Qual músculo é o principal da respiração?"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em corpo humano.",
+ "conclusao_texto": "ESPECIALISTA EM CORPO HUMANO",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra Quiz de Corpo Humano",
+  "descricao": "Quiz de Corpo Humano com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#corpohumano"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_402.png"
+ }
+}

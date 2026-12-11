@@ -33,6 +33,7 @@ const LETRAS = ['A', 'B', 'C', 'D'];   // 3 opções (Facebook) ou 4 (longo); a 
 const TEMPO_FB = 5;               // relógio fixo: 5 s
 const PERGUNTAS_FB = 4;           // perfil (1 minuto): 4 perguntas
 const PERGUNTAS_SHORT_LIVRE = 6;  // Shorts do YouTube e videos curtos da Pagina: 6 perguntas
+const PERGUNTAS_SHORT_LIVRE_OK = [6, 10];  // 6 (Pagina/YouTube/Instagram) ou 10 (TikTok e Instagram)
 
 /* ---------- Utilitários ---------- */
 const txt = (s) => typeof s === 'string' && s.trim().length > 0;
@@ -249,7 +250,7 @@ function validar(v, ctx = {}) {
   } else if (!num(v.duracao_alvo_s)) {
     err('Falta "duracao_alvo_s" (em segundos).');
   } else if (v.categoria === 'short') {
-    if (v.duracao_livre) { if (v.duracao_alvo_s < 50 || v.duracao_alvo_s > 130) err(`Um short da Página/YouTube dura de 50 a 130 s; veio ${v.duracao_alvo_s} s.`); }
+    if (v.duracao_livre) { if (v.duracao_alvo_s < 50 || v.duracao_alvo_s > 200) err(`Um short livre (Página/YouTube/Instagram/TikTok) dura de 50 a 200 s; veio ${v.duracao_alvo_s} s.`); }
     else if (v.duracao_alvo_s < 50 || v.duracao_alvo_s > 60) err(`Um short dura cerca de 1 minuto (50 a 60 s); veio ${v.duracao_alvo_s} s.`);
   } else {
     if (v.duracao_alvo_s < 180 || v.duracao_alvo_s > 600) err(`Um vídeo longo dura de 3 a 10 minutos (180 a 600 s); veio ${v.duracao_alvo_s} s.`);
@@ -274,7 +275,7 @@ function validar(v, ctx = {}) {
     }
     const m = v.modelo;
     if (v.categoria === 'short' && !v.duracao_livre && v.conteudo.length !== PERGUNTAS_FB) err(`Um vídeo do perfil tem exatamente ${PERGUNTAS_FB} perguntas (tem ${v.conteudo.length}).`);
-    if (v.categoria === 'short' && v.duracao_livre && v.conteudo.length !== PERGUNTAS_SHORT_LIVRE) err(`Um short da Página/YouTube tem exatamente ${PERGUNTAS_SHORT_LIVRE} perguntas (tem ${v.conteudo.length}).`);
+    if (v.categoria === 'short' && v.duracao_livre && !PERGUNTAS_SHORT_LIVRE_OK.includes(v.conteudo.length)) err(`Um short livre tem 6 ou 10 perguntas (tem ${v.conteudo.length}).`);
     if (v.categoria === 'longo' && (v.conteudo.length < 8 || v.conteudo.length > 20)) err(`Um vídeo longo tem de 8 a 20 perguntas (tem ${v.conteudo.length}).`);
     if (m === 3 && v.categoria !== 'short' && v.conteudo.length !== 5) err('Os Níveis têm exatamente 5 perguntas (Fácil a Impossível).');
     if (m === 4 && v.categoria !== 'short' && v.conteudo.length !== 5) err('O Temático tem exatamente 5 perguntas do mesmo tema.');

@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_409",
+ "tipo": "multipla",
+ "titulo": "5 segundos. sem erros. Quiz de Geografia do Mundo",
+ "tema": "Geografia do Mundo",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Dez perguntas!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Dez perguntas, um erro e o desafio acaba!",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior país do mundo em área?",
+   "opcoes": [
+    "Canadá",
+    "China",
+    "Rússia"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o maior país do mundo em área? A, Canadá. B, China. C, Rússia.",
+   "pergunta_fala": "Qual é o maior país do mundo em área?"
+  },
+  {
+   "pergunta": "Qual é a montanha mais alta acima do nível do mar?",
+   "opcoes": [
+    "Monte Everest",
+    "K2",
+    "Kilimanjaro"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a montanha mais alta acima do nível do mar? A, Monte Everest. B, K2. C, Kilimanjaro.",
+   "pergunta_fala": "Qual é a montanha mais alta acima do nível do mar?"
+  },
+  {
+   "pergunta": "Qual é o maior deserto quente do planeta?",
+   "opcoes": [
+    "Gobi",
+    "Saara",
+    "Atacama"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o maior deserto quente do planeta? A, Gobi. B, Saara. C, Atacama.",
+   "pergunta_fala": "Qual é o maior deserto quente do planeta?"
+  },
+  {
+   "pergunta": "Qual continente tem mais países?",
+   "opcoes": [
+    "Ásia",
+    "Europa",
+    "África"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual continente tem mais países? A, Ásia. B, Europa. C, África.",
+   "pergunta_fala": "Qual continente tem mais países?"
+  },
+  {
+   "pergunta": "Qual país tem o maior número de ilhas do mundo?",
+   "opcoes": [
+    "Suécia",
+    "Indonésia",
+    "Filipinas"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual país tem o maior número de ilhas do mundo? A, Suécia. B, Indonésia. C, Filipinas.",
+   "pergunta_fala": "Qual país tem o maior número de ilhas do mundo?"
+  },
+  {
+   "pergunta": "Qual é o menor país do mundo?",
+   "opcoes": [
+    "Mônaco",
+    "Vaticano",
+    "San Marino"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o menor país do mundo? A, Mônaco. B, Vaticano. C, San Marino.",
+   "pergunta_fala": "Qual é o menor país do mundo?"
+  },
+  {
+   "pergunta": "Qual país tem a maior população do mundo hoje?",
+   "opcoes": [
+    "China",
+    "Estados Unidos",
+    "Índia"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual país tem a maior população do mundo hoje? A, China. B, Estados Unidos. C, Índia.",
+   "pergunta_fala": "Qual país tem a maior população do mundo hoje?"
+  },
+  {
+   "pergunta": "Qual é o maior lago de água doce em área?",
+   "opcoes": [
+    "Lago Superior",
+    "Lago Vitória",
+    "Lago Baikal"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior lago de água doce em área? A, Lago Superior. B, Lago Vitória. C, Lago Baikal.",
+   "pergunta_fala": "Qual é o maior lago de água doce em área?"
+  },
+  {
+   "pergunta": "Qual canal liga o Atlântico ao Pacífico?",
+   "opcoes": [
+    "Canal de Suez",
+    "Canal do Panamá",
+    "Canal da Mancha"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual canal liga o Atlântico ao Pacífico? A, Canal de Suez. B, Canal do Panamá. C, Canal da Mancha.",
+   "pergunta_fala": "Qual canal liga o Atlântico ao Pacífico?"
+  },
+  {
+   "pergunta": "Qual linha imaginária divide a Terra em hemisfério norte e sul?",
+   "opcoes": [
+    "Trópico de Câncer",
+    "Meridiano de Greenwich",
+    "Equador"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual linha imaginária divide a Terra em hemisfério norte e sul? A, Trópico de Câncer. B, Meridiano de Greenwich. C, Equador.",
+   "pergunta_fala": "Qual linha imaginária divide a Terra em hemisfério norte e sul?"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Mandou bem! O Corujinha está orgulhoso de você.",
+ "conclusao_texto": "MANDOU BEM!",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros. Quiz de Geografia do Mundo",
+  "descricao": "Quiz de Geografia do Mundo com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#geografiadomundo"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_409.png"
+ }
+}

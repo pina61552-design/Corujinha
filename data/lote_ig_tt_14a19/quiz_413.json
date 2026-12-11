@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_413",
+ "tipo": "multipla",
+ "titulo": "Pegadinha na 1ª Quiz de Matemática",
+ "tema": "Matemática",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>matemática</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de matemática engana muita gente. Você cai nela?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Quanto é 12 vezes 12?",
+   "opcoes": [
+    "144",
+    "124",
+    "132"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quanto é 12 vezes 12? A, 144. B, 124. C, 132.",
+   "pergunta_fala": "Quanto é 12 vezes 12?"
+  },
+  {
+   "pergunta": "Qual é a raiz quadrada de 81?",
+   "opcoes": [
+    "Oito",
+    "Nove",
+    "Sete"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a raiz quadrada de 81? A, Oito. B, Nove. C, Sete.",
+   "pergunta_fala": "Qual é a raiz quadrada de 81?"
+  },
+  {
+   "pergunta": "Qual é o valor aproximado de pi?",
+   "opcoes": [
+    "2,71",
+    "1,61",
+    "3,14"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o valor aproximado de pi? A, 2,71. B, 1,61. C, 3,14.",
+   "pergunta_fala": "Qual é o valor aproximado de pi?"
+  },
+  {
+   "pergunta": "Quanto soma os ângulos de um triângulo?",
+   "opcoes": [
+    "180 graus",
+    "360 graus",
+    "90 graus"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quanto soma os ângulos de um triângulo? A, 180 graus. B, 360 graus. C, 90 graus.",
+   "pergunta_fala": "Quanto soma os ângulos de um triângulo?"
+  },
+  {
+   "pergunta": "Quanto é 15 por cento de 200?",
+   "opcoes": [
+    "20",
+    "30",
+    "25"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quanto é 15 por cento de 200? A, 20. B, 30. C, 25.",
+   "pergunta_fala": "Quanto é 15 por cento de 200?"
+  },
+  {
+   "pergunta": "Qual destes números é primo?",
+   "opcoes": [
+    "15",
+    "21",
+    "17"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual destes números é primo? A, 15. B, 21. C, 17.",
+   "pergunta_fala": "Qual destes números é primo?"
+  },
+  {
+   "pergunta": "Quantos lados tem um hexágono?",
+   "opcoes": [
+    "Seis",
+    "Cinco",
+    "Oito"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantos lados tem um hexágono? A, Seis. B, Cinco. C, Oito.",
+   "pergunta_fala": "Quantos lados tem um hexágono?"
+  },
+  {
+   "pergunta": "Quanto é 2 elevado a 5?",
+   "opcoes": [
+    "25",
+    "32",
+    "16"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quanto é 2 elevado a 5? A, 25. B, 32. C, 16.",
+   "pergunta_fala": "Quanto é 2 elevado a 5?"
+  },
+  {
+   "pergunta": "Quantos zeros tem o número um milhão?",
+   "opcoes": [
+    "Cinco",
+    "Sete",
+    "Seis"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quantos zeros tem o número um milhão? A, Cinco. B, Sete. C, Seis.",
+   "pergunta_fala": "Quantos zeros tem o número um milhão?"
+  },
+  {
+   "pergunta": "Quanto é 7 mais 3 vezes 2?",
+   "opcoes": [
+    "13",
+    "20",
+    "17"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quanto é 7 mais 3 vezes 2? A, 13. B, 20. C, 17.",
+   "pergunta_fala": "Quanto é 7 mais 3 vezes 2?"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "No próximo quiz tem um tema novo que vai surpreender você.",
+ "conclusao_texto": "EM BREVE: NOVO QUIZ",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª Quiz de Matemática",
+  "descricao": "Quiz de Matemática com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#matemática"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_413.png"
+ }
+}

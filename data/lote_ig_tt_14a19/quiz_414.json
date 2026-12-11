@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_414",
+ "tipo": "tematico",
+ "titulo": "5 segundos. sem erros. Quiz de Literatura Brasileira",
+ "tema": "Literatura Brasileira",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Dez perguntas!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Dez perguntas, um erro e o desafio acaba!",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Quem escreveu Dom Casmurro?",
+   "opcoes": [
+    "José de Alencar",
+    "Machado de Assis",
+    "Graciliano Ramos"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem escreveu Dom Casmurro? A, José de Alencar. B, Machado de Assis. C, Graciliano Ramos.",
+   "pergunta_fala": "Quem escreveu Dom Casmurro?"
+  },
+  {
+   "pergunta": "Quem escreveu Vidas Secas?",
+   "opcoes": [
+    "Jorge Amado",
+    "Érico Veríssimo",
+    "Graciliano Ramos"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem escreveu Vidas Secas? A, Jorge Amado. B, Érico Veríssimo. C, Graciliano Ramos.",
+   "pergunta_fala": "Quem escreveu Vidas Secas?"
+  },
+  {
+   "pergunta": "Quem escreveu A Hora da Estrela?",
+   "opcoes": [
+    "Clarice Lispector",
+    "Cecília Meireles",
+    "Rachel de Queiroz"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem escreveu A Hora da Estrela? A, Clarice Lispector. B, Cecília Meireles. C, Rachel de Queiroz.",
+   "pergunta_fala": "Quem escreveu A Hora da Estrela?"
+  },
+  {
+   "pergunta": "Quem escreveu O Guarani?",
+   "opcoes": [
+    "Castro Alves",
+    "José de Alencar",
+    "Gonçalves Dias"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem escreveu O Guarani? A, Castro Alves. B, José de Alencar. C, Gonçalves Dias.",
+   "pergunta_fala": "Quem escreveu O Guarani?"
+  },
+  {
+   "pergunta": "Quem escreveu Capitães da Areia?",
+   "opcoes": [
+    "Machado de Assis",
+    "Monteiro Lobato",
+    "Jorge Amado"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem escreveu Capitães da Areia? A, Machado de Assis. B, Monteiro Lobato. C, Jorge Amado.",
+   "pergunta_fala": "Quem escreveu Capitães da Areia?"
+  },
+  {
+   "pergunta": "Quem criou o Sítio do Picapau Amarelo?",
+   "opcoes": [
+    "Monteiro Lobato",
+    "Ziraldo",
+    "Maurício de Sousa"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem criou o Sítio do Picapau Amarelo? A, Monteiro Lobato. B, Ziraldo. C, Maurício de Sousa.",
+   "pergunta_fala": "Quem criou o Sítio do Picapau Amarelo?"
+  },
+  {
+   "pergunta": "Quem escreveu Grande Sertão: Veredas?",
+   "opcoes": [
+    "Euclides da Cunha",
+    "Guimarães Rosa",
+    "Carlos Drummond de Andrade"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem escreveu Grande Sertão: Veredas? A, Euclides da Cunha. B, Guimarães Rosa. C, Carlos Drummond de Andrade.",
+   "pergunta_fala": "Quem escreveu Grande Sertão: Veredas?"
+  },
+  {
+   "pergunta": "Quem escreveu o poema Canção do Exílio?",
+   "opcoes": [
+    "Castro Alves",
+    "Álvares de Azevedo",
+    "Gonçalves Dias"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem escreveu o poema Canção do Exílio? A, Castro Alves. B, Álvares de Azevedo. C, Gonçalves Dias.",
+   "pergunta_fala": "Quem escreveu o poema Canção do Exílio?"
+  },
+  {
+   "pergunta": "Quem escreveu Os Sertões?",
+   "opcoes": [
+    "Euclides da Cunha",
+    "Graciliano Ramos",
+    "Aluísio Azevedo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem escreveu Os Sertões? A, Euclides da Cunha. B, Graciliano Ramos. C, Aluísio Azevedo.",
+   "pergunta_fala": "Quem escreveu Os Sertões?"
+  },
+  {
+   "pergunta": "Quem escreveu O Cortiço?",
+   "opcoes": [
+    "Machado de Assis",
+    "Aluísio Azevedo",
+    "Raul Pompeia"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem escreveu O Cortiço? A, Machado de Assis. B, Aluísio Azevedo. C, Raul Pompeia.",
+   "pergunta_fala": "Quem escreveu O Cortiço?"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros. Quiz de Literatura Brasileira",
+  "descricao": "Quiz de Literatura Brasileira com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#literaturabrasileira"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_414.png"
+ }
+}

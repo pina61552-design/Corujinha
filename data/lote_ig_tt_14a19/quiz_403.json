@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_403",
+ "tipo": "multipla",
+ "titulo": "Pegadinha na 1ª Quiz de História do Brasil",
+ "tema": "História do Brasil",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>história do brasil</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de história do brasil engana muita gente. Você cai nela?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Em que ano o Brasil declarou a independência?",
+   "opcoes": [
+    "1808",
+    "1889",
+    "1822"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Em que ano o Brasil declarou a independência? A, 1808. B, 1889. C, 1822.",
+   "pergunta_fala": "Em que ano o Brasil declarou a independência?"
+  },
+  {
+   "pergunta": "Quem proclamou a independência do Brasil?",
+   "opcoes": [
+    "Dom Pedro I",
+    "Dom João VI",
+    "Dom Pedro II"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem proclamou a independência do Brasil? A, Dom Pedro I. B, Dom João VI. C, Dom Pedro II.",
+   "pergunta_fala": "Quem proclamou a independência do Brasil?"
+  },
+  {
+   "pergunta": "Em que ano foi proclamada a República?",
+   "opcoes": [
+    "1822",
+    "1889",
+    "1888"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em que ano foi proclamada a República? A, 1822. B, 1889. C, 1888.",
+   "pergunta_fala": "Em que ano foi proclamada a República?"
+  },
+  {
+   "pergunta": "Quem foi o primeiro presidente do Brasil?",
+   "opcoes": [
+    "Floriano Peixoto",
+    "Prudente de Morais",
+    "Deodoro da Fonseca"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem foi o primeiro presidente do Brasil? A, Floriano Peixoto. B, Prudente de Morais. C, Deodoro da Fonseca.",
+   "pergunta_fala": "Quem foi o primeiro presidente do Brasil?"
+  },
+  {
+   "pergunta": "Qual lei aboliu a escravidão em 1888?",
+   "opcoes": [
+    "Lei Áurea",
+    "Lei do Sexagenário",
+    "Lei Feijó"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual lei aboliu a escravidão em 1888? A, Lei Áurea. B, Lei do Sexagenário. C, Lei Feijó.",
+   "pergunta_fala": "Qual lei aboliu a escravidão em 1888?"
+  },
+  {
+   "pergunta": "Qual foi a primeira capital do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Salvador",
+    "São Paulo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual foi a primeira capital do Brasil? A, Rio de Janeiro. B, Salvador. C, São Paulo.",
+   "pergunta_fala": "Qual foi a primeira capital do Brasil?"
+  },
+  {
+   "pergunta": "Quem foi o líder da Inconfidência Mineira?",
+   "opcoes": [
+    "Zumbi dos Palmares",
+    "Frei Caneca",
+    "Tiradentes"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem foi o líder da Inconfidência Mineira? A, Zumbi dos Palmares. B, Frei Caneca. C, Tiradentes.",
+   "pergunta_fala": "Quem foi o líder da Inconfidência Mineira?"
+  },
+  {
+   "pergunta": "Em que ano foi inaugurada Brasília?",
+   "opcoes": [
+    "1960",
+    "1956",
+    "1964"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Em que ano foi inaugurada Brasília? A, 1960. B, 1956. C, 1964.",
+   "pergunta_fala": "Em que ano foi inaugurada Brasília?"
+  },
+  {
+   "pergunta": "Em que ano Cabral chegou ao Brasil?",
+   "opcoes": [
+    "1492",
+    "1500",
+    "1530"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em que ano Cabral chegou ao Brasil? A, 1492. B, 1500. C, 1530.",
+   "pergunta_fala": "Em que ano Cabral chegou ao Brasil?"
+  },
+  {
+   "pergunta": "Quem foi o último imperador do Brasil?",
+   "opcoes": [
+    "Dom Pedro I",
+    "Dom João VI",
+    "Dom Pedro II"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem foi o último imperador do Brasil? A, Dom Pedro I. B, Dom João VI. C, Dom Pedro II.",
+   "pergunta_fala": "Quem foi o último imperador do Brasil?"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª Quiz de História do Brasil",
+  "descricao": "Quiz de História do Brasil com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#históriadobrasil"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_403.png"
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_404",
+ "tipo": "multipla",
+ "titulo": "5 segundos. sem erros. Quiz de Oceanos e Mares",
+ "tema": "Oceanos e Mares",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "misterio",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Dez perguntas!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Dez perguntas, um erro e o desafio acaba!",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior oceano do planeta?",
+   "opcoes": [
+    "Pacífico",
+    "Atlântico",
+    "Índico"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior oceano do planeta? A, Pacífico. B, Atlântico. C, Índico.",
+   "pergunta_fala": "Qual é o maior oceano do planeta?"
+  },
+  {
+   "pergunta": "Qual oceano banha o litoral brasileiro?",
+   "opcoes": [
+    "Pacífico",
+    "Atlântico",
+    "Índico"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual oceano banha o litoral brasileiro? A, Pacífico. B, Atlântico. C, Índico.",
+   "pergunta_fala": "Qual oceano banha o litoral brasileiro?"
+  },
+  {
+   "pergunta": "Qual destes é o mar mais salgado?",
+   "opcoes": [
+    "Mar Negro",
+    "Mar Báltico",
+    "Mar Morto"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual destes é o mar mais salgado? A, Mar Negro. B, Mar Báltico. C, Mar Morto.",
+   "pergunta_fala": "Qual destes é o mar mais salgado?"
+  },
+  {
+   "pergunta": "Onde fica o ponto mais profundo dos oceanos?",
+   "opcoes": [
+    "Fossa das Marianas",
+    "Fossa de Java",
+    "Fossa de Tonga"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Onde fica o ponto mais profundo dos oceanos? A, Fossa das Marianas. B, Fossa de Java. C, Fossa de Tonga.",
+   "pergunta_fala": "Onde fica o ponto mais profundo dos oceanos?"
+  },
+  {
+   "pergunta": "Qual é o menor oceano do mundo?",
+   "opcoes": [
+    "Índico",
+    "Ártico",
+    "Atlântico"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o menor oceano do mundo? A, Índico. B, Ártico. C, Atlântico.",
+   "pergunta_fala": "Qual é o menor oceano do mundo?"
+  },
+  {
+   "pergunta": "Qual mar separa a Europa da África?",
+   "opcoes": [
+    "Vermelho",
+    "Cáspio",
+    "Mediterrâneo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual mar separa a Europa da África? A, Vermelho. B, Cáspio. C, Mediterrâneo.",
+   "pergunta_fala": "Qual mar separa a Europa da África?"
+  },
+  {
+   "pergunta": "Qual é o maior animal do planeta?",
+   "opcoes": [
+    "Baleia-azul",
+    "Tubarão-baleia",
+    "Cachalote"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior animal do planeta? A, Baleia-azul. B, Tubarão-baleia. C, Cachalote.",
+   "pergunta_fala": "Qual é o maior animal do planeta?"
+  },
+  {
+   "pergunta": "Qual corrente marítima aquece o clima da Europa?",
+   "opcoes": [
+    "Corrente de Humboldt",
+    "Corrente do Golfo",
+    "Corrente de Benguela"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual corrente marítima aquece o clima da Europa? A, Corrente de Humboldt. B, Corrente do Golfo. C, Corrente de Benguela.",
+   "pergunta_fala": "Qual corrente marítima aquece o clima da Europa?"
+  },
+  {
+   "pergunta": "Quanto da superfície da Terra é coberta por água?",
+   "opcoes": [
+    "Cerca de 50%",
+    "Cerca de 90%",
+    "Cerca de 71%"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quanto da superfície da Terra é coberta por água? A, Cerca de 50%. B, Cerca de 90%. C, Cerca de 71%.",
+   "pergunta_fala": "Quanto da superfície da Terra é coberta por água?"
+  },
+  {
+   "pergunta": "Qual é o maior recife de coral do mundo, na Austrália?",
+   "opcoes": [
+    "Grande Barreira",
+    "Banco dos Abrolhos",
+    "Recife de Belize"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior recife de coral do mundo, na Austrália? A, Grande Barreira. B, Banco dos Abrolhos. C, Recife de Belize.",
+   "pergunta_fala": "Qual é o maior recife de coral do mundo, na Austrália?"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em oceanos e mares, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros. Quiz de Oceanos e Mares",
+  "descricao": "Quiz de Oceanos e Mares com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#oceanosemares"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_404.png"
+ }
+}

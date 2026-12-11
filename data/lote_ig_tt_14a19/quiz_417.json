@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_417",
+ "tipo": "tematico",
+ "titulo": "Aposto que você erra Quiz de Física",
+ "tema": "Física",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de física. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de física. Prove que estou errado!",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a unidade de medida de força?",
+   "opcoes": [
+    "Joule",
+    "Newton",
+    "Watt"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a unidade de medida de força? A, Joule. B, Newton. C, Watt.",
+   "pergunta_fala": "Qual é a unidade de medida de força?"
+  },
+  {
+   "pergunta": "Qual é a velocidade aproximada da luz?",
+   "opcoes": [
+    "150 mil km por segundo",
+    "30 mil km por segundo",
+    "300 mil km por segundo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a velocidade aproximada da luz? A, 150 mil km por segundo. B, 30 mil km por segundo. C, 300 mil km por segundo.",
+   "pergunta_fala": "Qual é a velocidade aproximada da luz?"
+  },
+  {
+   "pergunta": "Quem formulou a lei da gravitação universal?",
+   "opcoes": [
+    "Isaac Newton",
+    "Albert Einstein",
+    "Galileu Galilei"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem formulou a lei da gravitação universal? A, Isaac Newton. B, Albert Einstein. C, Galileu Galilei.",
+   "pergunta_fala": "Quem formulou a lei da gravitação universal?"
+  },
+  {
+   "pergunta": "Quem formulou a teoria da relatividade?",
+   "opcoes": [
+    "Isaac Newton",
+    "Albert Einstein",
+    "Niels Bohr"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem formulou a teoria da relatividade? A, Isaac Newton. B, Albert Einstein. C, Niels Bohr.",
+   "pergunta_fala": "Quem formulou a teoria da relatividade?"
+  },
+  {
+   "pergunta": "Qual é a unidade de medida de energia?",
+   "opcoes": [
+    "Newton",
+    "Watt",
+    "Joule"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a unidade de medida de energia? A, Newton. B, Watt. C, Joule.",
+   "pergunta_fala": "Qual é a unidade de medida de energia?"
+  },
+  {
+   "pergunta": "O som se propaga no vácuo?",
+   "opcoes": [
+    "Não",
+    "Sim",
+    "Só em baixas temperaturas"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "O som se propaga no vácuo? A, Não. B, Sim. C, Só em baixas temperaturas.",
+   "pergunta_fala": "O som se propaga no vácuo?"
+  },
+  {
+   "pergunta": "Qual é a aceleração da gravidade na Terra?",
+   "opcoes": [
+    "1,6 m/s²",
+    "9,8 m/s²",
+    "3,7 m/s²"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a aceleração da gravidade na Terra? A, 1,6 m/s². B, 9,8 m/s². C, 3,7 m/s².",
+   "pergunta_fala": "Qual é a aceleração da gravidade na Terra?"
+  },
+  {
+   "pergunta": "Qual aparelho mede a temperatura?",
+   "opcoes": [
+    "Barômetro",
+    "Anemômetro",
+    "Termômetro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual aparelho mede a temperatura? A, Barômetro. B, Anemômetro. C, Termômetro.",
+   "pergunta_fala": "Qual aparelho mede a temperatura?"
+  },
+  {
+   "pergunta": "O que acontece com a luz branca ao passar por um prisma?",
+   "opcoes": [
+    "Se decompõe em cores",
+    "Desaparece",
+    "Vira som"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "O que acontece com a luz branca ao passar por um prisma? A, Se decompõe em cores. B, Desaparece. C, Vira som.",
+   "pergunta_fala": "O que acontece com a luz branca ao passar por um prisma?"
+  },
+  {
+   "pergunta": "Qual partícula tem carga elétrica negativa?",
+   "opcoes": [
+    "Próton",
+    "Elétron",
+    "Nêutron"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual partícula tem carga elétrica negativa? A, Próton. B, Elétron. C, Nêutron.",
+   "pergunta_fala": "Qual partícula tem carga elétrica negativa?"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra Quiz de Física",
+  "descricao": "Quiz de Física com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#física"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_417.png"
+ }
+}

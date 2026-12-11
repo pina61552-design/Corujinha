@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_416",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo? Quiz de Culinária do Mundo",
+ "tema": "Culinária do Mundo",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "misterio",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as dez perguntas de <b>culinária do mundo</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as dez perguntas de culinária do mundo. Será que você consegue?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "De qual país é o sushi?",
+   "opcoes": [
+    "Japão",
+    "China",
+    "Coreia do Sul"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "De qual país é o sushi? A, Japão. B, China. C, Coreia do Sul.",
+   "pergunta_fala": "De qual país é o sushi?"
+  },
+  {
+   "pergunta": "De qual país é a pizza?",
+   "opcoes": [
+    "França",
+    "Itália",
+    "Grécia"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "De qual país é a pizza? A, França. B, Itália. C, Grécia.",
+   "pergunta_fala": "De qual país é a pizza?"
+  },
+  {
+   "pergunta": "Qual prato mexicano é feito com tortilla recheada?",
+   "opcoes": [
+    "Paella",
+    "Moussaka",
+    "Taco"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual prato mexicano é feito com tortilla recheada? A, Paella. B, Moussaka. C, Taco.",
+   "pergunta_fala": "Qual prato mexicano é feito com tortilla recheada?"
+  },
+  {
+   "pergunta": "Qual país é famoso pelo fondue de queijo?",
+   "opcoes": [
+    "Suíça",
+    "Bélgica",
+    "Holanda"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual país é famoso pelo fondue de queijo? A, Suíça. B, Bélgica. C, Holanda.",
+   "pergunta_fala": "Qual país é famoso pelo fondue de queijo?"
+  },
+  {
+   "pergunta": "De qual país é a paella?",
+   "opcoes": [
+    "Portugal",
+    "Espanha",
+    "Itália"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "De qual país é a paella? A, Portugal. B, Espanha. C, Itália.",
+   "pergunta_fala": "De qual país é a paella?"
+  },
+  {
+   "pergunta": "Qual país é famoso pela baguete?",
+   "opcoes": [
+    "Alemanha",
+    "Bélgica",
+    "França"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual país é famoso pela baguete? A, Alemanha. B, Bélgica. C, França.",
+   "pergunta_fala": "Qual país é famoso pela baguete?"
+  },
+  {
+   "pergunta": "Qual é o feijão tradicional da feijoada?",
+   "opcoes": [
+    "Feijão-preto",
+    "Grão-de-bico",
+    "Lentilha"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o feijão tradicional da feijoada? A, Feijão-preto. B, Grão-de-bico. C, Lentilha.",
+   "pergunta_fala": "Qual é o feijão tradicional da feijoada?"
+  },
+  {
+   "pergunta": "De qual país é o kimchi?",
+   "opcoes": [
+    "Japão",
+    "Coreia do Sul",
+    "Tailândia"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "De qual país é o kimchi? A, Japão. B, Coreia do Sul. C, Tailândia.",
+   "pergunta_fala": "De qual país é o kimchi?"
+  },
+  {
+   "pergunta": "De qual país é o pad thai?",
+   "opcoes": [
+    "Vietnã",
+    "Índia",
+    "Tailândia"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "De qual país é o pad thai? A, Vietnã. B, Índia. C, Tailândia.",
+   "pergunta_fala": "De qual país é o pad thai?"
+  },
+  {
+   "pergunta": "De qual país é a moussaka?",
+   "opcoes": [
+    "Grécia",
+    "Turquia",
+    "Egito"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "De qual país é a moussaka? A, Grécia. B, Turquia. C, Egito.",
+   "pergunta_fala": "De qual país é a moussaka?"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em culinária do mundo.",
+ "conclusao_texto": "ESPECIALISTA EM CULINÁRIA DO MUNDO",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo? Quiz de Culinária do Mundo",
+  "descricao": "Quiz de Culinária do Mundo com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#culináriadomundo"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_416.png"
+ }
+}

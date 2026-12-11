@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_405",
+ "tipo": "multipla",
+ "titulo": "Será que erra? Quiz de Tecnologia",
+ "tema": "Tecnologia",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>tecnologia</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em tecnologia. Vamos ver se você é mesmo?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "O que significa a sigla www?",
+   "opcoes": [
+    "World Web Window",
+    "World Wide Web",
+    "Wide World Web"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "O que significa a sigla www? A, World Web Window. B, World Wide Web. C, Wide World Web.",
+   "pergunta_fala": "O que significa a sigla www?"
+  },
+  {
+   "pergunta": "Quem fundou a Microsoft?",
+   "opcoes": [
+    "Steve Jobs",
+    "Mark Zuckerberg",
+    "Bill Gates"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem fundou a Microsoft? A, Steve Jobs. B, Mark Zuckerberg. C, Bill Gates.",
+   "pergunta_fala": "Quem fundou a Microsoft?"
+  },
+  {
+   "pergunta": "Qual é o sistema operacional do Google para celulares?",
+   "opcoes": [
+    "Android",
+    "iOS",
+    "Windows Phone"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o sistema operacional do Google para celulares? A, Android. B, iOS. C, Windows Phone.",
+   "pergunta_fala": "Qual é o sistema operacional do Google para celulares?"
+  },
+  {
+   "pergunta": "Qual peça é o cérebro do computador?",
+   "opcoes": [
+    "Memória RAM",
+    "Processador",
+    "Placa de vídeo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual peça é o cérebro do computador? A, Memória RAM. B, Processador. C, Placa de vídeo.",
+   "pergunta_fala": "Qual peça é o cérebro do computador?"
+  },
+  {
+   "pergunta": "Em que ano foi lançado o primeiro iPhone?",
+   "opcoes": [
+    "2005",
+    "2010",
+    "2007"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Em que ano foi lançado o primeiro iPhone? A, 2005. B, 2010. C, 2007.",
+   "pergunta_fala": "Em que ano foi lançado o primeiro iPhone?"
+  },
+  {
+   "pergunta": "Para que serve o HTML?",
+   "opcoes": [
+    "Estruturar sites",
+    "Guardar dados",
+    "Enviar e-mails"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Para que serve o HTML? A, Estruturar sites. B, Guardar dados. C, Enviar e-mails.",
+   "pergunta_fala": "Para que serve o HTML?"
+  },
+  {
+   "pergunta": "Qual é a menor unidade de informação?",
+   "opcoes": [
+    "Byte",
+    "Bit",
+    "Pixel"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a menor unidade de informação? A, Byte. B, Bit. C, Pixel.",
+   "pergunta_fala": "Qual é a menor unidade de informação?"
+  },
+  {
+   "pergunta": "Quantos bits tem um byte?",
+   "opcoes": [
+    "Quatro",
+    "Dezesseis",
+    "Oito"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quantos bits tem um byte? A, Quatro. B, Dezesseis. C, Oito.",
+   "pergunta_fala": "Quantos bits tem um byte?"
+  },
+  {
+   "pergunta": "Qual protocolo mostra o cadeado de segurança nos sites?",
+   "opcoes": [
+    "HTTPS",
+    "FTP",
+    "SMTP"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual protocolo mostra o cadeado de segurança nos sites? A, HTTPS. B, FTP. C, SMTP.",
+   "pergunta_fala": "Qual protocolo mostra o cadeado de segurança nos sites?"
+  },
+  {
+   "pergunta": "Quem criou o sistema Linux?",
+   "opcoes": [
+    "Bill Gates",
+    "Linus Torvalds",
+    "Dennis Ritchie"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem criou o sistema Linux? A, Bill Gates. B, Linus Torvalds. C, Dennis Ritchie.",
+   "pergunta_fala": "Quem criou o sistema Linux?"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "E se a próxima pergunta fosse ainda mais difícil?",
+ "conclusao_texto": "E SE FOSSE MAIS DIFÍCIL?",
+ "publicacao": {
+  "titulo_youtube": "Será que erra? Quiz de Tecnologia",
+  "descricao": "Quiz de Tecnologia com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#tecnologia"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_405.png"
+ }
+}

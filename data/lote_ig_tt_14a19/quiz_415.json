@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_415",
+ "tipo": "multipla",
+ "titulo": "Será que erra? Quiz de Sistema Solar",
+ "tema": "Sistema Solar",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>sistema solar</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em sistema solar. Vamos ver se você é mesmo?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual planeta é conhecido como planeta vermelho?",
+   "opcoes": [
+    "Vênus",
+    "Júpiter",
+    "Marte"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual planeta é conhecido como planeta vermelho? A, Vênus. B, Júpiter. C, Marte.",
+   "pergunta_fala": "Qual planeta é conhecido como planeta vermelho?"
+  },
+  {
+   "pergunta": "Qual é o maior planeta do Sistema Solar?",
+   "opcoes": [
+    "Júpiter",
+    "Saturno",
+    "Netuno"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior planeta do Sistema Solar? A, Júpiter. B, Saturno. C, Netuno.",
+   "pergunta_fala": "Qual é o maior planeta do Sistema Solar?"
+  },
+  {
+   "pergunta": "Quem foi o primeiro homem a pisar na Lua?",
+   "opcoes": [
+    "Buzz Aldrin",
+    "Neil Armstrong",
+    "Yuri Gagarin"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem foi o primeiro homem a pisar na Lua? A, Buzz Aldrin. B, Neil Armstrong. C, Yuri Gagarin.",
+   "pergunta_fala": "Quem foi o primeiro homem a pisar na Lua?"
+  },
+  {
+   "pergunta": "Em que ano o homem chegou à Lua?",
+   "opcoes": [
+    "1961",
+    "1975",
+    "1969"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Em que ano o homem chegou à Lua? A, 1961. B, 1975. C, 1969.",
+   "pergunta_fala": "Em que ano o homem chegou à Lua?"
+  },
+  {
+   "pergunta": "Em qual galáxia fica o Sistema Solar?",
+   "opcoes": [
+    "Via Láctea",
+    "Andrômeda",
+    "Triângulo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Em qual galáxia fica o Sistema Solar? A, Via Láctea. B, Andrômeda. C, Triângulo.",
+   "pergunta_fala": "Em qual galáxia fica o Sistema Solar?"
+  },
+  {
+   "pergunta": "Qual planeta fica mais perto do Sol?",
+   "opcoes": [
+    "Vênus",
+    "Mercúrio",
+    "Marte"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual planeta fica mais perto do Sol? A, Vênus. B, Mercúrio. C, Marte.",
+   "pergunta_fala": "Qual planeta fica mais perto do Sol?"
+  },
+  {
+   "pergunta": "Quem foi o primeiro ser humano no espaço?",
+   "opcoes": [
+    "Neil Armstrong",
+    "Alan Shepard",
+    "Yuri Gagarin"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem foi o primeiro ser humano no espaço? A, Neil Armstrong. B, Alan Shepard. C, Yuri Gagarin.",
+   "pergunta_fala": "Quem foi o primeiro ser humano no espaço?"
+  },
+  {
+   "pergunta": "Quantos planetas tem o Sistema Solar?",
+   "opcoes": [
+    "Oito",
+    "Nove",
+    "Sete"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantos planetas tem o Sistema Solar? A, Oito. B, Nove. C, Sete.",
+   "pergunta_fala": "Quantos planetas tem o Sistema Solar?"
+  },
+  {
+   "pergunta": "Qual planeta tem os anéis mais famosos?",
+   "opcoes": [
+    "Urano",
+    "Saturno",
+    "Marte"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual planeta tem os anéis mais famosos? A, Urano. B, Saturno. C, Marte.",
+   "pergunta_fala": "Qual planeta tem os anéis mais famosos?"
+  },
+  {
+   "pergunta": "Qual é a estrela mais próxima da Terra?",
+   "opcoes": [
+    "Proxima Centauri",
+    "Sirius",
+    "O Sol"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a estrela mais próxima da Terra? A, Proxima Centauri. B, Sirius. C, O Sol.",
+   "pergunta_fala": "Qual é a estrela mais próxima da Terra?"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de sistema solar: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "publicacao": {
+  "titulo_youtube": "Será que erra? Quiz de Sistema Solar",
+  "descricao": "Quiz de Sistema Solar com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#sistemasolar"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_415.png"
+ }
+}

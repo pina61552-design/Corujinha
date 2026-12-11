@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_408",
+ "tipo": "tematico",
+ "titulo": "Pegadinha na 1ª Quiz de Química",
+ "tema": "Química",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>química</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de química engana muita gente. Você cai nela?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o símbolo químico do ouro?",
+   "opcoes": [
+    "Ag",
+    "Au",
+    "Go"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o símbolo químico do ouro? A, Ag. B, Au. C, Go.",
+   "pergunta_fala": "Qual é o símbolo químico do ouro?"
+  },
+  {
+   "pergunta": "Qual é o símbolo químico do sódio?",
+   "opcoes": [
+    "So",
+    "Sd",
+    "Na"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o símbolo químico do sódio? A, So. B, Sd. C, Na.",
+   "pergunta_fala": "Qual é o símbolo químico do sódio?"
+  },
+  {
+   "pergunta": "Qual gás as plantas absorvem para a fotossíntese?",
+   "opcoes": [
+    "Dióxido de carbono",
+    "Oxigênio",
+    "Nitrogênio"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual gás as plantas absorvem para a fotossíntese? A, Dióxido de carbono. B, Oxigênio. C, Nitrogênio.",
+   "pergunta_fala": "Qual gás as plantas absorvem para a fotossíntese?"
+  },
+  {
+   "pergunta": "Qual é a fórmula da água?",
+   "opcoes": [
+    "CO2",
+    "H2O",
+    "NaCl"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a fórmula da água? A, CO2. B, H2O. C, NaCl.",
+   "pergunta_fala": "Qual é a fórmula da água?"
+  },
+  {
+   "pergunta": "Qual é o valor do pH neutro?",
+   "opcoes": [
+    "Zero",
+    "Catorze",
+    "Sete"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o valor do pH neutro? A, Zero. B, Catorze. C, Sete.",
+   "pergunta_fala": "Qual é o valor do pH neutro?"
+  },
+  {
+   "pergunta": "Qual é o elemento químico mais leve?",
+   "opcoes": [
+    "Hidrogênio",
+    "Hélio",
+    "Lítio"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o elemento químico mais leve? A, Hidrogênio. B, Hélio. C, Lítio.",
+   "pergunta_fala": "Qual é o elemento químico mais leve?"
+  },
+  {
+   "pergunta": "Quem organizou a tabela periódica?",
+   "opcoes": [
+    "Dalton",
+    "Mendeleev",
+    "Lavoisier"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem organizou a tabela periódica? A, Dalton. B, Mendeleev. C, Lavoisier.",
+   "pergunta_fala": "Quem organizou a tabela periódica?"
+  },
+  {
+   "pergunta": "Qual é a fórmula do sal de cozinha?",
+   "opcoes": [
+    "KCl",
+    "CaCO3",
+    "NaCl"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a fórmula do sal de cozinha? A, KCl. B, CaCO3. C, NaCl.",
+   "pergunta_fala": "Qual é a fórmula do sal de cozinha?"
+  },
+  {
+   "pergunta": "Qual gás nobre é usado para encher balões?",
+   "opcoes": [
+    "Hélio",
+    "Neônio",
+    "Argônio"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual gás nobre é usado para encher balões? A, Hélio. B, Neônio. C, Argônio.",
+   "pergunta_fala": "Qual gás nobre é usado para encher balões?"
+  },
+  {
+   "pergunta": "Qual é o número atômico do carbono?",
+   "opcoes": [
+    "Doze",
+    "Seis",
+    "Oito"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o número atômico do carbono? A, Doze. B, Seis. C, Oito.",
+   "pergunta_fala": "Qual é o número atômico do carbono?"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Curiosidade final: quem acerta isso já sabe mais do que muita gente em química.",
+ "conclusao_texto": "CURIOSIDADE FINAL",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª Quiz de Química",
+  "descricao": "Quiz de Química com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#química"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_408.png"
+ }
+}

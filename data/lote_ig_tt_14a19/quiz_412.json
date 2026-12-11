@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_412",
+ "tipo": "multipla",
+ "titulo": "Aposto que você erra Quiz de Dinossauros",
+ "tema": "Dinossauros",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de dinossauros. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de dinossauros. Prove que estou errado!",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Qual dinossauro tinha uma grande vela nas costas?",
+   "opcoes": [
+    "Triceratops",
+    "Estegossauro",
+    "Spinossauro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual dinossauro tinha uma grande vela nas costas? A, Triceratops. B, Estegossauro. C, Spinossauro.",
+   "pergunta_fala": "Qual dinossauro tinha uma grande vela nas costas?"
+  },
+  {
+   "pergunta": "Quantos chifres tinha o Triceratops?",
+   "opcoes": [
+    "Três",
+    "Dois",
+    "Quatro"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantos chifres tinha o Triceratops? A, Três. B, Dois. C, Quatro.",
+   "pergunta_fala": "Quantos chifres tinha o Triceratops?"
+  },
+  {
+   "pergunta": "Em qual era viveram os dinossauros?",
+   "opcoes": [
+    "Paleozoica",
+    "Mesozoica",
+    "Cenozoica"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em qual era viveram os dinossauros? A, Paleozoica. B, Mesozoica. C, Cenozoica.",
+   "pergunta_fala": "Em qual era viveram os dinossauros?"
+  },
+  {
+   "pergunta": "Qual dinossauro tinha placas ao longo das costas?",
+   "opcoes": [
+    "Anquilossauro",
+    "Velociraptor",
+    "Estegossauro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual dinossauro tinha placas ao longo das costas? A, Anquilossauro. B, Velociraptor. C, Estegossauro.",
+   "pergunta_fala": "Qual dinossauro tinha placas ao longo das costas?"
+  },
+  {
+   "pergunta": "Qual era o tamanho real do Velociraptor?",
+   "opcoes": [
+    "Como um peru",
+    "Como um elefante",
+    "Como um cavalo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual era o tamanho real do Velociraptor? A, Como um peru. B, Como um elefante. C, Como um cavalo.",
+   "pergunta_fala": "Qual era o tamanho real do Velociraptor?"
+  },
+  {
+   "pergunta": "Há quantos anos, aproximadamente, foram extintos os dinossauros não aviários?",
+   "opcoes": [
+    "6 milhões",
+    "66 milhões",
+    "600 milhões"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Há quantos anos, aproximadamente, foram extintos os dinossauros não aviários? A, 6 milhões. B, 66 milhões. C, 600 milhões.",
+   "pergunta_fala": "Há quantos anos, aproximadamente, foram extintos os dinossauros não aviários?"
+  },
+  {
+   "pergunta": "Os dinossauros são ancestrais de quais animais de hoje?",
+   "opcoes": [
+    "Crocodilos",
+    "Lagartos",
+    "Aves"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Os dinossauros são ancestrais de quais animais de hoje? A, Crocodilos. B, Lagartos. C, Aves.",
+   "pergunta_fala": "Os dinossauros são ancestrais de quais animais de hoje?"
+  },
+  {
+   "pergunta": "Como se chama o cientista que estuda fósseis?",
+   "opcoes": [
+    "Paleontólogo",
+    "Arqueólogo",
+    "Geólogo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Como se chama o cientista que estuda fósseis? A, Paleontólogo. B, Arqueólogo. C, Geólogo.",
+   "pergunta_fala": "Como se chama o cientista que estuda fósseis?"
+  },
+  {
+   "pergunta": "O nome Tyrannosaurus significa lagarto de quê?",
+   "opcoes": [
+    "Gigante",
+    "Tirano",
+    "Caçador"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "O nome Tyrannosaurus significa lagarto de quê? A, Gigante. B, Tirano. C, Caçador.",
+   "pergunta_fala": "O nome Tyrannosaurus significa lagarto de quê?"
+  },
+  {
+   "pergunta": "Qual grupo inclui os maiores dinossauros terrestres?",
+   "opcoes": [
+    "Terópodes",
+    "Ceratopsídeos",
+    "Saurópodes"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual grupo inclui os maiores dinossauros terrestres? A, Terópodes. B, Ceratopsídeos. C, Saurópodes.",
+   "pergunta_fala": "Qual grupo inclui os maiores dinossauros terrestres?"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "Será que você acertaria tudo sem pensar duas vezes?",
+ "conclusao_texto": "SERÁ QUE SIM?",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra Quiz de Dinossauros",
+  "descricao": "Quiz de Dinossauros com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#dinossauros"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_412.png"
+ }
+}

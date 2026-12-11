@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_401",
+ "tipo": "tematico",
+ "titulo": "Você acerta tudo? Quiz de Capitais da África",
+ "tema": "Capitais da África",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as dez perguntas de <b>capitais da áfrica</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as dez perguntas de capitais da áfrica. Será que você consegue?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital do Quênia?",
+   "opcoes": [
+    "Nairóbi",
+    "Mombaça",
+    "Kampala"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Quênia? A, Nairóbi. B, Mombaça. C, Kampala.",
+   "pergunta_fala": "Qual é a capital do Quênia?"
+  },
+  {
+   "pergunta": "Qual é a capital do Marrocos?",
+   "opcoes": [
+    "Casablanca",
+    "Rabat",
+    "Marrakech"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Marrocos? A, Casablanca. B, Rabat. C, Marrakech.",
+   "pergunta_fala": "Qual é a capital do Marrocos?"
+  },
+  {
+   "pergunta": "Qual é a capital da Etiópia?",
+   "opcoes": [
+    "Asmara",
+    "Cartum",
+    "Adis Abeba"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a capital da Etiópia? A, Asmara. B, Cartum. C, Adis Abeba.",
+   "pergunta_fala": "Qual é a capital da Etiópia?"
+  },
+  {
+   "pergunta": "Qual é a capital de Gana?",
+   "opcoes": [
+    "Acra",
+    "Lagos",
+    "Kumasi"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a capital de Gana? A, Acra. B, Lagos. C, Kumasi.",
+   "pergunta_fala": "Qual é a capital de Gana?"
+  },
+  {
+   "pergunta": "Qual é a capital oficial da Tanzânia?",
+   "opcoes": [
+    "Dar es Salaam",
+    "Dodoma",
+    "Zanzibar"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a capital oficial da Tanzânia? A, Dar es Salaam. B, Dodoma. C, Zanzibar.",
+   "pergunta_fala": "Qual é a capital oficial da Tanzânia?"
+  },
+  {
+   "pergunta": "Qual é a capital de Angola?",
+   "opcoes": [
+    "Benguela",
+    "Huambo",
+    "Luanda"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a capital de Angola? A, Benguela. B, Huambo. C, Luanda.",
+   "pergunta_fala": "Qual é a capital de Angola?"
+  },
+  {
+   "pergunta": "Qual é a capital da Nigéria?",
+   "opcoes": [
+    "Abuja",
+    "Lagos",
+    "Kano"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a capital da Nigéria? A, Abuja. B, Lagos. C, Kano.",
+   "pergunta_fala": "Qual é a capital da Nigéria?"
+  },
+  {
+   "pergunta": "Qual é a capital do Egito?",
+   "opcoes": [
+    "Alexandria",
+    "Cairo",
+    "Luxor"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Egito? A, Alexandria. B, Cairo. C, Luxor.",
+   "pergunta_fala": "Qual é a capital do Egito?"
+  },
+  {
+   "pergunta": "Qual é a capital de Moçambique?",
+   "opcoes": [
+    "Beira",
+    "Nampula",
+    "Maputo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a capital de Moçambique? A, Beira. B, Nampula. C, Maputo.",
+   "pergunta_fala": "Qual é a capital de Moçambique?"
+  },
+  {
+   "pergunta": "Qual é a capital da Namíbia?",
+   "opcoes": [
+    "Windhoek",
+    "Walvis Bay",
+    "Lüderitz"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a capital da Namíbia? A, Windhoek. B, Walvis Bay. C, Lüderitz.",
+   "pergunta_fala": "Qual é a capital da Namíbia?"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de capitais da áfrica: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo? Quiz de Capitais da África",
+  "descricao": "Quiz de Capitais da África com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#capitaisdaáfrica"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_401.png"
+ }
+}

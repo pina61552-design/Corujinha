@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_410",
+ "tipo": "multipla",
+ "titulo": "Será que erra? Quiz de Cinema",
+ "tema": "Cinema",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "misterio",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>cinema</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em cinema. Vamos ver se você é mesmo?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Quem dirigiu o filme Titanic?",
+   "opcoes": [
+    "James Cameron",
+    "Steven Spielberg",
+    "Christopher Nolan"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem dirigiu o filme Titanic? A, James Cameron. B, Steven Spielberg. C, Christopher Nolan.",
+   "pergunta_fala": "Quem dirigiu o filme Titanic?"
+  },
+  {
+   "pergunta": "Qual filme de animação mostra um peixe-palhaço perdido?",
+   "opcoes": [
+    "Moana",
+    "Procurando Nemo",
+    "Shrek"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual filme de animação mostra um peixe-palhaço perdido? A, Moana. B, Procurando Nemo. C, Shrek.",
+   "pergunta_fala": "Qual filme de animação mostra um peixe-palhaço perdido?"
+  },
+  {
+   "pergunta": "Qual atriz brasileira foi indicada ao Oscar por Central do Brasil?",
+   "opcoes": [
+    "Regina Casé",
+    "Sônia Braga",
+    "Fernanda Montenegro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual atriz brasileira foi indicada ao Oscar por Central do Brasil? A, Regina Casé. B, Sônia Braga. C, Fernanda Montenegro.",
+   "pergunta_fala": "Qual atriz brasileira foi indicada ao Oscar por Central do Brasil?"
+  },
+  {
+   "pergunta": "Quantos Oscars o filme Titanic ganhou?",
+   "opcoes": [
+    "Onze",
+    "Nove",
+    "Sete"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantos Oscars o filme Titanic ganhou? A, Onze. B, Nove. C, Sete.",
+   "pergunta_fala": "Quantos Oscars o filme Titanic ganhou?"
+  },
+  {
+   "pergunta": "Qual foi o primeiro longa totalmente feito em computador?",
+   "opcoes": [
+    "Vida de Inseto",
+    "Toy Story",
+    "Monstros S.A."
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual foi o primeiro longa totalmente feito em computador? A, Vida de Inseto. B, Toy Story. C, Monstros S.A..",
+   "pergunta_fala": "Qual foi o primeiro longa totalmente feito em computador?"
+  },
+  {
+   "pergunta": "Qual estúdio criou o Mickey Mouse?",
+   "opcoes": [
+    "Warner",
+    "Universal",
+    "Disney"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual estúdio criou o Mickey Mouse? A, Warner. B, Universal. C, Disney.",
+   "pergunta_fala": "Qual estúdio criou o Mickey Mouse?"
+  },
+  {
+   "pergunta": "Quem interpretou Jack Sparrow nos filmes?",
+   "opcoes": [
+    "Johnny Depp",
+    "Orlando Bloom",
+    "Brad Pitt"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem interpretou Jack Sparrow nos filmes? A, Johnny Depp. B, Orlando Bloom. C, Brad Pitt.",
+   "pergunta_fala": "Quem interpretou Jack Sparrow nos filmes?"
+  },
+  {
+   "pergunta": "Quem escreveu os livros de Harry Potter?",
+   "opcoes": [
+    "Suzanne Collins",
+    "J. K. Rowling",
+    "Stephenie Meyer"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem escreveu os livros de Harry Potter? A, Suzanne Collins. B, J. K. Rowling. C, Stephenie Meyer.",
+   "pergunta_fala": "Quem escreveu os livros de Harry Potter?"
+  },
+  {
+   "pergunta": "De qual país é o filme Parasita, vencedor do Oscar?",
+   "opcoes": [
+    "Japão",
+    "China",
+    "Coreia do Sul"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "De qual país é o filme Parasita, vencedor do Oscar? A, Japão. B, China. C, Coreia do Sul.",
+   "pergunta_fala": "De qual país é o filme Parasita, vencedor do Oscar?"
+  },
+  {
+   "pergunta": "Em qual cidade acontece a cerimônia do Oscar?",
+   "opcoes": [
+    "Los Angeles",
+    "Nova York",
+    "Las Vegas"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Em qual cidade acontece a cerimônia do Oscar? A, Los Angeles. B, Nova York. C, Las Vegas.",
+   "pergunta_fala": "Em qual cidade acontece a cerimônia do Oscar?"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "O próximo quiz vai ser ainda mais difícil. Prepare-se!",
+ "conclusao_texto": "O PRÓXIMO É MAIS DIFÍCIL",
+ "publicacao": {
+  "titulo_youtube": "Será que erra? Quiz de Cinema",
+  "descricao": "Quiz de Cinema com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#cinema"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_410.png"
+ }
+}

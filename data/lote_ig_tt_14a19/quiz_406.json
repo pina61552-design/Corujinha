@@ -1,0 +1,170 @@
+{
+ "video_id": "quiz_406",
+ "tipo": "tematico",
+ "titulo": "Você acerta tudo? Quiz de Mitologia Nórdica",
+ "tema": "Mitologia Nórdica",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 150,
+ "duracao_livre": true,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as dez perguntas de <b>mitologia nórdica</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as dez perguntas de mitologia nórdica. Será que você consegue?",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Quem é o deus supremo da mitologia nórdica?",
+   "opcoes": [
+    "Thor",
+    "Loki",
+    "Odin"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem é o deus supremo da mitologia nórdica? A, Thor. B, Loki. C, Odin.",
+   "pergunta_fala": "Quem é o deus supremo da mitologia nórdica?"
+  },
+  {
+   "pergunta": "Qual é o nome do martelo de Thor?",
+   "opcoes": [
+    "Mjölnir",
+    "Gungnir",
+    "Gram"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o nome do martelo de Thor? A, Mjölnir. B, Gungnir. C, Gram.",
+   "pergunta_fala": "Qual é o nome do martelo de Thor?"
+  },
+  {
+   "pergunta": "Qual é o nome da lança de Odin?",
+   "opcoes": [
+    "Mjölnir",
+    "Gungnir",
+    "Excalibur"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o nome da lança de Odin? A, Mjölnir. B, Gungnir. C, Excalibur.",
+   "pergunta_fala": "Qual é o nome da lança de Odin?"
+  },
+  {
+   "pergunta": "Qual árvore liga os nove mundos?",
+   "opcoes": [
+    "Valhalla",
+    "Bifrost",
+    "Yggdrasil"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual árvore liga os nove mundos? A, Valhalla. B, Bifrost. C, Yggdrasil.",
+   "pergunta_fala": "Qual árvore liga os nove mundos?"
+  },
+  {
+   "pergunta": "Qual ponte de arco-íris liga Asgard a Midgard?",
+   "opcoes": [
+    "Bifrost",
+    "Yggdrasil",
+    "Valhalla"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual ponte de arco-íris liga Asgard a Midgard? A, Bifrost. B, Yggdrasil. C, Valhalla.",
+   "pergunta_fala": "Qual ponte de arco-íris liga Asgard a Midgard?"
+  },
+  {
+   "pergunta": "Como se chama o lobo gigante da mitologia nórdica?",
+   "opcoes": [
+    "Sleipnir",
+    "Fenrir",
+    "Jörmungandr"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Como se chama o lobo gigante da mitologia nórdica? A, Sleipnir. B, Fenrir. C, Jörmungandr.",
+   "pergunta_fala": "Como se chama o lobo gigante da mitologia nórdica?"
+  },
+  {
+   "pergunta": "Como se chama o cavalo de oito patas de Odin?",
+   "opcoes": [
+    "Fenrir",
+    "Hugin",
+    "Sleipnir"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Como se chama o cavalo de oito patas de Odin? A, Fenrir. B, Hugin. C, Sleipnir.",
+   "pergunta_fala": "Como se chama o cavalo de oito patas de Odin?"
+  },
+  {
+   "pergunta": "Como se chama o fim do mundo nórdico?",
+   "opcoes": [
+    "Ragnarök",
+    "Valhalla",
+    "Asgard"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Como se chama o fim do mundo nórdico? A, Ragnarök. B, Valhalla. C, Asgard.",
+   "pergunta_fala": "Como se chama o fim do mundo nórdico?"
+  },
+  {
+   "pergunta": "Como se chama o salão dos guerreiros mortos em batalha?",
+   "opcoes": [
+    "Asgard",
+    "Valhalla",
+    "Midgard"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Como se chama o salão dos guerreiros mortos em batalha? A, Asgard. B, Valhalla. C, Midgard.",
+   "pergunta_fala": "Como se chama o salão dos guerreiros mortos em batalha?"
+  },
+  {
+   "pergunta": "Qual deus é conhecido como o trapaceiro?",
+   "opcoes": [
+    "Baldur",
+    "Tyr",
+    "Loki"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual deus é conhecido como o trapaceiro? A, Baldur. B, Tyr. C, Loki.",
+   "pergunta_fala": "Qual deus é conhecido como o trapaceiro?"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "Volte amanhã: o Corujinha já preparou outro desafio.",
+ "conclusao_texto": "AMANHÃ, OUTRO DESAFIO",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo? Quiz de Mitologia Nórdica",
+  "descricao": "Quiz de Mitologia Nórdica com 10 perguntas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#mitologianórdica"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_406.png"
+ }
+}
