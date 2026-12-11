@@ -1,0 +1,117 @@
+{
+ "video_id": "quiz_305",
+ "tipo": "emojis",
+ "titulo": "Será que erra?: Quiz de Profissões",
+ "tema": "Profissões",
+ "modelo": 8,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>profissões</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em profissões. Vamos ver se você é mesmo?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "categoria": "Profissões",
+   "emojis": [
+    "👨‍🚒",
+    "🔥"
+   ],
+   "resposta": "Bombeiro",
+   "opcoes": [
+    "Bombeiro",
+    "Padeiro",
+    "Cozinheiro"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Categoria Profissões. Homem, fogo. A, Bombeiro. B, Padeiro. C, Cozinheiro.",
+   "pergunta_fala": "Categoria Profissões. Homem, fogo."
+  },
+  {
+   "categoria": "Profissões",
+   "emojis": [
+    "🩺",
+    "🏥"
+   ],
+   "resposta": "Médico",
+   "opcoes": [
+    "Dentista",
+    "Médico",
+    "Veterinário"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Categoria Profissões. Estetoscópio, hospital. A, Dentista. B, Médico. C, Veterinário.",
+   "pergunta_fala": "Categoria Profissões. Estetoscópio, hospital."
+  },
+  {
+   "categoria": "Profissões",
+   "emojis": [
+    "👩‍🚀",
+    "🚀"
+   ],
+   "resposta": "Astronauta",
+   "opcoes": [
+    "Piloto",
+    "Cientista",
+    "Astronauta"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Categoria Profissões. Mulher, foguete. A, Piloto. B, Cientista. C, Astronauta.",
+   "pergunta_fala": "Categoria Profissões. Mulher, foguete."
+  },
+  {
+   "categoria": "Profissões",
+   "emojis": [
+    "✂️",
+    "💈"
+   ],
+   "resposta": "Barbeiro",
+   "opcoes": [
+    "Barbeiro",
+    "Alfaiate",
+    "Jardineiro"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Categoria Profissões. Tesoura, navalha. A, Barbeiro. B, Alfaiate. C, Jardineiro.",
+   "pergunta_fala": "Categoria Profissões. Tesoura, navalha."
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Profissões",
+  "descricao": "Quiz de Profissões. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#profissões"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_305.png"
+ }
+}

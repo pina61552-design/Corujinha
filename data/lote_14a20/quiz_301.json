@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_301",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo?: Quiz de Capitais da Europa",
+ "tema": "Capitais da Europa",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as quatro perguntas de <b>capitais da europa</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as quatro perguntas de capitais da europa. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital da Espanha?",
+   "opcoes": [
+    "Barcelona",
+    "Lisboa",
+    "Madri"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a capital da Espanha? A, Barcelona. B, Lisboa. C, Madri.",
+   "pergunta_fala": "Qual é a capital da Espanha?"
+  },
+  {
+   "pergunta": "Qual rio passa por Paris?",
+   "opcoes": [
+    "Sena",
+    "Reno",
+    "Tâmisa"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual rio passa por Paris? A, Sena. B, Reno. C, Tâmisa.",
+   "pergunta_fala": "Qual rio passa por Paris?"
+  },
+  {
+   "pergunta": "Qual país europeu tem o formato de uma bota?",
+   "opcoes": [
+    "Grécia",
+    "Itália",
+    "Portugal"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual país europeu tem o formato de uma bota? A, Grécia. B, Itália. C, Portugal.",
+   "pergunta_fala": "Qual país europeu tem o formato de uma bota?"
+  },
+  {
+   "pergunta": "Qual é a capital da Suécia?",
+   "opcoes": [
+    "Oslo",
+    "Copenhague",
+    "Estocolmo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a capital da Suécia? A, Oslo. B, Copenhague. C, Estocolmo.",
+   "pergunta_fala": "Qual é a capital da Suécia?"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "No próximo quiz tem um tema novo que vai surpreender você.",
+ "conclusao_texto": "EM BREVE: NOVO QUIZ",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Capitais da Europa",
+  "descricao": "Quiz de Capitais da Europa. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#capitaisdaeuropa"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_301.png"
+ }
+}

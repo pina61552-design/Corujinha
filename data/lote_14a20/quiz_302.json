@@ -1,0 +1,105 @@
+{
+ "video_id": "quiz_302",
+ "tipo": "niveis",
+ "titulo": "Aposto que você erra: Quiz de História Geral",
+ "tema": "História Geral",
+ "modelo": 3,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de história geral. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de história geral. Prove que estou errado!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Em que ano o ser humano pisou na Lua?",
+   "opcoes": [
+    "1969",
+    "1971",
+    "1965"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível um. Em que ano o ser humano pisou na Lua? A, 1969. B, 1971. C, 1965.",
+   "pergunta_fala": "Nível um. Em que ano o ser humano pisou na Lua?",
+   "nivel": 1,
+   "nome_nivel": "Fácil"
+  },
+  {
+   "pergunta": "Quem foi o primeiro presidente dos Estados Unidos?",
+   "opcoes": [
+    "Abraham Lincoln",
+    "George Washington",
+    "Thomas Jefferson"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível dois. Quem foi o primeiro presidente dos Estados Unidos? A, Abraham Lincoln. B, George Washington. C, Thomas Jefferson.",
+   "pergunta_fala": "Nível dois. Quem foi o primeiro presidente dos Estados Unidos?",
+   "nivel": 2,
+   "nome_nivel": "Médio"
+  },
+  {
+   "pergunta": "Em que ano começou a Primeira Guerra Mundial?",
+   "opcoes": [
+    "1916",
+    "1912",
+    "1914"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível três. Em que ano começou a Primeira Guerra Mundial? A, 1916. B, 1912. C, 1914.",
+   "pergunta_fala": "Nível três. Em que ano começou a Primeira Guerra Mundial?",
+   "nivel": 3,
+   "nome_nivel": "Difícil"
+  },
+  {
+   "pergunta": "Qual império era governado por Montezuma?",
+   "opcoes": [
+    "Asteca",
+    "Inca",
+    "Maia"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível quatro. Qual império era governado por Montezuma? A, Asteca. B, Inca. C, Maia.",
+   "pergunta_fala": "Nível quatro. Qual império era governado por Montezuma?",
+   "nivel": 4,
+   "nome_nivel": "Impossível"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de História Geral",
+  "descricao": "Quiz de História Geral. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#históriageral"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_302.png"
+ }
+}

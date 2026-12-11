@@ -1,0 +1,140 @@
+{
+ "video_id": "quiz_326",
+ "tipo": "quem-sou-eu",
+ "titulo": "Você acerta tudo?: Quiz de Esportes",
+ "tema": "Esportes",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>esportes</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de esportes. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou o jogador brasileiro conhecido como Rei do Futebol."
+   ],
+   "resposta": "Pelé",
+   "opcoes": [
+    "Garrincha",
+    "Pelé",
+    "Zico"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o jogador brasileiro conhecido como Rei do Futebol. A, Garrincha. B, Pelé. C, Zico.",
+   "pergunta_fala": "Quem sou eu? Sou o jogador brasileiro conhecido como Rei do Futebol."
+  },
+  {
+   "pistas": [
+    "Sou o esporte com cesta, jogado por cinco jogadores de cada lado."
+   ],
+   "resposta": "Basquete",
+   "opcoes": [
+    "Handebol",
+    "Vôlei",
+    "Basquete"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o esporte com cesta, jogado por cinco jogadores de cada lado. A, Handebol. B, Vôlei. C, Basquete.",
+   "pergunta_fala": "Quem sou eu? Sou o esporte com cesta, jogado por cinco jogadores de cada lado."
+  },
+  {
+   "pistas": [
+    "Sou o jamaicano mais rápido do mundo nos cem metros."
+   ],
+   "resposta": "Usain Bolt",
+   "opcoes": [
+    "Usain Bolt",
+    "Carl Lewis",
+    "Justin Gatlin"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o jamaicano mais rápido do mundo nos cem metros. A, Usain Bolt. B, Carl Lewis. C, Justin Gatlin.",
+   "pergunta_fala": "Quem sou eu? Sou o jamaicano mais rápido do mundo nos cem metros."
+  },
+  {
+   "pistas": [
+    "Sou o tenista brasileiro com três títulos em Roland Garros."
+   ],
+   "resposta": "Guga",
+   "opcoes": [
+    "Thomaz Bellucci",
+    "Guga",
+    "Fernando Meligeni"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o tenista brasileiro com três títulos em Roland Garros. A, Thomaz Bellucci. B, Guga. C, Fernando Meligeni.",
+   "pergunta_fala": "Quem sou eu? Sou o tenista brasileiro com três títulos em Roland Garros."
+  },
+  {
+   "pistas": [
+    "Sou o nadador com mais medalhas olímpicas da história."
+   ],
+   "resposta": "Michael Phelps",
+   "opcoes": [
+    "Mark Spitz",
+    "Ryan Lochte",
+    "Michael Phelps"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o nadador com mais medalhas olímpicas da história. A, Mark Spitz. B, Ryan Lochte. C, Michael Phelps.",
+   "pergunta_fala": "Quem sou eu? Sou o nadador com mais medalhas olímpicas da história."
+  },
+  {
+   "pistas": [
+    "Sou o país campeão da Copa do Mundo de mil novecentos e setenta."
+   ],
+   "resposta": "Brasil",
+   "opcoes": [
+    "Brasil",
+    "Itália",
+    "Alemanha"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o país campeão da Copa do Mundo de mil novecentos e setenta. A, Brasil. B, Itália. C, Alemanha.",
+   "pergunta_fala": "Quem sou eu? Sou o país campeão da Copa do Mundo de mil novecentos e setenta."
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "E se a próxima pergunta fosse ainda mais difícil?",
+ "conclusao_texto": "E SE FOSSE MAIS DIFÍCIL?",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Esportes",
+  "descricao": "Quiz de Esportes. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#esportes"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_326.png"
+ }
+}

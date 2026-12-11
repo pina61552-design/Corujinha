@@ -1,0 +1,94 @@
+{
+ "video_id": "quiz_307",
+ "tipo": "relampago",
+ "titulo": "Aposto que você erra: Quiz de Matemática Rápida",
+ "tema": "Matemática Rápida",
+ "modelo": 14,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "rapida-120bpm",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de matemática rápida. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de matemática rápida. Prove que estou errado!",
+ "total_perguntas": 4,
+ "voz_velocidade": 1.2,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Quanto é sete vezes oito?",
+   "opcoes": [
+    "Cinquenta e quatro",
+    "Cinquenta e seis"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quanto é sete vezes oito? A, Cinquenta e quatro, ou B, Cinquenta e seis?",
+   "pergunta_fala": "Quanto é sete vezes oito?"
+  },
+  {
+   "pergunta": "Quantos lados tem um hexágono?",
+   "opcoes": [
+    "Seis",
+    "Cinco"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantos lados tem um hexágono? A, Seis, ou B, Cinco?",
+   "pergunta_fala": "Quantos lados tem um hexágono?"
+  },
+  {
+   "pergunta": "Qual é o dobro de quarenta e cinco?",
+   "opcoes": [
+    "Oitenta",
+    "Noventa"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o dobro de quarenta e cinco? A, Oitenta, ou B, Noventa?",
+   "pergunta_fala": "Qual é o dobro de quarenta e cinco?"
+  },
+  {
+   "pergunta": "Quanto é cem menos trinta e sete?",
+   "opcoes": [
+    "Sessenta e três",
+    "Setenta e três"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quanto é cem menos trinta e sete? A, Sessenta e três, ou B, Setenta e três?",
+   "pergunta_fala": "Quanto é cem menos trinta e sete?"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "E se a próxima pergunta fosse ainda mais difícil?",
+ "conclusao_texto": "E SE FOSSE MAIS DIFÍCIL?",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Matemática Rápida",
+  "descricao": "Quiz de Matemática Rápida. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#matemáticarápida"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_307.png"
+ }
+}

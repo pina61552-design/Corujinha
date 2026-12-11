@@ -1,0 +1,140 @@
+{
+ "video_id": "quiz_324",
+ "tipo": "bandeiras",
+ "titulo": "5 segundos. sem erros.: Quiz de Bandeiras",
+ "tema": "Bandeiras",
+ "modelo": 7,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "imagem": "assets/bandeiras/ca.png",
+   "pais": "Canadá",
+   "capital": "Ottawa",
+   "curiosidade": "Tem uma folha de bordo vermelha no centro.",
+   "opcoes": [
+    "Peru",
+    "Dinamarca",
+    "Canadá"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Peru. B, Dinamarca. C, Canadá.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/se.png",
+   "pais": "Suécia",
+   "capital": "Estocolmo",
+   "curiosidade": "Fundo azul com uma cruz amarela.",
+   "opcoes": [
+    "Suécia",
+    "Finlândia",
+    "Ucrânia"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Suécia. B, Finlândia. C, Ucrânia.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/es.png",
+   "pais": "Espanha",
+   "capital": "Madri",
+   "curiosidade": "Tem o brasão no lado esquerdo e uma faixa amarela larga.",
+   "opcoes": [
+    "Colômbia",
+    "Espanha",
+    "Andorra"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Colômbia. B, Espanha. C, Andorra.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/kr.png",
+   "pais": "Coreia do Sul",
+   "capital": "Seul",
+   "curiosidade": "Tem um círculo vermelho e azul e quatro símbolos pretos.",
+   "opcoes": [
+    "Japão",
+    "China",
+    "Coreia do Sul"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Japão. B, China. C, Coreia do Sul.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/ng.png",
+   "pais": "Nigéria",
+   "capital": "Abuja",
+   "curiosidade": "Verde, branca e verde, em faixas verticais.",
+   "opcoes": [
+    "Nigéria",
+    "Gana",
+    "Irlanda"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Nigéria. B, Gana. C, Irlanda.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/mx.png",
+   "pais": "México",
+   "capital": "Cidade do México",
+   "curiosidade": "Verde, branca e vermelha, com uma águia no centro.",
+   "opcoes": [
+    "Itália",
+    "México",
+    "Hungria"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Itália. B, México. C, Hungria.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Bandeiras",
+  "descricao": "Quiz de Bandeiras. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#bandeiras"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_324.png"
+ }
+}

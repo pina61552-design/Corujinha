@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_332",
+ "tipo": "tematico",
+ "titulo": "Aposto que você erra: Quiz de Instrumentos Musicais",
+ "tema": "Instrumentos Musicais",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de instrumentos musicais. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de instrumentos musicais. Prove que estou errado!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Quantas cordas tem um violão tradicional?",
+   "opcoes": [
+    "Quatro",
+    "Seis",
+    "Oito"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantas cordas tem um violão tradicional? A, Quatro. B, Seis. C, Oito.",
+   "pergunta_fala": "Quantas cordas tem um violão tradicional?"
+  },
+  {
+   "pergunta": "Qual instrumento tem teclas brancas e pretas?",
+   "opcoes": [
+    "Violino",
+    "Flauta",
+    "Piano"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual instrumento tem teclas brancas e pretas? A, Violino. B, Flauta. C, Piano.",
+   "pergunta_fala": "Qual instrumento tem teclas brancas e pretas?"
+  },
+  {
+   "pergunta": "Qual instrumento de sopro de metal tem três pistões?",
+   "opcoes": [
+    "Trompete",
+    "Flauta",
+    "Clarinete"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual instrumento de sopro de metal tem três pistões? A, Trompete. B, Flauta. C, Clarinete.",
+   "pergunta_fala": "Qual instrumento de sopro de metal tem três pistões?"
+  },
+  {
+   "pergunta": "Qual instrumento brasileiro tem uma cabaça e um arame esticado?",
+   "opcoes": [
+    "Pandeiro",
+    "Berimbau",
+    "Cuíca"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual instrumento brasileiro tem uma cabaça e um arame esticado? A, Pandeiro. B, Berimbau. C, Cuíca.",
+   "pergunta_fala": "Qual instrumento brasileiro tem uma cabaça e um arame esticado?"
+  },
+  {
+   "pergunta": "Quantas notas tem a escala musical básica?",
+   "opcoes": [
+    "Cinco",
+    "Doze",
+    "Sete"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quantas notas tem a escala musical básica? A, Cinco. B, Doze. C, Sete.",
+   "pergunta_fala": "Quantas notas tem a escala musical básica?"
+  },
+  {
+   "pergunta": "Qual compositor escreveu a Nona Sinfonia?",
+   "opcoes": [
+    "Beethoven",
+    "Mozart",
+    "Bach"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual compositor escreveu a Nona Sinfonia? A, Beethoven. B, Mozart. C, Bach.",
+   "pergunta_fala": "Qual compositor escreveu a Nona Sinfonia?"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Resumindo: hoje de instrumentos musicais você viu respostas que costumam surpreender.",
+ "conclusao_texto": "RESUMINDO",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Instrumentos Musicais",
+  "descricao": "Quiz de Instrumentos Musicais. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#instrumentosmusicais"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_332.png"
+ }
+}

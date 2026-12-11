@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_341",
+ "tipo": "multipla",
+ "titulo": "Pegadinha na 1ª: Quiz de América do Sul",
+ "tema": "América do Sul",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>américa do sul</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de américa do sul engana muita gente. Você cai nela?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior país da América do Sul?",
+   "opcoes": [
+    "Argentina",
+    "Peru",
+    "Brasil"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o maior país da América do Sul? A, Argentina. B, Peru. C, Brasil.",
+   "pergunta_fala": "Qual é o maior país da América do Sul?"
+  },
+  {
+   "pergunta": "Qual país tem Quito como capital?",
+   "opcoes": [
+    "Equador",
+    "Colômbia",
+    "Peru"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual país tem Quito como capital? A, Equador. B, Colômbia. C, Peru.",
+   "pergunta_fala": "Qual país tem Quito como capital?"
+  },
+  {
+   "pergunta": "Qual é a capital do Chile?",
+   "opcoes": [
+    "Valparaíso",
+    "Santiago",
+    "Lima"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Chile? A, Valparaíso. B, Santiago. C, Lima.",
+   "pergunta_fala": "Qual é a capital do Chile?"
+  },
+  {
+   "pergunta": "Qual país tem Montevidéu como capital?",
+   "opcoes": [
+    "Paraguai",
+    "Bolívia",
+    "Uruguai"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual país tem Montevidéu como capital? A, Paraguai. B, Bolívia. C, Uruguai.",
+   "pergunta_fala": "Qual país tem Montevidéu como capital?"
+  },
+  {
+   "pergunta": "Qual é a capital da Colômbia?",
+   "opcoes": [
+    "Bogotá",
+    "Medellín",
+    "Cali"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a capital da Colômbia? A, Bogotá. B, Medellín. C, Cali.",
+   "pergunta_fala": "Qual é a capital da Colômbia?"
+  },
+  {
+   "pergunta": "Qual é a capital do Peru?",
+   "opcoes": [
+    "Cusco",
+    "Lima",
+    "Quito"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Peru? A, Cusco. B, Lima. C, Quito.",
+   "pergunta_fala": "Qual é a capital do Peru?"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de América do Sul #Shorts",
+  "descricao": "Quiz de América do Sul. Será que você acerta tudo? Novo quiz todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_341.png"
+ }
+}

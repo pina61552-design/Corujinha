@@ -1,0 +1,158 @@
+{
+ "video_id": "quiz_325",
+ "tipo": "emojis",
+ "titulo": "Será que erra?: Quiz de Filmes de Animação",
+ "tema": "Filmes de Animação",
+ "modelo": 8,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>filmes de animação</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em filmes de animação. Vamos ver se você é mesmo?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "categoria": "Filmes",
+   "emojis": [
+    "🦁",
+    "👑",
+    "🌍"
+   ],
+   "resposta": "O Rei Leão",
+   "opcoes": [
+    "O Rei Leão",
+    "Madagascar",
+    "Tarzan"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Categoria Filmes. Leão, coroa, savana. A, O Rei Leão. B, Madagascar. C, Tarzan.",
+   "pergunta_fala": "Categoria Filmes. Leão, coroa, savana."
+  },
+  {
+   "categoria": "Filmes",
+   "emojis": [
+    "🤠",
+    "🚀",
+    "🧸"
+   ],
+   "resposta": "Toy Story",
+   "opcoes": [
+    "Carros",
+    "Toy Story",
+    "Up"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Categoria Filmes. Cowboy, foguete, brinquedo. A, Carros. B, Toy Story. C, Up.",
+   "pergunta_fala": "Categoria Filmes. Cowboy, foguete, brinquedo."
+  },
+  {
+   "categoria": "Filmes",
+   "emojis": [
+    "🐀",
+    "👨‍🍳",
+    "🇫🇷"
+   ],
+   "resposta": "Ratatouille",
+   "opcoes": [
+    "Procurando Nemo",
+    "Shrek",
+    "Ratatouille"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Categoria Filmes. Rato, cozinheiro, França. A, Procurando Nemo. B, Shrek. C, Ratatouille.",
+   "pergunta_fala": "Categoria Filmes. Rato, cozinheiro, França."
+  },
+  {
+   "categoria": "Filmes",
+   "emojis": [
+    "🚗",
+    "⚡",
+    "🏁"
+   ],
+   "resposta": "Carros",
+   "opcoes": [
+    "Carros",
+    "Toy Story",
+    "Ratatouille"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Categoria Filmes. Carro, raio, corrida. A, Carros. B, Toy Story. C, Ratatouille.",
+   "pergunta_fala": "Categoria Filmes. Carro, raio, corrida."
+  },
+  {
+   "categoria": "Filmes",
+   "emojis": [
+    "❄️",
+    "👸",
+    "⛄"
+   ],
+   "resposta": "Frozen",
+   "opcoes": [
+    "Moana",
+    "Frozen",
+    "Valente"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Categoria Filmes. Neve, princesa, boneco de neve. A, Moana. B, Frozen. C, Valente.",
+   "pergunta_fala": "Categoria Filmes. Neve, princesa, boneco de neve."
+  },
+  {
+   "categoria": "Filmes",
+   "emojis": [
+    "🧜‍♀️",
+    "🐠",
+    "🌊"
+   ],
+   "resposta": "A Pequena Sereia",
+   "opcoes": [
+    "Moana",
+    "Frozen",
+    "A Pequena Sereia"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Categoria Filmes. Sereia, peixe, mar. A, Moana. B, Frozen. C, A Pequena Sereia.",
+   "pergunta_fala": "Categoria Filmes. Sereia, peixe, mar."
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em filmes de animação, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Filmes de Animação",
+  "descricao": "Quiz de Filmes de Animação. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#filmesdeanimação"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_325.png"
+ }
+}

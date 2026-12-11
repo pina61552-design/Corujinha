@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_303",
+ "tipo": "tematico",
+ "titulo": "Pegadinha na 1ª: Quiz de Natureza",
+ "tema": "Natureza",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>natureza</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de natureza engana muita gente. Você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior animal terrestre?",
+   "opcoes": [
+    "Girafa",
+    "Elefante-africano",
+    "Rinoceronte"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o maior animal terrestre? A, Girafa. B, Elefante-africano. C, Rinoceronte.",
+   "pergunta_fala": "Qual é o maior animal terrestre?"
+  },
+  {
+   "pergunta": "Qual árvore é a mais alta do mundo?",
+   "opcoes": [
+    "Eucalipto",
+    "Baobá",
+    "Sequoia"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual árvore é a mais alta do mundo? A, Eucalipto. B, Baobá. C, Sequoia.",
+   "pergunta_fala": "Qual árvore é a mais alta do mundo?"
+  },
+  {
+   "pergunta": "Qual é a maior ilha do mundo?",
+   "opcoes": [
+    "Groenlândia",
+    "Madagascar",
+    "Bornéu"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a maior ilha do mundo? A, Groenlândia. B, Madagascar. C, Bornéu.",
+   "pergunta_fala": "Qual é a maior ilha do mundo?"
+  },
+  {
+   "pergunta": "Quantos oceanos existem no modelo mais usado?",
+   "opcoes": [
+    "Quatro",
+    "Cinco",
+    "Sete"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos oceanos existem no modelo mais usado? A, Quatro. B, Cinco. C, Sete.",
+   "pergunta_fala": "Quantos oceanos existem no modelo mais usado?"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de natureza: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Natureza",
+  "descricao": "Quiz de Natureza. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#natureza"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_303.png"
+ }
+}

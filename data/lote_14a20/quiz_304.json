@@ -1,0 +1,109 @@
+{
+ "video_id": "quiz_304",
+ "tipo": "bandeiras",
+ "titulo": "5 segundos. sem erros.: Quiz de Bandeiras",
+ "tema": "Bandeiras",
+ "modelo": 7,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "imagem": "assets/bandeiras/jp.png",
+   "pais": "Japão",
+   "capital": "Tóquio",
+   "curiosidade": "Um círculo vermelho no centro de um fundo branco.",
+   "opcoes": [
+    "Bangladesh",
+    "Dinamarca",
+    "Japão"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Bangladesh. B, Dinamarca. C, Japão.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/ar.png",
+   "pais": "Argentina",
+   "capital": "Buenos Aires",
+   "curiosidade": "Três faixas horizontais, com um sol no centro.",
+   "opcoes": [
+    "Argentina",
+    "Uruguai",
+    "Honduras"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Argentina. B, Uruguai. C, Honduras.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/ch.png",
+   "pais": "Suíça",
+   "capital": "Berna",
+   "curiosidade": "É uma das poucas bandeiras quadradas do mundo.",
+   "opcoes": [
+    "Dinamarca",
+    "Suíça",
+    "Áustria"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Dinamarca. B, Suíça. C, Áustria.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  },
+  {
+   "imagem": "assets/bandeiras/ao.png",
+   "pais": "Angola",
+   "capital": "Luanda",
+   "curiosidade": "Tem uma engrenagem e um facão no centro.",
+   "opcoes": [
+    "Moçambique",
+    "Zimbábue",
+    "Angola"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "De que país é esta bandeira? A, Moçambique. B, Zimbábue. C, Angola.",
+   "pergunta_fala": "De que país é esta bandeira?"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em bandeiras.",
+ "conclusao_texto": "ESPECIALISTA EM BANDEIRAS",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Bandeiras",
+  "descricao": "Quiz de Bandeiras. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#bandeiras"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_304.png"
+ }
+}

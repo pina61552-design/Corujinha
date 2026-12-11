@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_315",
+ "tipo": "tematico",
+ "titulo": "Será que erra?: Quiz de Artes",
+ "tema": "Artes",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>artes</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em artes. Vamos ver se você é mesmo?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Quem pintou A Noite Estrelada?",
+   "opcoes": [
+    "Monet",
+    "Van Gogh",
+    "Picasso"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem pintou A Noite Estrelada? A, Monet. B, Van Gogh. C, Picasso.",
+   "pergunta_fala": "Quem pintou A Noite Estrelada?"
+  },
+  {
+   "pergunta": "Quem esculpiu a estátua de David, famosa em Florença?",
+   "opcoes": [
+    "Rodin",
+    "Bernini",
+    "Michelangelo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem esculpiu a estátua de David, famosa em Florença? A, Rodin. B, Bernini. C, Michelangelo.",
+   "pergunta_fala": "Quem esculpiu a estátua de David, famosa em Florença?"
+  },
+  {
+   "pergunta": "Em qual museu fica a Mona Lisa?",
+   "opcoes": [
+    "Louvre",
+    "Prado",
+    "Uffizi"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Em qual museu fica a Mona Lisa? A, Louvre. B, Prado. C, Uffizi.",
+   "pergunta_fala": "Em qual museu fica a Mona Lisa?"
+  },
+  {
+   "pergunta": "Quem pintou Guernica?",
+   "opcoes": [
+    "Dalí",
+    "Picasso",
+    "Miró"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem pintou Guernica? A, Dalí. B, Picasso. C, Miró.",
+   "pergunta_fala": "Quem pintou Guernica?"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "No próximo quiz tem um tema novo que vai surpreender você.",
+ "conclusao_texto": "EM BREVE: NOVO QUIZ",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Artes",
+  "descricao": "Quiz de Artes. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#artes"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_315.png"
+ }
+}

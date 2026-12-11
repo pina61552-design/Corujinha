@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_328",
+ "tipo": "multipla",
+ "titulo": "Pegadinha na 1ª: Quiz de Mitologia Nórdica",
+ "tema": "Mitologia Nórdica",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>mitologia nórdica</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de mitologia nórdica engana muita gente. Você cai nela?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Qual deus nórdico é dono de um martelo poderoso?",
+   "opcoes": [
+    "Thor",
+    "Odin",
+    "Loki"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual deus nórdico é dono de um martelo poderoso? A, Thor. B, Odin. C, Loki.",
+   "pergunta_fala": "Qual deus nórdico é dono de um martelo poderoso?"
+  },
+  {
+   "pergunta": "Quem é o deus nórdico chefe de todos os deuses?",
+   "opcoes": [
+    "Thor",
+    "Odin",
+    "Baldur"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem é o deus nórdico chefe de todos os deuses? A, Thor. B, Odin. C, Baldur.",
+   "pergunta_fala": "Quem é o deus nórdico chefe de todos os deuses?"
+  },
+  {
+   "pergunta": "Qual deus é conhecido pelos truques e travessuras?",
+   "opcoes": [
+    "Tyr",
+    "Freyr",
+    "Loki"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual deus é conhecido pelos truques e travessuras? A, Tyr. B, Freyr. C, Loki.",
+   "pergunta_fala": "Qual deus é conhecido pelos truques e travessuras?"
+  },
+  {
+   "pergunta": "Como se chama o salão dos guerreiros mortos em batalha?",
+   "opcoes": [
+    "Valhala",
+    "Asgard",
+    "Midgard"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Como se chama o salão dos guerreiros mortos em batalha? A, Valhala. B, Asgard. C, Midgard.",
+   "pergunta_fala": "Como se chama o salão dos guerreiros mortos em batalha?"
+  },
+  {
+   "pergunta": "Quais animais eram os mensageiros de Odin?",
+   "opcoes": [
+    "Lobos",
+    "Corvos",
+    "Águias"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quais animais eram os mensageiros de Odin? A, Lobos. B, Corvos. C, Águias.",
+   "pergunta_fala": "Quais animais eram os mensageiros de Odin?"
+  },
+  {
+   "pergunta": "Qual povo antigo acreditava nesses deuses?",
+   "opcoes": [
+    "Romanos",
+    "Egípcios",
+    "Vikings"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual povo antigo acreditava nesses deuses? A, Romanos. B, Egípcios. C, Vikings.",
+   "pergunta_fala": "Qual povo antigo acreditava nesses deuses?"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Até as corujas erram, só que elas fazem isso de noite.",
+ "conclusao_texto": "ATÉ AS CORUJAS ERRAM",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Mitologia Nórdica",
+  "descricao": "Quiz de Mitologia Nórdica. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#mitologianórdica"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_328.png"
+ }
+}

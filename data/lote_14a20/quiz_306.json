@@ -1,0 +1,109 @@
+{
+ "video_id": "quiz_306",
+ "tipo": "quem-sou-eu",
+ "titulo": "Você acerta tudo?: Quiz de Frutas",
+ "tema": "Frutas",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as quatro perguntas de <b>frutas</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as quatro perguntas de frutas. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou amarela, curva e rica em potássio."
+   ],
+   "resposta": "Banana",
+   "opcoes": [
+    "Manga",
+    "Banana",
+    "Mamão"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou amarela, curva e rica em potássio. A, Manga. B, Banana. C, Mamão.",
+   "pergunta_fala": "Quem sou eu? Sou amarela, curva e rica em potássio."
+  },
+  {
+   "pistas": [
+    "Sou vermelha e tenho as sementes por fora."
+   ],
+   "resposta": "Morango",
+   "opcoes": [
+    "Cereja",
+    "Framboesa",
+    "Morango"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou vermelha e tenho as sementes por fora. A, Cereja. B, Framboesa. C, Morango.",
+   "pergunta_fala": "Quem sou eu? Sou vermelha e tenho as sementes por fora."
+  },
+  {
+   "pistas": [
+    "Sou verde, cítrica e levo açúcar na caipirinha."
+   ],
+   "resposta": "Limão",
+   "opcoes": [
+    "Limão",
+    "Laranja",
+    "Tangerina"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou verde, cítrica e levo açúcar na caipirinha. A, Limão. B, Laranja. C, Tangerina.",
+   "pergunta_fala": "Quem sou eu? Sou verde, cítrica e levo açúcar na caipirinha."
+  },
+  {
+   "pistas": [
+    "Sou roxa, pequena e famosa em tigelas geladas."
+   ],
+   "resposta": "Açaí",
+   "opcoes": [
+    "Jabuticaba",
+    "Açaí",
+    "Uva"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou roxa, pequena e famosa em tigelas geladas. A, Jabuticaba. B, Açaí. C, Uva.",
+   "pergunta_fala": "Quem sou eu? Sou roxa, pequena e famosa em tigelas geladas."
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em frutas, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Frutas",
+  "descricao": "Quiz de Frutas. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#frutas"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_306.png"
+ }
+}

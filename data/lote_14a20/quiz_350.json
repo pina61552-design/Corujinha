@@ -1,0 +1,140 @@
+{
+ "video_id": "quiz_350",
+ "tipo": "quem-sou-eu",
+ "titulo": "Aposto que você erra: Quiz de Cidades do Mundo",
+ "tema": "Cidades do Mundo",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de cidades do mundo. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de cidades do mundo. Prove que estou errado!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou a cidade das famosas torres Petronas."
+   ],
+   "resposta": "Kuala Lumpur",
+   "opcoes": [
+    "Bangkok",
+    "Singapura",
+    "Kuala Lumpur"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a cidade das famosas torres Petronas. A, Bangkok. B, Singapura. C, Kuala Lumpur.",
+   "pergunta_fala": "Quem sou eu? Sou a cidade das famosas torres Petronas."
+  },
+  {
+   "pistas": [
+    "Sou a cidade do Cristo Redentor."
+   ],
+   "resposta": "Rio de Janeiro",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Salvador",
+    "São Paulo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a cidade do Cristo Redentor. A, Rio de Janeiro. B, Salvador. C, São Paulo.",
+   "pergunta_fala": "Quem sou eu? Sou a cidade do Cristo Redentor."
+  },
+  {
+   "pistas": [
+    "Sou a cidade do relógio Big Ben."
+   ],
+   "resposta": "Londres",
+   "opcoes": [
+    "Dublin",
+    "Londres",
+    "Edimburgo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a cidade do relógio Big Ben. A, Dublin. B, Londres. C, Edimburgo.",
+   "pergunta_fala": "Quem sou eu? Sou a cidade do relógio Big Ben."
+  },
+  {
+   "pistas": [
+    "Sou a capital do Japão."
+   ],
+   "resposta": "Tóquio",
+   "opcoes": [
+    "Quioto",
+    "Osaka",
+    "Tóquio"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a capital do Japão. A, Quioto. B, Osaka. C, Tóquio.",
+   "pergunta_fala": "Quem sou eu? Sou a capital do Japão."
+  },
+  {
+   "pistas": [
+    "Sou conhecida como a Cidade Luz."
+   ],
+   "resposta": "Paris",
+   "opcoes": [
+    "Paris",
+    "Roma",
+    "Viena"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou conhecida como a Cidade Luz. A, Paris. B, Roma. C, Viena.",
+   "pergunta_fala": "Quem sou eu? Sou conhecida como a Cidade Luz."
+  },
+  {
+   "pistas": [
+    "Sou a cidade do prédio mais alto do mundo, o Burj Khalifa."
+   ],
+   "resposta": "Dubai",
+   "opcoes": [
+    "Doha",
+    "Dubai",
+    "Abu Dhabi"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a cidade do prédio mais alto do mundo, o Burj Khalifa. A, Doha. B, Dubai. C, Abu Dhabi.",
+   "pergunta_fala": "Quem sou eu? Sou a cidade do prédio mais alto do mundo, o Burj Khalifa."
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Cidades do Mundo #Shorts",
+  "descricao": "Quiz de Cidades do Mundo. Será que você acerta tudo? Novo quiz todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_350.png"
+ }
+}

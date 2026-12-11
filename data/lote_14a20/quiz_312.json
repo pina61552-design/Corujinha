@@ -1,0 +1,109 @@
+{
+ "video_id": "quiz_312",
+ "tipo": "quem-sou-eu",
+ "titulo": "Aposto que você erra: Quiz de Países",
+ "tema": "Países",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de países. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de países. Prove que estou errado!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou o maior país do mundo em área."
+   ],
+   "resposta": "Rússia",
+   "opcoes": [
+    "Canadá",
+    "Rússia",
+    "China"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o maior país do mundo em área. A, Canadá. B, Rússia. C, China.",
+   "pergunta_fala": "Quem sou eu? Sou o maior país do mundo em área."
+  },
+  {
+   "pistas": [
+    "Sou o país dos cangurus e da Ópera de Sydney."
+   ],
+   "resposta": "Austrália",
+   "opcoes": [
+    "Nova Zelândia",
+    "Indonésia",
+    "Austrália"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o país dos cangurus e da Ópera de Sydney. A, Nova Zelândia. B, Indonésia. C, Austrália.",
+   "pergunta_fala": "Quem sou eu? Sou o país dos cangurus e da Ópera de Sydney."
+  },
+  {
+   "pistas": [
+    "Sou o país onde fica Machu Picchu."
+   ],
+   "resposta": "Peru",
+   "opcoes": [
+    "Peru",
+    "Bolívia",
+    "Chile"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o país onde fica Machu Picchu. A, Peru. B, Bolívia. C, Chile.",
+   "pergunta_fala": "Quem sou eu? Sou o país onde fica Machu Picchu."
+  },
+  {
+   "pistas": [
+    "Sou o país das pirâmides de Gizé."
+   ],
+   "resposta": "Egito",
+   "opcoes": [
+    "Sudão",
+    "Egito",
+    "Líbia"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o país das pirâmides de Gizé. A, Sudão. B, Egito. C, Líbia.",
+   "pergunta_fala": "Quem sou eu? Sou o país das pirâmides de Gizé."
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "O próximo quiz vai ser ainda mais difícil. Prepare-se!",
+ "conclusao_texto": "O PRÓXIMO É MAIS DIFÍCIL",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Países",
+  "descricao": "Quiz de Países. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#países"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_312.png"
+ }
+}

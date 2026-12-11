@@ -1,0 +1,117 @@
+{
+ "video_id": "quiz_313",
+ "tipo": "emojis",
+ "titulo": "Pegadinha na 1ª: Quiz de Esportes",
+ "tema": "Esportes",
+ "modelo": 8,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>esportes</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de esportes engana muita gente. Você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "categoria": "Esportes",
+   "emojis": [
+    "🥊",
+    "🔔"
+   ],
+   "resposta": "Boxe",
+   "opcoes": [
+    "Judô",
+    "Esgrima",
+    "Boxe"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Categoria Esportes. Luva, sino. A, Judô. B, Esgrima. C, Boxe.",
+   "pergunta_fala": "Categoria Esportes. Luva, sino."
+  },
+  {
+   "categoria": "Esportes",
+   "emojis": [
+    "⛳",
+    "🏌️"
+   ],
+   "resposta": "Golfe",
+   "opcoes": [
+    "Golfe",
+    "Críquete",
+    "Hóquei"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Categoria Esportes. Bandeira, taco. A, Golfe. B, Críquete. C, Hóquei.",
+   "pergunta_fala": "Categoria Esportes. Bandeira, taco."
+  },
+  {
+   "categoria": "Esportes",
+   "emojis": [
+    "🏄",
+    "🌊"
+   ],
+   "resposta": "Surfe",
+   "opcoes": [
+    "Vela",
+    "Surfe",
+    "Remo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Categoria Esportes. Prancha, onda. A, Vela. B, Surfe. C, Remo.",
+   "pergunta_fala": "Categoria Esportes. Prancha, onda."
+  },
+  {
+   "categoria": "Esportes",
+   "emojis": [
+    "🏹",
+    "🎯"
+   ],
+   "resposta": "Tiro com arco",
+   "opcoes": [
+    "Dardos",
+    "Boliche",
+    "Tiro com arco"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Categoria Esportes. Arco, alvo. A, Dardos. B, Boliche. C, Tiro com arco.",
+   "pergunta_fala": "Categoria Esportes. Arco, alvo."
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Resumindo: hoje de esportes você viu respostas que costumam surpreender.",
+ "conclusao_texto": "RESUMINDO",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Esportes",
+  "descricao": "Quiz de Esportes. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#esportes"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_313.png"
+ }
+}

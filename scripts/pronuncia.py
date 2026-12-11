@@ -24,7 +24,7 @@ def _num(m):
     try:
         if re.fullmatch(r'\d+%', s): return num2words(int(s[:-1]), lang='pt_BR') + ' por cento'
         n = int(s.replace('.', ''))
-        if 1100 <= n <= 2100 and '.' not in s: return num2words(n, lang='pt_BR', to='year')
+        if 1100 <= n <= 2100 and '.' not in s: return num2words(n, lang='pt_BR', to='year').replace(',', '')
         return num2words(n, lang='pt_BR')
     except Exception: return s
 def preparar(txt):

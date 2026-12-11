@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_349",
+ "tipo": "tematico",
+ "titulo": "Você acerta tudo?: Quiz de Planeta Terra",
+ "tema": "Planeta Terra",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>planeta terra</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de planeta terra. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior deserto quente do mundo?",
+   "opcoes": [
+    "Gobi",
+    "Saara",
+    "Atacama"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o maior deserto quente do mundo? A, Gobi. B, Saara. C, Atacama.",
+   "pergunta_fala": "Qual é o maior deserto quente do mundo?"
+  },
+  {
+   "pergunta": "Qual é a montanha mais alta do mundo?",
+   "opcoes": [
+    "K dois",
+    "Kilimanjaro",
+    "Everest"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a montanha mais alta do mundo? A, K dois. B, Kilimanjaro. C, Everest.",
+   "pergunta_fala": "Qual é a montanha mais alta do mundo?"
+  },
+  {
+   "pergunta": "Qual é o menor oceano do planeta?",
+   "opcoes": [
+    "Ártico",
+    "Índico",
+    "Atlântico"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o menor oceano do planeta? A, Ártico. B, Índico. C, Atlântico.",
+   "pergunta_fala": "Qual é o menor oceano do planeta?"
+  },
+  {
+   "pergunta": "Qual é o continente mais frio da Terra?",
+   "opcoes": [
+    "Ásia",
+    "Antártida",
+    "Europa"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o continente mais frio da Terra? A, Ásia. B, Antártida. C, Europa.",
+   "pergunta_fala": "Qual é o continente mais frio da Terra?"
+  },
+  {
+   "pergunta": "Qual linha imaginária divide a Terra em hemisfério norte e sul?",
+   "opcoes": [
+    "Meridiano de Greenwich",
+    "Trópico de Câncer",
+    "Equador"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual linha imaginária divide a Terra em hemisfério norte e sul? A, Meridiano de Greenwich. B, Trópico de Câncer. C, Equador.",
+   "pergunta_fala": "Qual linha imaginária divide a Terra em hemisfério norte e sul?"
+  },
+  {
+   "pergunta": "Qual é o vulcão ativo mais alto da Europa?",
+   "opcoes": [
+    "Etna",
+    "Vesúvio",
+    "Estrômboli"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o vulcão ativo mais alto da Europa? A, Etna. B, Vesúvio. C, Estrômboli.",
+   "pergunta_fala": "Qual é o vulcão ativo mais alto da Europa?"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Planeta Terra #Shorts",
+  "descricao": "Quiz de Planeta Terra. Será que você acerta tudo? Novo quiz todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_349.png"
+ }
+}

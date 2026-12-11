@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_351",
+ "tipo": "multipla",
+ "titulo": "Pegadinha na 1ª: Quiz de Alimentação e Saúde",
+ "tema": "Alimentação e Saúde",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>alimentação e saúde</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de alimentação e saúde engana muita gente. Você cai nela?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Qual vitamina é abundante nas frutas cítricas?",
+   "opcoes": [
+    "Vitamina C",
+    "Vitamina D",
+    "Vitamina B doze"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual vitamina é abundante nas frutas cítricas? A, Vitamina C. B, Vitamina D. C, Vitamina B doze.",
+   "pergunta_fala": "Qual vitamina é abundante nas frutas cítricas?"
+  },
+  {
+   "pergunta": "Qual mineral ajuda a fortalecer os ossos?",
+   "opcoes": [
+    "Ferro",
+    "Cálcio",
+    "Sódio"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual mineral ajuda a fortalecer os ossos? A, Ferro. B, Cálcio. C, Sódio.",
+   "pergunta_fala": "Qual mineral ajuda a fortalecer os ossos?"
+  },
+  {
+   "pergunta": "Qual nutriente é a principal fonte de energia do corpo?",
+   "opcoes": [
+    "Proteínas",
+    "Vitaminas",
+    "Carboidratos"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual nutriente é a principal fonte de energia do corpo? A, Proteínas. B, Vitaminas. C, Carboidratos.",
+   "pergunta_fala": "Qual nutriente é a principal fonte de energia do corpo?"
+  },
+  {
+   "pergunta": "Quantos litros de água se recomenda beber por dia, aproximadamente?",
+   "opcoes": [
+    "Dois litros",
+    "Meio litro",
+    "Cinco litros"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantos litros de água se recomenda beber por dia, aproximadamente? A, Dois litros. B, Meio litro. C, Cinco litros.",
+   "pergunta_fala": "Quantos litros de água se recomenda beber por dia, aproximadamente?"
+  },
+  {
+   "pergunta": "Qual órgão filtra o sangue e produz a urina?",
+   "opcoes": [
+    "Fígado",
+    "Rim",
+    "Pulmão"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual órgão filtra o sangue e produz a urina? A, Fígado. B, Rim. C, Pulmão.",
+   "pergunta_fala": "Qual órgão filtra o sangue e produz a urina?"
+  },
+  {
+   "pergunta": "Qual vitamina ajuda a manter a visão saudável?",
+   "opcoes": [
+    "Vitamina K",
+    "Vitamina E",
+    "Vitamina A"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual vitamina ajuda a manter a visão saudável? A, Vitamina K. B, Vitamina E. C, Vitamina A.",
+   "pergunta_fala": "Qual vitamina ajuda a manter a visão saudável?"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Alimentação e Saúde #Shorts",
+  "descricao": "Quiz de Alimentação e Saúde. Será que você acerta tudo? Novo quiz todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_351.png"
+ }
+}

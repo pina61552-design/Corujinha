@@ -1,0 +1,105 @@
+{
+ "video_id": "quiz_310",
+ "tipo": "niveis",
+ "titulo": "Será que erra?: Quiz de Geografia do Brasil",
+ "tema": "Geografia do Brasil",
+ "modelo": 3,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>geografia do brasil</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em geografia do brasil. Vamos ver se você é mesmo?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Brasília"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível um. Qual é a capital do Brasil? A, Rio de Janeiro. B, São Paulo. C, Brasília.",
+   "pergunta_fala": "Nível um. Qual é a capital do Brasil?",
+   "nivel": 1,
+   "nome_nivel": "Fácil"
+  },
+  {
+   "pergunta": "Qual rio é conhecido como Velho Chico?",
+   "opcoes": [
+    "São Francisco",
+    "Tocantins",
+    "Paraná"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível dois. Qual rio é conhecido como Velho Chico? A, São Francisco. B, Tocantins. C, Paraná.",
+   "pergunta_fala": "Nível dois. Qual rio é conhecido como Velho Chico?",
+   "nivel": 2,
+   "nome_nivel": "Médio"
+  },
+  {
+   "pergunta": "Qual estado tem Cuiabá como capital?",
+   "opcoes": [
+    "Goiás",
+    "Mato Grosso",
+    "Mato Grosso do Sul"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível três. Qual estado tem Cuiabá como capital? A, Goiás. B, Mato Grosso. C, Mato Grosso do Sul.",
+   "pergunta_fala": "Nível três. Qual estado tem Cuiabá como capital?",
+   "nivel": 3,
+   "nome_nivel": "Difícil"
+  },
+  {
+   "pergunta": "Qual é o menor estado do Brasil em área?",
+   "opcoes": [
+    "Alagoas",
+    "Rio de Janeiro",
+    "Sergipe"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível quatro. Qual é o menor estado do Brasil em área? A, Alagoas. B, Rio de Janeiro. C, Sergipe.",
+   "pergunta_fala": "Nível quatro. Qual é o menor estado do Brasil em área?",
+   "nivel": 4,
+   "nome_nivel": "Impossível"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Curiosidade final: quem acerta isso já sabe mais do que muita gente em geografia do brasil.",
+ "conclusao_texto": "CURIOSIDADE FINAL",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Geografia do Brasil",
+  "descricao": "Quiz de Geografia do Brasil. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#geografiadobrasil"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_310.png"
+ }
+}

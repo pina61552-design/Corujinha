@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_308",
+ "tipo": "multipla",
+ "titulo": "Pegadinha na 1ª: Quiz de Ciência Geral",
+ "tema": "Ciência Geral",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>ciência geral</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de ciência geral engana muita gente. Você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Qual cientista descobriu a penicilina?",
+   "opcoes": [
+    "Fleming",
+    "Pasteur",
+    "Koch"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual cientista descobriu a penicilina? A, Fleming. B, Pasteur. C, Koch.",
+   "pergunta_fala": "Qual cientista descobriu a penicilina?"
+  },
+  {
+   "pergunta": "Quem criou a teoria da relatividade?",
+   "opcoes": [
+    "Newton",
+    "Einstein",
+    "Bohr"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem criou a teoria da relatividade? A, Newton. B, Einstein. C, Bohr.",
+   "pergunta_fala": "Quem criou a teoria da relatividade?"
+  },
+  {
+   "pergunta": "Qual é o elemento químico chamado ferro?",
+   "opcoes": [
+    "Flúor",
+    "Fósforo",
+    "Ferro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o elemento químico chamado ferro? A, Flúor. B, Fósforo. C, Ferro.",
+   "pergunta_fala": "Qual é o elemento químico chamado ferro?"
+  },
+  {
+   "pergunta": "Qual é a camada mais externa da Terra?",
+   "opcoes": [
+    "Crosta",
+    "Manto",
+    "Núcleo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a camada mais externa da Terra? A, Crosta. B, Manto. C, Núcleo.",
+   "pergunta_fala": "Qual é a camada mais externa da Terra?"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "Volte amanhã: o Corujinha já preparou outro desafio.",
+ "conclusao_texto": "AMANHÃ, OUTRO DESAFIO",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Ciência Geral",
+  "descricao": "Quiz de Ciência Geral. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#ciênciageral"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_308.png"
+ }
+}

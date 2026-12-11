@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_314",
+ "tipo": "multipla",
+ "titulo": "5 segundos. sem erros.: Quiz de Grandes Invenções",
+ "tema": "Grandes Invenções",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Quem patenteou o telefone?",
+   "opcoes": [
+    "Graham Bell",
+    "Edison",
+    "Marconi"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem patenteou o telefone? A, Graham Bell. B, Edison. C, Marconi.",
+   "pergunta_fala": "Quem patenteou o telefone?"
+  },
+  {
+   "pergunta": "Qual invento de Santos Dumont é o mais famoso?",
+   "opcoes": [
+    "Zepelim",
+    "14-Bis",
+    "Helicóptero"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual invento de Santos Dumont é o mais famoso? A, Zepelim. B, 14-Bis. C, Helicóptero.",
+   "pergunta_fala": "Qual invento de Santos Dumont é o mais famoso?"
+  },
+  {
+   "pergunta": "Qual invento de Gutenberg imprimiu livros em massa na Europa?",
+   "opcoes": [
+    "Bússola",
+    "Relógio",
+    "Prensa"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual invento de Gutenberg imprimiu livros em massa na Europa? A, Bússola. B, Relógio. C, Prensa.",
+   "pergunta_fala": "Qual invento de Gutenberg imprimiu livros em massa na Europa?"
+  },
+  {
+   "pergunta": "Qual invento chinês serve para indicar o norte?",
+   "opcoes": [
+    "Bússola",
+    "Astrolábio",
+    "Sextante"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual invento chinês serve para indicar o norte? A, Bússola. B, Astrolábio. C, Sextante.",
+   "pergunta_fala": "Qual invento chinês serve para indicar o norte?"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "Será que você acertaria tudo sem pensar duas vezes?",
+ "conclusao_texto": "SERÁ QUE SIM?",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Grandes Invenções",
+  "descricao": "Quiz de Grandes Invenções. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#grandesinvenções"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_314.png"
+ }
+}

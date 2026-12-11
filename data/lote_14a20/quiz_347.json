@@ -1,0 +1,117 @@
+{
+ "video_id": "quiz_347",
+ "tipo": "relampago",
+ "titulo": "5 segundos. sem erros.: Quiz de Língua Portuguesa",
+ "tema": "Língua Portuguesa",
+ "modelo": 14,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "rapida-120bpm",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "voz_velocidade": 1.2,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o plural de cidadão?",
+   "opcoes": [
+    "Cidadãos",
+    "Cidadões"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o plural de cidadão? A, Cidadãos, ou B, Cidadões?",
+   "pergunta_fala": "Qual é o plural de cidadão?"
+  },
+  {
+   "pergunta": "Qual palavra está escrita corretamente?",
+   "opcoes": [
+    "Esceção",
+    "Exceção"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual palavra está escrita corretamente? A, Esceção, ou B, Exceção?",
+   "pergunta_fala": "Qual palavra está escrita corretamente?"
+  },
+  {
+   "pergunta": "Qual é o antônimo de generoso?",
+   "opcoes": [
+    "Mesquinho",
+    "Gentil"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o antônimo de generoso? A, Mesquinho, ou B, Gentil?",
+   "pergunta_fala": "Qual é o antônimo de generoso?"
+  },
+  {
+   "pergunta": "Qual é o feminino de ator?",
+   "opcoes": [
+    "Atora",
+    "Atriz"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o feminino de ator? A, Atora, ou B, Atriz?",
+   "pergunta_fala": "Qual é o feminino de ator?"
+  },
+  {
+   "pergunta": "Qual é o plural de pão?",
+   "opcoes": [
+    "Pães",
+    "Pãos"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o plural de pão? A, Pães, ou B, Pãos?",
+   "pergunta_fala": "Qual é o plural de pão?"
+  },
+  {
+   "pergunta": "Qual frase está correta?",
+   "opcoes": [
+    "Fazem dois anos",
+    "Faz dois anos"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual frase está correta? A, Fazem dois anos, ou B, Faz dois anos?",
+   "pergunta_fala": "Qual frase está correta?"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Língua Portuguesa #Shorts",
+  "descricao": "Quiz de Língua Portuguesa. Será que você acerta tudo? Novo quiz todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_347.png"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_309",
+ "tipo": "tematico",
+ "titulo": "5 segundos. sem erros.: Quiz de Esportes e Olimpíadas",
+ "tema": "Esportes e Olimpíadas",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Em que país nasceram os Jogos Olímpicos antigos?",
+   "opcoes": [
+    "Itália",
+    "Grécia",
+    "Egito"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em que país nasceram os Jogos Olímpicos antigos? A, Itália. B, Grécia. C, Egito.",
+   "pergunta_fala": "Em que país nasceram os Jogos Olímpicos antigos?"
+  },
+  {
+   "pergunta": "Qual esporte é jogado em Wimbledon?",
+   "opcoes": [
+    "Squash",
+    "Badminton",
+    "Tênis"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual esporte é jogado em Wimbledon? A, Squash. B, Badminton. C, Tênis.",
+   "pergunta_fala": "Qual esporte é jogado em Wimbledon?"
+  },
+  {
+   "pergunta": "Quantos jogadores um time de futebol tem em campo?",
+   "opcoes": [
+    "Onze",
+    "Dez",
+    "Doze"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantos jogadores um time de futebol tem em campo? A, Onze. B, Dez. C, Doze.",
+   "pergunta_fala": "Quantos jogadores um time de futebol tem em campo?"
+  },
+  {
+   "pergunta": "Qual cidade sediou as Olimpíadas de 2016?",
+   "opcoes": [
+    "Londres",
+    "Rio de Janeiro",
+    "Tóquio"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual cidade sediou as Olimpíadas de 2016? A, Londres. B, Rio de Janeiro. C, Tóquio.",
+   "pergunta_fala": "Qual cidade sediou as Olimpíadas de 2016?"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Até as corujas erram, só que elas fazem isso de noite.",
+ "conclusao_texto": "ATÉ AS CORUJAS ERRAM",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Esportes e Olimpíadas",
+  "descricao": "Quiz de Esportes e Olimpíadas. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#esporteseolimpíadas"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_309.png"
+ }
+}
