@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_363",
+ "tipo": "multipla",
+ "titulo": "Quiz de Brasil: 15 perguntas, quantas você acerta?",
+ "tema": "Brasil",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 420,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "misterio",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Desafio de <b>Brasil</b>: quinze perguntas e dez segundos para pensar em cada uma.",
+ "gancho_fala": "Desafio de Brasil: quinze perguntas e dez segundos para pensar em cada uma.",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_363.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Brasil: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de Brasil com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#Brasil",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Brasília",
+    "Salvador"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é a capital do Brasil? A, Rio de Janeiro. B, São Paulo. C, Brasília. D, Salvador.",
+   "pergunta_fala": "Qual é a capital do Brasil?",
+   "explicacao": "Brasília foi inaugurada em mil novecentos e sessenta."
+  },
+  {
+   "pergunta": "Qual é o rio de maior volume de água do Brasil?",
+   "opcoes": [
+    "São Francisco",
+    "Paraná",
+    "Tocantins",
+    "Amazonas"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o rio de maior volume de água do Brasil? A, São Francisco. B, Paraná. C, Tocantins. D, Amazonas.",
+   "pergunta_fala": "Qual é o rio de maior volume de água do Brasil?",
+   "explicacao": "O Amazonas despeja mais água no mar do que qualquer outro rio do mundo."
+  },
+  {
+   "pergunta": "Qual região brasileira é a maior em área?",
+   "opcoes": [
+    "Norte",
+    "Nordeste",
+    "Centro-Oeste",
+    "Sul"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual região brasileira é a maior em área? A, Norte. B, Nordeste. C, Centro-Oeste. D, Sul.",
+   "pergunta_fala": "Qual região brasileira é a maior em área?",
+   "explicacao": "A região Norte ocupa quase metade do território nacional."
+  },
+  {
+   "pergunta": "Quem proclamou a Independência do Brasil?",
+   "opcoes": [
+    "Dom João Sexto",
+    "Dom Pedro Primeiro",
+    "Tiradentes",
+    "Deodoro"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem proclamou a Independência do Brasil? A, Dom João Sexto. B, Dom Pedro Primeiro. C, Tiradentes. D, Deodoro.",
+   "pergunta_fala": "Quem proclamou a Independência do Brasil?",
+   "explicacao": "Foi em sete de setembro de mil oitocentos e vinte e dois."
+  },
+  {
+   "pergunta": "Qual é o ponto mais alto do Brasil?",
+   "opcoes": [
+    "Pico da Bandeira",
+    "Monte Roraima",
+    "Pico da Neblina",
+    "Agulhas Negras"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o ponto mais alto do Brasil? A, Pico da Bandeira. B, Monte Roraima. C, Pico da Neblina. D, Agulhas Negras.",
+   "pergunta_fala": "Qual é o ponto mais alto do Brasil?",
+   "explicacao": "Ele tem quase três mil metros de altitude."
+  },
+  {
+   "pergunta": "Qual ave é um dos símbolos do Pantanal?",
+   "opcoes": [
+    "Arara-azul",
+    "Tucano",
+    "Garça",
+    "Tuiuiú"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual ave é um dos símbolos do Pantanal? A, Arara-azul. B, Tucano. C, Garça. D, Tuiuiú.",
+   "pergunta_fala": "Qual ave é um dos símbolos do Pantanal?",
+   "explicacao": "O tuiuiú é uma ave grande, de pescoço preto e vermelho."
+  },
+  {
+   "pergunta": "Qual é a cidade mais populosa do Brasil?",
+   "opcoes": [
+    "São Paulo",
+    "Rio de Janeiro",
+    "Brasília",
+    "Salvador"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é a cidade mais populosa do Brasil? A, São Paulo. B, Rio de Janeiro. C, Brasília. D, Salvador.",
+   "pergunta_fala": "Qual é a cidade mais populosa do Brasil?",
+   "explicacao": "São Paulo tem mais de onze milhões de habitantes."
+  },
+  {
+   "pergunta": "Qual é a moeda do Brasil?",
+   "opcoes": [
+    "Cruzeiro",
+    "Real",
+    "Peso",
+    "Dólar"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a moeda do Brasil? A, Cruzeiro. B, Real. C, Peso. D, Dólar.",
+   "pergunta_fala": "Qual é a moeda do Brasil?",
+   "explicacao": "O real foi criado em mil novecentos e noventa e quatro."
+  },
+  {
+   "pergunta": "Qual festa acontece logo antes da Quaresma?",
+   "opcoes": [
+    "Festa Junina",
+    "Natal",
+    "Carnaval",
+    "Páscoa"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual festa acontece logo antes da Quaresma? A, Festa Junina. B, Natal. C, Carnaval. D, Páscoa.",
+   "pergunta_fala": "Qual festa acontece logo antes da Quaresma?",
+   "explicacao": "O Carnaval é a maior festa popular do país."
+  },
+  {
+   "pergunta": "Qual prato é feito com feijão-preto e carnes?",
+   "opcoes": [
+    "Moqueca",
+    "Vatapá",
+    "Acarajé",
+    "Feijoada"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual prato é feito com feijão-preto e carnes? A, Moqueca. B, Vatapá. C, Acarajé. D, Feijoada.",
+   "pergunta_fala": "Qual prato é feito com feijão-preto e carnes?",
+   "explicacao": "A feijoada costuma ser servida com arroz, couve e laranja."
+  },
+  {
+   "pergunta": "Qual cidade é chamada de Cidade Maravilhosa?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Salvador",
+    "Recife",
+    "Fortaleza"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual cidade é chamada de Cidade Maravilhosa? A, Rio de Janeiro. B, Salvador. C, Recife. D, Fortaleza.",
+   "pergunta_fala": "Qual cidade é chamada de Cidade Maravilhosa?",
+   "explicacao": "O apelido vem de uma marcha de carnaval dos anos trinta."
+  },
+  {
+   "pergunta": "Qual bioma ocupa a maior parte do Brasil?",
+   "opcoes": [
+    "Cerrado",
+    "Amazônia",
+    "Mata Atlântica",
+    "Caatinga"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual bioma ocupa a maior parte do Brasil? A, Cerrado. B, Amazônia. C, Mata Atlântica. D, Caatinga.",
+   "pergunta_fala": "Qual bioma ocupa a maior parte do Brasil?",
+   "explicacao": "A Amazônia cobre quase metade do território brasileiro."
+  },
+  {
+   "pergunta": "Qual instrumento é típico da capoeira?",
+   "opcoes": [
+    "Pandeiro",
+    "Cuíca",
+    "Berimbau",
+    "Tamborim"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual instrumento é típico da capoeira? A, Pandeiro. B, Cuíca. C, Berimbau. D, Tamborim.",
+   "pergunta_fala": "Qual instrumento é típico da capoeira?",
+   "explicacao": "O berimbau comanda o ritmo da roda de capoeira."
+  },
+  {
+   "pergunta": "Quem foi o primeiro presidente do Brasil?",
+   "opcoes": [
+    "Getúlio Vargas",
+    "Floriano Peixoto",
+    "Dom Pedro Segundo",
+    "Deodoro da Fonseca"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem foi o primeiro presidente do Brasil? A, Getúlio Vargas. B, Floriano Peixoto. C, Dom Pedro Segundo. D, Deodoro da Fonseca.",
+   "pergunta_fala": "Quem foi o primeiro presidente do Brasil?",
+   "explicacao": "Ele assumiu depois da Proclamação da República, em mil oitocentos e oitenta e nove."
+  },
+  {
+   "pergunta": "Qual esporte é chamado de paixão nacional?",
+   "opcoes": [
+    "Futebol",
+    "Vôlei",
+    "Basquete",
+    "Surfe"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual esporte é chamado de paixão nacional? A, Futebol. B, Vôlei. C, Basquete. D, Surfe.",
+   "pergunta_fala": "Qual esporte é chamado de paixão nacional?",
+   "explicacao": "O futebol chegou ao Brasil no fim do século dezenove."
+  }
+ ]
+}

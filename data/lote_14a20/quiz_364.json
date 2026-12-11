@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_364",
+ "tipo": "multipla",
+ "titulo": "Quiz de Literatura e Artes: 15 perguntas, quantas você acerta?",
+ "tema": "Literatura e Artes",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 420,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Quinze perguntas de <b>literatura e artes</b>. Só os craques passam do meio!",
+ "gancho_fala": "Quinze perguntas de literatura e artes. Só os craques passam do meio!",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_364.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Literatura e Artes: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de literatura e artes com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#literaturaeartes",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Quem escreveu Dom Casmurro?",
+   "opcoes": [
+    "José de Alencar",
+    "Lima Barreto",
+    "Graciliano Ramos",
+    "Machado de Assis"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem escreveu Dom Casmurro? A, José de Alencar. B, Lima Barreto. C, Graciliano Ramos. D, Machado de Assis.",
+   "pergunta_fala": "Quem escreveu Dom Casmurro?",
+   "explicacao": "O romance foi publicado em mil oitocentos e noventa e nove."
+  },
+  {
+   "pergunta": "Quem escreveu Os Lusíadas?",
+   "opcoes": [
+    "Camões",
+    "Fernando Pessoa",
+    "Eça de Queirós",
+    "Saramago"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quem escreveu Os Lusíadas? A, Camões. B, Fernando Pessoa. C, Eça de Queirós. D, Saramago.",
+   "pergunta_fala": "Quem escreveu Os Lusíadas?",
+   "explicacao": "A obra conta a viagem de Vasco da Gama até a Índia."
+  },
+  {
+   "pergunta": "Quem pintou A Última Ceia?",
+   "opcoes": [
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Rafael",
+    "Botticelli"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem pintou A Última Ceia? A, Michelangelo. B, Leonardo da Vinci. C, Rafael. D, Botticelli.",
+   "pergunta_fala": "Quem pintou A Última Ceia?",
+   "explicacao": "A pintura está num muro de um convento em Milão."
+  },
+  {
+   "pergunta": "Quem escreveu Romeu e Julieta?",
+   "opcoes": [
+    "Dickens",
+    "Marlowe",
+    "Shakespeare",
+    "Byron"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem escreveu Romeu e Julieta? A, Dickens. B, Marlowe. C, Shakespeare. D, Byron.",
+   "pergunta_fala": "Quem escreveu Romeu e Julieta?",
+   "explicacao": "Shakespeare viveu na Inglaterra, entre os séculos dezesseis e dezessete."
+  },
+  {
+   "pergunta": "Quem pintou o teto da Capela Sistina?",
+   "opcoes": [
+    "Leonardo da Vinci",
+    "Rafael",
+    "Caravaggio",
+    "Michelangelo"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem pintou o teto da Capela Sistina? A, Leonardo da Vinci. B, Rafael. C, Caravaggio. D, Michelangelo.",
+   "pergunta_fala": "Quem pintou o teto da Capela Sistina?",
+   "explicacao": "Ele levou cerca de quatro anos pintando deitado em andaimes."
+  },
+  {
+   "pergunta": "Qual pintor é famoso pela série de girassóis?",
+   "opcoes": [
+    "Van Gogh",
+    "Monet",
+    "Dalí",
+    "Klimt"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual pintor é famoso pela série de girassóis? A, Van Gogh. B, Monet. C, Dalí. D, Klimt.",
+   "pergunta_fala": "Qual pintor é famoso pela série de girassóis?",
+   "explicacao": "Van Gogh pintou os girassóis para decorar a casa de um amigo."
+  },
+  {
+   "pergunta": "Quem escreveu O Pequeno Príncipe?",
+   "opcoes": [
+    "Victor Hugo",
+    "Saint-Exupéry",
+    "Júlio Verne",
+    "Camus"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem escreveu O Pequeno Príncipe? A, Victor Hugo. B, Saint-Exupéry. C, Júlio Verne. D, Camus.",
+   "pergunta_fala": "Quem escreveu O Pequeno Príncipe?",
+   "explicacao": "O autor era piloto e o livro é um dos mais traduzidos do mundo."
+  },
+  {
+   "pergunta": "Quem pintou O Grito?",
+   "opcoes": [
+    "Goya",
+    "Dalí",
+    "Edvard Munch",
+    "Picasso"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem pintou O Grito? A, Goya. B, Dalí. C, Edvard Munch. D, Picasso.",
+   "pergunta_fala": "Quem pintou O Grito?",
+   "explicacao": "O pintor norueguês fez várias versões desta obra."
+  },
+  {
+   "pergunta": "Quem escreveu Grande Sertão: Veredas?",
+   "opcoes": [
+    "Jorge Amado",
+    "Graciliano Ramos",
+    "Clarice Lispector",
+    "Guimarães Rosa"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem escreveu Grande Sertão: Veredas? A, Jorge Amado. B, Graciliano Ramos. C, Clarice Lispector. D, Guimarães Rosa.",
+   "pergunta_fala": "Quem escreveu Grande Sertão: Veredas?",
+   "explicacao": "O livro foi publicado em mil novecentos e cinquenta e seis."
+  },
+  {
+   "pergunta": "Qual escritor criou o detetive Sherlock Holmes?",
+   "opcoes": [
+    "Conan Doyle",
+    "Agatha Christie",
+    "Edgar Allan Poe",
+    "H. G. Wells"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual escritor criou o detetive Sherlock Holmes? A, Conan Doyle. B, Agatha Christie. C, Edgar Allan Poe. D, H. G. Wells.",
+   "pergunta_fala": "Qual escritor criou o detetive Sherlock Holmes?",
+   "explicacao": "O detetive morava na Baker Street, número duzentos e vinte e um B."
+  },
+  {
+   "pergunta": "Qual pintor espanhol criou o cubismo junto com Braque?",
+   "opcoes": [
+    "Dalí",
+    "Picasso",
+    "Goya",
+    "Miró"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual pintor espanhol criou o cubismo junto com Braque? A, Dalí. B, Picasso. C, Goya. D, Miró.",
+   "pergunta_fala": "Qual pintor espanhol criou o cubismo junto com Braque?",
+   "explicacao": "O cubismo mostra o mesmo objeto de vários ângulos ao mesmo tempo."
+  },
+  {
+   "pergunta": "Quem escreveu Dom Quixote?",
+   "opcoes": [
+    "Lope de Vega",
+    "Borges",
+    "Cervantes",
+    "García Márquez"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem escreveu Dom Quixote? A, Lope de Vega. B, Borges. C, Cervantes. D, García Márquez.",
+   "pergunta_fala": "Quem escreveu Dom Quixote?",
+   "explicacao": "Dom Quixote é considerado o primeiro grande romance moderno."
+  },
+  {
+   "pergunta": "Qual livro conta a viagem de Frodo para destruir um anel?",
+   "opcoes": [
+    "Harry Potter",
+    "Nárnia",
+    "O Hobbit",
+    "Senhor dos Anéis"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual livro conta a viagem de Frodo para destruir um anel? A, Harry Potter. B, Nárnia. C, O Hobbit. D, Senhor dos Anéis.",
+   "pergunta_fala": "Qual livro conta a viagem de Frodo para destruir um anel?",
+   "explicacao": "O autor foi o escritor inglês Tolkien."
+  },
+  {
+   "pergunta": "Quem pintou o quadro Abaporu?",
+   "opcoes": [
+    "Tarsila do Amaral",
+    "Portinari",
+    "Di Cavalcanti",
+    "Anita Malfatti"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quem pintou o quadro Abaporu? A, Tarsila do Amaral. B, Portinari. C, Di Cavalcanti. D, Anita Malfatti.",
+   "pergunta_fala": "Quem pintou o quadro Abaporu?",
+   "explicacao": "O Abaporu é de mil novecentos e vinte e oito e marca o modernismo brasileiro."
+  },
+  {
+   "pergunta": "Qual escultor criou O Pensador?",
+   "opcoes": [
+    "Michelangelo",
+    "Rodin",
+    "Bernini",
+    "Donatello"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual escultor criou O Pensador? A, Michelangelo. B, Rodin. C, Bernini. D, Donatello.",
+   "pergunta_fala": "Qual escultor criou O Pensador?",
+   "explicacao": "A estátua original fica em Paris, no museu Rodin."
+  }
+ ]
+}

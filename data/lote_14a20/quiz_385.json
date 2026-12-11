@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_385",
+ "tipo": "multipla",
+ "titulo": "Quiz de Idiomas: 10 perguntas, quantas você acerta?",
+ "tema": "Idiomas",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas de <b>idiomas</b>. Poucas pessoas acertam todas!",
+ "gancho_fala": "Dez perguntas de idiomas. Poucas pessoas acertam todas!",
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#041a3a",
+  "b": "#1d6fd1",
+  "c": "#031530",
+  "vidro": "rgba(80,160,255,.20)",
+  "sombra": "rgba(2,12,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_385.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Idiomas: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de idiomas com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#idiomas",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual idioma tem mais falantes nativos no mundo?",
+   "opcoes": [
+    "Inglês",
+    "Espanhol",
+    "Mandarim",
+    "Hindi"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual idioma tem mais falantes nativos no mundo? A, Inglês. B, Espanhol. C, Mandarim. D, Hindi.",
+   "pergunta_fala": "Qual idioma tem mais falantes nativos no mundo?",
+   "explicacao": "O mandarim é falado por mais de novecentos milhões de pessoas."
+  },
+  {
+   "pergunta": "Qual idioma se fala na Argentina?",
+   "opcoes": [
+    "Português",
+    "Italiano",
+    "Inglês",
+    "Espanhol"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual idioma se fala na Argentina? A, Português. B, Italiano. C, Inglês. D, Espanhol.",
+   "pergunta_fala": "Qual idioma se fala na Argentina?",
+   "explicacao": "A Argentina tem o espanhol como língua oficial."
+  },
+  {
+   "pergunta": "Como se diz obrigado em inglês?",
+   "opcoes": [
+    "Thank you",
+    "Merci",
+    "Danke",
+    "Gracias"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Como se diz obrigado em inglês? A, Thank you. B, Merci. C, Danke. D, Gracias.",
+   "pergunta_fala": "Como se diz obrigado em inglês?",
+   "explicacao": "Thank you é uma das expressões mais usadas no mundo."
+  },
+  {
+   "pergunta": "Como se diz bom dia em francês?",
+   "opcoes": [
+    "Buongiorno",
+    "Bonjour",
+    "Guten Morgen",
+    "Buenos días"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Como se diz bom dia em francês? A, Buongiorno. B, Bonjour. C, Guten Morgen. D, Buenos días.",
+   "pergunta_fala": "Como se diz bom dia em francês?",
+   "explicacao": "Bonjour é usado também para olá durante o dia."
+  },
+  {
+   "pergunta": "Como se diz obrigado em italiano?",
+   "opcoes": [
+    "Gracias",
+    "Obrigado",
+    "Grazie",
+    "Merci"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Como se diz obrigado em italiano? A, Gracias. B, Obrigado. C, Grazie. D, Merci.",
+   "pergunta_fala": "Como se diz obrigado em italiano?",
+   "explicacao": "Grazie mille quer dizer mil obrigados."
+  },
+  {
+   "pergunta": "Qual idioma usa a palavra danke?",
+   "opcoes": [
+    "Holandês",
+    "Sueco",
+    "Russo",
+    "Alemão"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual idioma usa a palavra danke? A, Holandês. B, Sueco. C, Russo. D, Alemão.",
+   "pergunta_fala": "Qual idioma usa a palavra danke?",
+   "explicacao": "Danke schön é um obrigado bem educado."
+  },
+  {
+   "pergunta": "Qual alfabeto é usado no idioma russo?",
+   "opcoes": [
+    "Cirílico",
+    "Latino",
+    "Grego",
+    "Árabe"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual alfabeto é usado no idioma russo? A, Cirílico. B, Latino. C, Grego. D, Árabe.",
+   "pergunta_fala": "Qual alfabeto é usado no idioma russo?",
+   "explicacao": "O alfabeto cirílico tem trinta e três letras no russo."
+  },
+  {
+   "pergunta": "Qual é a língua oficial do Egito?",
+   "opcoes": [
+    "Turco",
+    "Árabe",
+    "Persa",
+    "Hebraico"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a língua oficial do Egito? A, Turco. B, Árabe. C, Persa. D, Hebraico.",
+   "pergunta_fala": "Qual é a língua oficial do Egito?",
+   "explicacao": "O árabe é falado em mais de vinte países."
+  },
+  {
+   "pergunta": "Qual é a língua oficial de Angola?",
+   "opcoes": [
+    "Francês",
+    "Inglês",
+    "Português",
+    "Espanhol"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é a língua oficial de Angola? A, Francês. B, Inglês. C, Português. D, Espanhol.",
+   "pergunta_fala": "Qual é a língua oficial de Angola?",
+   "explicacao": "Em Angola também se falam muitas línguas nacionais, como o umbundo."
+  },
+  {
+   "pergunta": "Qual idioma é o mais falado em países da América do Sul?",
+   "opcoes": [
+    "Português",
+    "Inglês",
+    "Francês",
+    "Espanhol"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual idioma é o mais falado em países da América do Sul? A, Português. B, Inglês. C, Francês. D, Espanhol.",
+   "pergunta_fala": "Qual idioma é o mais falado em países da América do Sul?",
+   "explicacao": "O Brasil é o único grande país sul-americano de língua portuguesa."
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_386",
+ "tipo": "multipla",
+ "titulo": "Quiz de Descobertas Científicas: 10 perguntas, quantas você acerta?",
+ "tema": "Descobertas Científicas",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Você sabe tudo sobre <b>descobertas científicas</b>? São dez perguntas.",
+ "gancho_fala": "Você sabe tudo sobre descobertas científicas? São dez perguntas.",
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em descobertas científicas, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_386.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Descobertas Científicas: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de descobertas científicas com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#descobertascientíficas",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Quem formulou a lei da gravitação universal?",
+   "opcoes": [
+    "Galileu",
+    "Kepler",
+    "Einstein",
+    "Newton"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem formulou a lei da gravitação universal? A, Galileu. B, Kepler. C, Einstein. D, Newton.",
+   "pergunta_fala": "Quem formulou a lei da gravitação universal?",
+   "explicacao": "Diz a lenda que uma maçã inspirou Newton."
+  },
+  {
+   "pergunta": "Quem usou o telescópio para observar as luas de Júpiter?",
+   "opcoes": [
+    "Galileu",
+    "Copérnico",
+    "Newton",
+    "Kepler"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quem usou o telescópio para observar as luas de Júpiter? A, Galileu. B, Copérnico. C, Newton. D, Kepler.",
+   "pergunta_fala": "Quem usou o telescópio para observar as luas de Júpiter?",
+   "explicacao": "Galileu viu quatro luas de Júpiter em mil seiscentos e dez."
+  },
+  {
+   "pergunta": "Quem descobriu os elementos polônio e rádio?",
+   "opcoes": [
+    "Rosalind Franklin",
+    "Marie Curie",
+    "Ada Lovelace",
+    "Lise Meitner"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem descobriu os elementos polônio e rádio? A, Rosalind Franklin. B, Marie Curie. C, Ada Lovelace. D, Lise Meitner.",
+   "pergunta_fala": "Quem descobriu os elementos polônio e rádio?",
+   "explicacao": "Marie Curie ganhou dois prêmios Nobel."
+  },
+  {
+   "pergunta": "Quem propôs a evolução pela seleção natural?",
+   "opcoes": [
+    "Mendel",
+    "Lamarck",
+    "Darwin",
+    "Pasteur"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem propôs a evolução pela seleção natural? A, Mendel. B, Lamarck. C, Darwin. D, Pasteur.",
+   "pergunta_fala": "Quem propôs a evolução pela seleção natural?",
+   "explicacao": "Darwin publicou A Origem das Espécies em mil oitocentos e cinquenta e nove."
+  },
+  {
+   "pergunta": "Quem descobriu a penicilina?",
+   "opcoes": [
+    "Pasteur",
+    "Koch",
+    "Jenner",
+    "Fleming"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem descobriu a penicilina? A, Pasteur. B, Koch. C, Jenner. D, Fleming.",
+   "pergunta_fala": "Quem descobriu a penicilina?",
+   "explicacao": "Fleming percebeu que um mofo matava bactérias."
+  },
+  {
+   "pergunta": "Quem criou a vacina contra a raiva?",
+   "opcoes": [
+    "Pasteur",
+    "Fleming",
+    "Koch",
+    "Jenner"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quem criou a vacina contra a raiva? A, Pasteur. B, Fleming. C, Koch. D, Jenner.",
+   "pergunta_fala": "Quem criou a vacina contra a raiva?",
+   "explicacao": "Pasteur aplicou a vacina pela primeira vez em mil oitocentos e oitenta e cinco."
+  },
+  {
+   "pergunta": "Quem criou a teoria da relatividade?",
+   "opcoes": [
+    "Bohr",
+    "Einstein",
+    "Newton",
+    "Hawking"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem criou a teoria da relatividade? A, Bohr. B, Einstein. C, Newton. D, Hawking.",
+   "pergunta_fala": "Quem criou a teoria da relatividade?",
+   "explicacao": "Einstein ganhou o Nobel em mil novecentos e vinte e um, pelo efeito fotoelétrico."
+  },
+  {
+   "pergunta": "Quem criou a World Wide Web?",
+   "opcoes": [
+    "Bill Gates",
+    "Steve Jobs",
+    "Tim Berners-Lee",
+    "Linus Torvalds"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem criou a World Wide Web? A, Bill Gates. B, Steve Jobs. C, Tim Berners-Lee. D, Linus Torvalds.",
+   "pergunta_fala": "Quem criou a World Wide Web?",
+   "explicacao": "A web foi criada em mil novecentos e oitenta e nove, num laboratório na Suíça."
+  },
+  {
+   "pergunta": "Quem inventou a pilha elétrica?",
+   "opcoes": [
+    "Edison",
+    "Tesla",
+    "Faraday",
+    "Volta"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem inventou a pilha elétrica? A, Edison. B, Tesla. C, Faraday. D, Volta.",
+   "pergunta_fala": "Quem inventou a pilha elétrica?",
+   "explicacao": "A unidade volt homenageia esse cientista."
+  },
+  {
+   "pergunta": "Quem organizou a tabela periódica dos elementos?",
+   "opcoes": [
+    "Mendeleev",
+    "Dalton",
+    "Bohr",
+    "Lavoisier"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quem organizou a tabela periódica dos elementos? A, Mendeleev. B, Dalton. C, Bohr. D, Lavoisier.",
+   "pergunta_fala": "Quem organizou a tabela periódica dos elementos?",
+   "explicacao": "Mendeleev até previu elementos que ainda não tinham sido descobertos."
+  }
+ ]
+}

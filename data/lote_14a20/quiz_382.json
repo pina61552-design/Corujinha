@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_382",
+ "tipo": "multipla",
+ "titulo": "Quiz de Biologia: 10 perguntas, quantas você acerta?",
+ "tema": "Biologia",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas de <b>biologia</b>. Será que você passa?",
+ "gancho_fala": "Dez perguntas de biologia. Será que você passa?",
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_382.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Biologia: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de biologia com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#biologia",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual parte da célula produz energia?",
+   "opcoes": [
+    "Núcleo",
+    "Ribossomo",
+    "Membrana",
+    "Mitocôndria"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual parte da célula produz energia? A, Núcleo. B, Ribossomo. C, Membrana. D, Mitocôndria.",
+   "pergunta_fala": "Qual parte da célula produz energia?",
+   "explicacao": "A mitocôndria é chamada de usina de energia da célula."
+  },
+  {
+   "pergunta": "Qual pigmento dá a cor verde às plantas?",
+   "opcoes": [
+    "Clorofila",
+    "Melanina",
+    "Hemoglobina",
+    "Caroteno"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual pigmento dá a cor verde às plantas? A, Clorofila. B, Melanina. C, Hemoglobina. D, Caroteno.",
+   "pergunta_fala": "Qual pigmento dá a cor verde às plantas?",
+   "explicacao": "A clorofila absorve a luz do sol na fotossíntese."
+  },
+  {
+   "pergunta": "Quantos cromossomos tem uma célula humana?",
+   "opcoes": [
+    "Vinte e três",
+    "Quarenta e seis",
+    "Quarenta e oito",
+    "Sessenta e quatro"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quantos cromossomos tem uma célula humana? A, Vinte e três. B, Quarenta e seis. C, Quarenta e oito. D, Sessenta e quatro.",
+   "pergunta_fala": "Quantos cromossomos tem uma célula humana?",
+   "explicacao": "São vinte e três pares de cromossomos."
+  },
+  {
+   "pergunta": "Qual molécula guarda a informação genética?",
+   "opcoes": [
+    "Glicose",
+    "Proteína",
+    "DNA",
+    "Lipídio"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual molécula guarda a informação genética? A, Glicose. B, Proteína. C, DNA. D, Lipídio.",
+   "pergunta_fala": "Qual molécula guarda a informação genética?",
+   "explicacao": "O DNA tem o formato de uma escada enrolada."
+  },
+  {
+   "pergunta": "Qual órgão produz a bile?",
+   "opcoes": [
+    "Pâncreas",
+    "Estômago",
+    "Rim",
+    "Fígado"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual órgão produz a bile? A, Pâncreas. B, Estômago. C, Rim. D, Fígado.",
+   "pergunta_fala": "Qual órgão produz a bile?",
+   "explicacao": "A bile ajuda a digerir as gorduras."
+  },
+  {
+   "pergunta": "Qual tipo de sangue é o doador universal?",
+   "opcoes": [
+    "O negativo",
+    "AB positivo",
+    "A positivo",
+    "B negativo"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual tipo de sangue é o doador universal? A, O negativo. B, AB positivo. C, A positivo. D, B negativo.",
+   "pergunta_fala": "Qual tipo de sangue é o doador universal?",
+   "explicacao": "O sangue O negativo pode ser doado a quase todas as pessoas."
+  },
+  {
+   "pergunta": "Qual é a menor unidade da vida?",
+   "opcoes": [
+    "Átomo",
+    "Célula",
+    "Órgão",
+    "Tecido"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a menor unidade da vida? A, Átomo. B, Célula. C, Órgão. D, Tecido.",
+   "pergunta_fala": "Qual é a menor unidade da vida?",
+   "explicacao": "O corpo humano tem trilhões de células."
+  },
+  {
+   "pergunta": "Qual processo as plantas usam para fabricar alimento?",
+   "opcoes": [
+    "Respiração",
+    "Digestão",
+    "Fotossíntese",
+    "Fermentação"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual processo as plantas usam para fabricar alimento? A, Respiração. B, Digestão. C, Fotossíntese. D, Fermentação.",
+   "pergunta_fala": "Qual processo as plantas usam para fabricar alimento?",
+   "explicacao": "Na fotossíntese, as plantas liberam oxigênio."
+  },
+  {
+   "pergunta": "Qual é o maior órgão do corpo humano?",
+   "opcoes": [
+    "Fígado",
+    "Pulmão",
+    "Intestino",
+    "Pele"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o maior órgão do corpo humano? A, Fígado. B, Pulmão. C, Intestino. D, Pele.",
+   "pergunta_fala": "Qual é o maior órgão do corpo humano?",
+   "explicacao": "A pele de um adulto pesa cerca de quatro quilos."
+  },
+  {
+   "pergunta": "Qual célula do sangue transporta oxigênio?",
+   "opcoes": [
+    "Hemácia",
+    "Plaqueta",
+    "Leucócito",
+    "Neurônio"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual célula do sangue transporta oxigênio? A, Hemácia. B, Plaqueta. C, Leucócito. D, Neurônio.",
+   "pergunta_fala": "Qual célula do sangue transporta oxigênio?",
+   "explicacao": "As hemácias dão a cor vermelha ao sangue."
+  }
+ ]
+}

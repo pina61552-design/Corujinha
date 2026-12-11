@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_381",
+ "tipo": "multipla",
+ "titulo": "Quiz de Ásia: 10 perguntas, quantas você acerta?",
+ "tema": "Ásia",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "misterio",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Desafio de <b>Ásia</b>: dez perguntas, quatro opções e dez segundos em cada.",
+ "gancho_fala": "Desafio de Ásia: dez perguntas, quatro opções e dez segundos em cada.",
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "No próximo quiz tem um tema novo que vai surpreender você.",
+ "conclusao_texto": "EM BREVE: NOVO QUIZ",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_381.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Ásia: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de Ásia com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#Ásia",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital do Japão?",
+   "opcoes": [
+    "Quioto",
+    "Osaka",
+    "Tóquio",
+    "Nagoia"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é a capital do Japão? A, Quioto. B, Osaka. C, Tóquio. D, Nagoia.",
+   "pergunta_fala": "Qual é a capital do Japão?",
+   "explicacao": "Tóquio é uma das maiores regiões metropolitanas do mundo."
+  },
+  {
+   "pergunta": "Qual é a capital da Tailândia?",
+   "opcoes": [
+    "Hanói",
+    "Jacarta",
+    "Manila",
+    "Bangkok"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é a capital da Tailândia? A, Hanói. B, Jacarta. C, Manila. D, Bangkok.",
+   "pergunta_fala": "Qual é a capital da Tailândia?",
+   "explicacao": "O nome completo de Bangkok é um dos mais longos do mundo."
+  },
+  {
+   "pergunta": "Qual é a capital da Coreia do Sul?",
+   "opcoes": [
+    "Seul",
+    "Busan",
+    "Pyongyang",
+    "Incheon"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é a capital da Coreia do Sul? A, Seul. B, Busan. C, Pyongyang. D, Incheon.",
+   "pergunta_fala": "Qual é a capital da Coreia do Sul?",
+   "explicacao": "Seul tem cerca de dez milhões de habitantes."
+  },
+  {
+   "pergunta": "Qual é a montanha mais alta da Ásia?",
+   "opcoes": [
+    "K dois",
+    "Everest",
+    "Fuji",
+    "Himalaia"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a montanha mais alta da Ásia? A, K dois. B, Everest. C, Fuji. D, Himalaia.",
+   "pergunta_fala": "Qual é a montanha mais alta da Ásia?",
+   "explicacao": "O Everest fica na fronteira entre o Nepal e o Tibete."
+  },
+  {
+   "pergunta": "Qual rio é o mais longo da Ásia?",
+   "opcoes": [
+    "Ganges",
+    "Mekong",
+    "Yangtzé",
+    "Indo"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual rio é o mais longo da Ásia? A, Ganges. B, Mekong. C, Yangtzé. D, Indo.",
+   "pergunta_fala": "Qual rio é o mais longo da Ásia?",
+   "explicacao": "O Yangtzé corta a China de leste a oeste."
+  },
+  {
+   "pergunta": "Qual país é chamado de Terra do Sol Nascente?",
+   "opcoes": [
+    "China",
+    "Coreia",
+    "Vietnã",
+    "Japão"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual país é chamado de Terra do Sol Nascente? A, China. B, Coreia. C, Vietnã. D, Japão.",
+   "pergunta_fala": "Qual país é chamado de Terra do Sol Nascente?",
+   "explicacao": "A bandeira japonesa tem um círculo vermelho, o sol."
+  },
+  {
+   "pergunta": "Qual cidade chinesa tem a Cidade Proibida?",
+   "opcoes": [
+    "Pequim",
+    "Xangai",
+    "Cantão",
+    "Hong Kong"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual cidade chinesa tem a Cidade Proibida? A, Pequim. B, Xangai. C, Cantão. D, Hong Kong.",
+   "pergunta_fala": "Qual cidade chinesa tem a Cidade Proibida?",
+   "explicacao": "A Cidade Proibida foi o palácio dos imperadores por quinhentos anos."
+  },
+  {
+   "pergunta": "Qual país tem o monumento Taj Mahal?",
+   "opcoes": [
+    "Paquistão",
+    "Índia",
+    "Nepal",
+    "Irã"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual país tem o monumento Taj Mahal? A, Paquistão. B, Índia. C, Nepal. D, Irã.",
+   "pergunta_fala": "Qual país tem o monumento Taj Mahal?",
+   "explicacao": "O Taj Mahal foi construído como túmulo de uma imperatriz."
+  },
+  {
+   "pergunta": "Qual é a capital da Índia?",
+   "opcoes": [
+    "Mumbai",
+    "Calcutá",
+    "Nova Délhi",
+    "Bangalore"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é a capital da Índia? A, Mumbai. B, Calcutá. C, Nova Délhi. D, Bangalore.",
+   "pergunta_fala": "Qual é a capital da Índia?",
+   "explicacao": "Mumbai é a cidade mais populosa, mas a capital é Nova Délhi."
+  },
+  {
+   "pergunta": "Qual é o maior país do mundo sem saída para o mar?",
+   "opcoes": [
+    "Mongólia",
+    "Afeganistão",
+    "Nepal",
+    "Cazaquistão"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o maior país do mundo sem saída para o mar? A, Mongólia. B, Afeganistão. C, Nepal. D, Cazaquistão.",
+   "pergunta_fala": "Qual é o maior país do mundo sem saída para o mar?",
+   "explicacao": "O Cazaquistão é do tamanho da Europa Ocidental."
+  }
+ ]
+}

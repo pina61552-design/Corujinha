@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_383",
+ "tipo": "multipla",
+ "titulo": "Quiz de Matemática: 10 perguntas, quantas você acerta?",
+ "tema": "Matemática",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Teste valendo: dez perguntas de <b>matemática</b>.",
+ "gancho_fala": "Teste valendo: dez perguntas de matemática.",
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de matemática: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_383.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Matemática: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de matemática com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#matemática",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Quanto é nove vezes nove?",
+   "opcoes": [
+    "Oitenta e um",
+    "Setenta e dois",
+    "Noventa",
+    "Setenta e sete"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quanto é nove vezes nove? A, Oitenta e um. B, Setenta e dois. C, Noventa. D, Setenta e sete.",
+   "pergunta_fala": "Quanto é nove vezes nove?",
+   "explicacao": "Oitenta e um é também nove ao quadrado."
+  },
+  {
+   "pergunta": "Quantos graus tem um ângulo reto?",
+   "opcoes": [
+    "Sessenta",
+    "Noventa",
+    "Cento e oitenta",
+    "Quarenta e cinco"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quantos graus tem um ângulo reto? A, Sessenta. B, Noventa. C, Cento e oitenta. D, Quarenta e cinco.",
+   "pergunta_fala": "Quantos graus tem um ângulo reto?",
+   "explicacao": "Um ângulo reto forma um canto de esquadro."
+  },
+  {
+   "pergunta": "Qual é a raiz quadrada de cento e quarenta e quatro?",
+   "opcoes": [
+    "Onze",
+    "Treze",
+    "Doze",
+    "Catorze"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é a raiz quadrada de cento e quarenta e quatro? A, Onze. B, Treze. C, Doze. D, Catorze.",
+   "pergunta_fala": "Qual é a raiz quadrada de cento e quarenta e quatro?",
+   "explicacao": "Doze vezes doze é cento e quarenta e quatro."
+  },
+  {
+   "pergunta": "Qual é o valor aproximado do número pi?",
+   "opcoes": [
+    "Dois vírgula setenta",
+    "Quatro vírgula vinte",
+    "Três vírgula oitenta",
+    "Três vírgula catorze"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o valor aproximado do número pi? A, Dois vírgula setenta. B, Quatro vírgula vinte. C, Três vírgula oitenta. D, Três vírgula catorze.",
+   "pergunta_fala": "Qual é o valor aproximado do número pi?",
+   "explicacao": "Pi tem infinitas casas decimais, sem repetição."
+  },
+  {
+   "pergunta": "Quantos lados tem um octógono?",
+   "opcoes": [
+    "Oito",
+    "Seis",
+    "Dez",
+    "Sete"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quantos lados tem um octógono? A, Oito. B, Seis. C, Dez. D, Sete.",
+   "pergunta_fala": "Quantos lados tem um octógono?",
+   "explicacao": "O sinal de pare é um octógono."
+  },
+  {
+   "pergunta": "Qual é o próximo número primo depois do sete?",
+   "opcoes": [
+    "Nove",
+    "Onze",
+    "Treze",
+    "Dez"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o próximo número primo depois do sete? A, Nove. B, Onze. C, Treze. D, Dez.",
+   "pergunta_fala": "Qual é o próximo número primo depois do sete?",
+   "explicacao": "Os primos só se dividem por um e por eles mesmos."
+  },
+  {
+   "pergunta": "Quanto é cinquenta por cento de oitenta?",
+   "opcoes": [
+    "Trinta",
+    "Cinquenta",
+    "Quarenta",
+    "Sessenta"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quanto é cinquenta por cento de oitenta? A, Trinta. B, Cinquenta. C, Quarenta. D, Sessenta.",
+   "pergunta_fala": "Quanto é cinquenta por cento de oitenta?",
+   "explicacao": "Cinquenta por cento é a metade."
+  },
+  {
+   "pergunta": "Quantos minutos tem uma hora e meia?",
+   "opcoes": [
+    "Cento e vinte",
+    "Oitenta",
+    "Cem",
+    "Noventa"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quantos minutos tem uma hora e meia? A, Cento e vinte. B, Oitenta. C, Cem. D, Noventa.",
+   "pergunta_fala": "Quantos minutos tem uma hora e meia?",
+   "explicacao": "Uma hora tem sessenta minutos e meia hora tem trinta."
+  },
+  {
+   "pergunta": "Quanto é dois elevado ao cubo?",
+   "opcoes": [
+    "Oito",
+    "Seis",
+    "Nove",
+    "Doze"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quanto é dois elevado ao cubo? A, Oito. B, Seis. C, Nove. D, Doze.",
+   "pergunta_fala": "Quanto é dois elevado ao cubo?",
+   "explicacao": "Dois vezes dois vezes dois é igual a oito."
+  },
+  {
+   "pergunta": "Quanto vale a soma dos ângulos de um triângulo, em graus?",
+   "opcoes": [
+    "Noventa",
+    "Cento e oitenta",
+    "Trezentos e sessenta",
+    "Cento e vinte"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quanto vale a soma dos ângulos de um triângulo, em graus? A, Noventa. B, Cento e oitenta. C, Trezentos e sessenta. D, Cento e vinte.",
+   "pergunta_fala": "Quanto vale a soma dos ângulos de um triângulo, em graus?",
+   "explicacao": "Isso vale para qualquer triângulo, grande ou pequeno."
+  }
+ ]
+}

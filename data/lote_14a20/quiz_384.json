@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_384",
+ "tipo": "multipla",
+ "titulo": "Quiz de Culinária do Mundo: 10 perguntas, quantas você acerta?",
+ "tema": "Culinária do Mundo",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas de <b>culinária do mundo</b>. Chame alguém para jogar com você!",
+ "gancho_fala": "Dez perguntas de culinária do mundo. Chame alguém para jogar com você!",
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em culinária do mundo.",
+ "conclusao_texto": "ESPECIALISTA EM CULINÁRIA DO MUNDO",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_384.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Culinária do Mundo: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de culinária do mundo com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#culináriadomundo",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual país criou a pizza?",
+   "opcoes": [
+    "França",
+    "Itália",
+    "Grécia",
+    "Espanha"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual país criou a pizza? A, França. B, Itália. C, Grécia. D, Espanha.",
+   "pergunta_fala": "Qual país criou a pizza?",
+   "explicacao": "A pizza napolitana nasceu na cidade de Nápoles."
+  },
+  {
+   "pergunta": "Qual país é famoso pelo sushi?",
+   "opcoes": [
+    "China",
+    "Coreia",
+    "Japão",
+    "Tailândia"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual país é famoso pelo sushi? A, China. B, Coreia. C, Japão. D, Tailândia.",
+   "pergunta_fala": "Qual país é famoso pelo sushi?",
+   "explicacao": "Sushi significa arroz temperado com vinagre."
+  },
+  {
+   "pergunta": "Qual é o ingrediente principal do guacamole?",
+   "opcoes": [
+    "Tomate",
+    "Pepino",
+    "Pimentão",
+    "Abacate"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o ingrediente principal do guacamole? A, Tomate. B, Pepino. C, Pimentão. D, Abacate.",
+   "pergunta_fala": "Qual é o ingrediente principal do guacamole?",
+   "explicacao": "O guacamole vem do México e é anterior à chegada dos espanhóis."
+  },
+  {
+   "pergunta": "Qual país é conhecido pela paella?",
+   "opcoes": [
+    "Espanha",
+    "Portugal",
+    "Itália",
+    "México"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual país é conhecido pela paella? A, Espanha. B, Portugal. C, Itália. D, México.",
+   "pergunta_fala": "Qual país é conhecido pela paella?",
+   "explicacao": "A paella nasceu na região de Valência."
+  },
+  {
+   "pergunta": "Qual queijo é típico da Holanda?",
+   "opcoes": [
+    "Parmesão",
+    "Gouda",
+    "Brie",
+    "Roquefort"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual queijo é típico da Holanda? A, Parmesão. B, Gouda. C, Brie. D, Roquefort.",
+   "pergunta_fala": "Qual queijo é típico da Holanda?",
+   "explicacao": "O Gouda leva o nome de uma cidade holandesa."
+  },
+  {
+   "pergunta": "De qual país vem o kimchi?",
+   "opcoes": [
+    "Japão",
+    "China",
+    "Coreia",
+    "Vietnã"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "De qual país vem o kimchi? A, Japão. B, China. C, Coreia. D, Vietnã.",
+   "pergunta_fala": "De qual país vem o kimchi?",
+   "explicacao": "O kimchi é feito com repolho fermentado e pimenta."
+  },
+  {
+   "pergunta": "Qual é a base do homus, pasta do Oriente Médio?",
+   "opcoes": [
+    "Lentilha",
+    "Feijão",
+    "Ervilha",
+    "Grão-de-bico"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é a base do homus, pasta do Oriente Médio? A, Lentilha. B, Feijão. C, Ervilha. D, Grão-de-bico.",
+   "pergunta_fala": "Qual é a base do homus, pasta do Oriente Médio?",
+   "explicacao": "O homus também leva tahine, uma pasta de gergelim."
+  },
+  {
+   "pergunta": "Qual prato mexicano usa tortilha dobrada e recheada?",
+   "opcoes": [
+    "Taco",
+    "Burrito",
+    "Feijoada",
+    "Paella"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual prato mexicano usa tortilha dobrada e recheada? A, Taco. B, Burrito. C, Feijoada. D, Paella.",
+   "pergunta_fala": "Qual prato mexicano usa tortilha dobrada e recheada?",
+   "explicacao": "O taco é um prato tradicional do México."
+  },
+  {
+   "pergunta": "Qual bebida é feita da fermentação da uva?",
+   "opcoes": [
+    "Cerveja",
+    "Vinho",
+    "Sidra",
+    "Saquê"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual bebida é feita da fermentação da uva? A, Cerveja. B, Vinho. C, Sidra. D, Saquê.",
+   "pergunta_fala": "Qual bebida é feita da fermentação da uva?",
+   "explicacao": "O vinho é produzido há mais de seis mil anos."
+  },
+  {
+   "pergunta": "Qual país é o maior produtor de café do mundo?",
+   "opcoes": [
+    "Colômbia",
+    "Vietnã",
+    "Brasil",
+    "Etiópia"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual país é o maior produtor de café do mundo? A, Colômbia. B, Vietnã. C, Brasil. D, Etiópia.",
+   "pergunta_fala": "Qual país é o maior produtor de café do mundo?",
+   "explicacao": "O Brasil produz cerca de um terço do café mundial."
+  }
+ ]
+}

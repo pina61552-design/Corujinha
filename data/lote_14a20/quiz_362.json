@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_362",
+ "tipo": "multipla",
+ "titulo": "Quiz de Animais: 15 perguntas, quantas você acerta?",
+ "tema": "Animais",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 420,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Você sabe tudo sobre <b>animais</b>? São quinze perguntas, com quatro opções cada.",
+ "gancho_fala": "Você sabe tudo sobre animais? São quinze perguntas, com quatro opções cada.",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_362.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Animais: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de animais com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#animais",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior animal do mundo?",
+   "opcoes": [
+    "Elefante",
+    "Baleia-azul",
+    "Girafa",
+    "Tubarão-baleia"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o maior animal do mundo? A, Elefante. B, Baleia-azul. C, Girafa. D, Tubarão-baleia.",
+   "pergunta_fala": "Qual é o maior animal do mundo?",
+   "explicacao": "A baleia-azul pode passar dos trinta metros de comprimento."
+  },
+  {
+   "pergunta": "Qual é o animal terrestre mais rápido?",
+   "opcoes": [
+    "Leão",
+    "Cavalo",
+    "Guepardo",
+    "Antílope"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o animal terrestre mais rápido? A, Leão. B, Cavalo. C, Guepardo. D, Antílope.",
+   "pergunta_fala": "Qual é o animal terrestre mais rápido?",
+   "explicacao": "O guepardo passa dos cem quilômetros por hora em arrancadas curtas."
+  },
+  {
+   "pergunta": "Quantos corações tem um polvo?",
+   "opcoes": [
+    "Dois",
+    "Quatro",
+    "Um",
+    "Três"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quantos corações tem um polvo? A, Dois. B, Quatro. C, Um. D, Três.",
+   "pergunta_fala": "Quantos corações tem um polvo?",
+   "explicacao": "Dois bombeiam o sangue para as brânquias e um para o resto do corpo."
+  },
+  {
+   "pergunta": "Qual mamífero põe ovos?",
+   "opcoes": [
+    "Ornitorrinco",
+    "Canguru",
+    "Morcego",
+    "Golfinho"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual mamífero põe ovos? A, Ornitorrinco. B, Canguru. C, Morcego. D, Golfinho.",
+   "pergunta_fala": "Qual mamífero põe ovos?",
+   "explicacao": "O ornitorrinco e as equidnas são os únicos mamíferos que põem ovos."
+  },
+  {
+   "pergunta": "Qual é a maior ave do mundo?",
+   "opcoes": [
+    "Emu",
+    "Avestruz",
+    "Pinguim",
+    "Condor"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a maior ave do mundo? A, Emu. B, Avestruz. C, Pinguim. D, Condor.",
+   "pergunta_fala": "Qual é a maior ave do mundo?",
+   "explicacao": "O avestruz não voa, mas corre a mais de setenta quilômetros por hora."
+  },
+  {
+   "pergunta": "Qual animal consegue dormir em pé?",
+   "opcoes": [
+    "Cachorro",
+    "Leão",
+    "Cavalo",
+    "Urso"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual animal consegue dormir em pé? A, Cachorro. B, Leão. C, Cavalo. D, Urso.",
+   "pergunta_fala": "Qual animal consegue dormir em pé?",
+   "explicacao": "Os cavalos travam as pernas e descansam sem cair."
+  },
+  {
+   "pergunta": "Qual inseto produz o mel?",
+   "opcoes": [
+    "Vespa",
+    "Formiga",
+    "Besouro",
+    "Abelha"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual inseto produz o mel? A, Vespa. B, Formiga. C, Besouro. D, Abelha.",
+   "pergunta_fala": "Qual inseto produz o mel?",
+   "explicacao": "Uma abelha produz pouquíssimo mel durante toda a vida."
+  },
+  {
+   "pergunta": "Qual é o único mamífero capaz de voar de verdade?",
+   "opcoes": [
+    "Morcego",
+    "Esquilo voador",
+    "Colugo",
+    "Gambá"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o único mamífero capaz de voar de verdade? A, Morcego. B, Esquilo voador. C, Colugo. D, Gambá.",
+   "pergunta_fala": "Qual é o único mamífero capaz de voar de verdade?",
+   "explicacao": "As asas do morcego são feitas de pele esticada entre os dedos."
+  },
+  {
+   "pergunta": "Qual animal muda de cor para se comunicar?",
+   "opcoes": [
+    "Iguana",
+    "Camaleão",
+    "Jacaré",
+    "Tartaruga"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual animal muda de cor para se comunicar? A, Iguana. B, Camaleão. C, Jacaré. D, Tartaruga.",
+   "pergunta_fala": "Qual animal muda de cor para se comunicar?",
+   "explicacao": "A cor também ajuda o camaleão a regular a temperatura."
+  },
+  {
+   "pergunta": "Quantas patas tem uma aranha?",
+   "opcoes": [
+    "Seis",
+    "Dez",
+    "Oito",
+    "Doze"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quantas patas tem uma aranha? A, Seis. B, Dez. C, Oito. D, Doze.",
+   "pergunta_fala": "Quantas patas tem uma aranha?",
+   "explicacao": "Aranhas não são insetos, são aracnídeos."
+  },
+  {
+   "pergunta": "Qual é o maior felino do mundo?",
+   "opcoes": [
+    "Leão",
+    "Onça-pintada",
+    "Leopardo",
+    "Tigre"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o maior felino do mundo? A, Leão. B, Onça-pintada. C, Leopardo. D, Tigre.",
+   "pergunta_fala": "Qual é o maior felino do mundo?",
+   "explicacao": "O tigre-siberiano é o maior de todos os felinos."
+  },
+  {
+   "pergunta": "Qual animal marinho solta tinta para fugir?",
+   "opcoes": [
+    "Polvo",
+    "Golfinho",
+    "Foca",
+    "Baiacu"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual animal marinho solta tinta para fugir? A, Polvo. B, Golfinho. C, Foca. D, Baiacu.",
+   "pergunta_fala": "Qual animal marinho solta tinta para fugir?",
+   "explicacao": "A tinta confunde os predadores e dá tempo para escapar."
+  },
+  {
+   "pergunta": "Qual ave é símbolo de sabedoria?",
+   "opcoes": [
+    "Águia",
+    "Coruja",
+    "Pomba",
+    "Corvo"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual ave é símbolo de sabedoria? A, Águia. B, Coruja. C, Pomba. D, Corvo.",
+   "pergunta_fala": "Qual ave é símbolo de sabedoria?",
+   "explicacao": "A coruja era associada a Atena, deusa grega da sabedoria."
+  },
+  {
+   "pergunta": "Qual animal terrestre pode viver mais de cem anos?",
+   "opcoes": [
+    "Elefante",
+    "Cavalo",
+    "Tartaruga-gigante",
+    "Cachorro"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual animal terrestre pode viver mais de cem anos? A, Elefante. B, Cavalo. C, Tartaruga-gigante. D, Cachorro.",
+   "pergunta_fala": "Qual animal terrestre pode viver mais de cem anos?",
+   "explicacao": "Algumas tartarugas-gigantes passam dos cento e cinquenta anos."
+  },
+  {
+   "pergunta": "Qual animal tem espinhos e se enrola em bola?",
+   "opcoes": [
+    "Coelho",
+    "Esquilo",
+    "Texugo",
+    "Ouriço"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual animal tem espinhos e se enrola em bola? A, Coelho. B, Esquilo. C, Texugo. D, Ouriço.",
+   "pergunta_fala": "Qual animal tem espinhos e se enrola em bola?",
+   "explicacao": "O ouriço se enrola para proteger a barriga macia."
+  }
+ ]
+}

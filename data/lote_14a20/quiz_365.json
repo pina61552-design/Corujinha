@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_365",
+ "tipo": "multipla",
+ "titulo": "Quiz de Esportes: 15 perguntas, quantas você acerta?",
+ "tema": "Esportes",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 420,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Pegue papel e caneta: quinze perguntas de <b>esportes</b> para testar o seu conhecimento.",
+ "gancho_fala": "Pegue papel e caneta: quinze perguntas de esportes para testar o seu conhecimento.",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_365.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Esportes: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de esportes com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#esportes",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Quantos jogadores tem um time de vôlei em quadra?",
+   "opcoes": [
+    "Seis",
+    "Cinco",
+    "Sete",
+    "Oito"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quantos jogadores tem um time de vôlei em quadra? A, Seis. B, Cinco. C, Sete. D, Oito.",
+   "pergunta_fala": "Quantos jogadores tem um time de vôlei em quadra?",
+   "explicacao": "Os times giram de posição a cada vez que ganham o saque."
+  },
+  {
+   "pergunta": "Em que país nasceu o judô?",
+   "opcoes": [
+    "China",
+    "Japão",
+    "Coreia",
+    "Tailândia"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Em que país nasceu o judô? A, China. B, Japão. C, Coreia. D, Tailândia.",
+   "pergunta_fala": "Em que país nasceu o judô?",
+   "explicacao": "O judô foi criado por Jigoro Kano, em mil oitocentos e oitenta e dois."
+  },
+  {
+   "pergunta": "No vôlei de até cinco sets, quantos sets dão a vitória?",
+   "opcoes": [
+    "Dois",
+    "Quatro",
+    "Três",
+    "Cinco"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "No vôlei de até cinco sets, quantos sets dão a vitória? A, Dois. B, Quatro. C, Três. D, Cinco.",
+   "pergunta_fala": "No vôlei de até cinco sets, quantos sets dão a vitória?",
+   "explicacao": "O quinto set, se houver, é decidido até quinze pontos."
+  },
+  {
+   "pergunta": "Qual país sediou a Copa do Mundo de dois mil e catorze?",
+   "opcoes": [
+    "Alemanha",
+    "África do Sul",
+    "Rússia",
+    "Brasil"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual país sediou a Copa do Mundo de dois mil e catorze? A, Alemanha. B, África do Sul. C, Rússia. D, Brasil.",
+   "pergunta_fala": "Qual país sediou a Copa do Mundo de dois mil e catorze?",
+   "explicacao": "A final foi disputada no Maracanã, no Rio de Janeiro."
+  },
+  {
+   "pergunta": "Qual atleta tem mais medalhas de ouro olímpicas na história?",
+   "opcoes": [
+    "Michael Phelps",
+    "Usain Bolt",
+    "Carl Lewis",
+    "Mark Spitz"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual atleta tem mais medalhas de ouro olímpicas na história? A, Michael Phelps. B, Usain Bolt. C, Carl Lewis. D, Mark Spitz.",
+   "pergunta_fala": "Qual atleta tem mais medalhas de ouro olímpicas na história?",
+   "explicacao": "Phelps ganhou vinte e três medalhas de ouro na natação."
+  },
+  {
+   "pergunta": "Qual é a distância de uma maratona?",
+   "opcoes": [
+    "30 quilômetros",
+    "42 quilômetros",
+    "50 quilômetros",
+    "21 quilômetros"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é a distância de uma maratona? A, 30 quilômetros. B, 42 quilômetros. C, 50 quilômetros. D, 21 quilômetros.",
+   "pergunta_fala": "Qual é a distância de uma maratona?",
+   "explicacao": "A distância exata é de quarenta e dois quilômetros e cento e noventa e cinco metros."
+  },
+  {
+   "pergunta": "Em qual esporte se disputa o torneio de Roland Garros?",
+   "opcoes": [
+    "Golfe",
+    "Críquete",
+    "Tênis",
+    "Squash"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Em qual esporte se disputa o torneio de Roland Garros? A, Golfe. B, Críquete. C, Tênis. D, Squash.",
+   "pergunta_fala": "Em qual esporte se disputa o torneio de Roland Garros?",
+   "explicacao": "O piso de Roland Garros é de saibro, a terra batida."
+  },
+  {
+   "pergunta": "Quem venceu a primeira Copa do Mundo de futebol?",
+   "opcoes": [
+    "Brasil",
+    "Argentina",
+    "Itália",
+    "Uruguai"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem venceu a primeira Copa do Mundo de futebol? A, Brasil. B, Argentina. C, Itália. D, Uruguai.",
+   "pergunta_fala": "Quem venceu a primeira Copa do Mundo de futebol?",
+   "explicacao": "O Uruguai também sediou aquela primeira Copa."
+  },
+  {
+   "pergunta": "Quantos anéis tem a bandeira olímpica?",
+   "opcoes": [
+    "Cinco",
+    "Seis",
+    "Quatro",
+    "Sete"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quantos anéis tem a bandeira olímpica? A, Cinco. B, Seis. C, Quatro. D, Sete.",
+   "pergunta_fala": "Quantos anéis tem a bandeira olímpica?",
+   "explicacao": "Os cinco anéis representam os cinco continentes unidos."
+  },
+  {
+   "pergunta": "Qual esporte usa tacos e bolas pequenas em buracos?",
+   "opcoes": [
+    "Hóquei",
+    "Golfe",
+    "Beisebol",
+    "Polo"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual esporte usa tacos e bolas pequenas em buracos? A, Hóquei. B, Golfe. C, Beisebol. D, Polo.",
+   "pergunta_fala": "Qual esporte usa tacos e bolas pequenas em buracos?",
+   "explicacao": "O golfe nasceu na Escócia."
+  },
+  {
+   "pergunta": "Qual país tem mais títulos olímpicos de verão?",
+   "opcoes": [
+    "China",
+    "Rússia",
+    "Estados Unidos",
+    "Alemanha"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual país tem mais títulos olímpicos de verão? A, China. B, Rússia. C, Estados Unidos. D, Alemanha.",
+   "pergunta_fala": "Qual país tem mais títulos olímpicos de verão?",
+   "explicacao": "Os Estados Unidos lideram o quadro de medalhas de verão da história."
+  },
+  {
+   "pergunta": "Qual piloto brasileiro foi campeão em 1988, 1990 e 1991?",
+   "opcoes": [
+    "Nelson Piquet",
+    "Emerson Fittipaldi",
+    "Rubens Barrichello",
+    "Ayrton Senna"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual piloto brasileiro foi campeão em 1988, 1990 e 1991? A, Nelson Piquet. B, Emerson Fittipaldi. C, Rubens Barrichello. D, Ayrton Senna.",
+   "pergunta_fala": "Qual piloto brasileiro foi campeão em 1988, 1990 e 1991?",
+   "explicacao": "Senna conquistou o primeiro título em mil novecentos e oitenta e oito."
+  },
+  {
+   "pergunta": "Qual cidade sediou as Olimpíadas de dois mil e doze?",
+   "opcoes": [
+    "Londres",
+    "Pequim",
+    "Atenas",
+    "Paris"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual cidade sediou as Olimpíadas de dois mil e doze? A, Londres. B, Pequim. C, Atenas. D, Paris.",
+   "pergunta_fala": "Qual cidade sediou as Olimpíadas de dois mil e doze?",
+   "explicacao": "Londres foi a primeira cidade a sediar três edições dos Jogos de verão."
+  },
+  {
+   "pergunta": "Em qual esporte se usa a palavra ippon?",
+   "opcoes": [
+    "Caratê",
+    "Judô",
+    "Boxe",
+    "Esgrima"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Em qual esporte se usa a palavra ippon? A, Caratê. B, Judô. C, Boxe. D, Esgrima.",
+   "pergunta_fala": "Em qual esporte se usa a palavra ippon?",
+   "explicacao": "O ippon é o ponto máximo, que encerra o combate."
+  },
+  {
+   "pergunta": "Qual esporte se pratica numa piscina com gol e bola?",
+   "opcoes": [
+    "Nado sincronizado",
+    "Saltos ornamentais",
+    "Polo aquático",
+    "Maratona aquática"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual esporte se pratica numa piscina com gol e bola? A, Nado sincronizado. B, Saltos ornamentais. C, Polo aquático. D, Maratona aquática.",
+   "pergunta_fala": "Qual esporte se pratica numa piscina com gol e bola?",
+   "explicacao": "O polo aquático é um dos esportes olímpicos mais antigos."
+  }
+ ]
+}
