@@ -778,7 +778,8 @@
   "json": "data/lote_14a20/quiz_311.json",
   "formato": "9x16",
   "plataforma": "perfil",
-  "slot_utc": "2026-12-19T14:30:00Z"
+  "slot_utc": "2026-12-19T14:30:00Z",
+  "feito": "2026-12-12T14:01:14.024055+00:00"
  },
  {
   "quando_utc": "2026-12-12T14:30:00Z",
