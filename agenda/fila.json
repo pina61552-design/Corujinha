@@ -706,7 +706,8 @@
   "json": "data/lote_14a20/quiz_303.json",
   "formato": "9x16",
   "plataforma": "perfil",
-  "slot_utc": "2026-12-15T14:30:00Z"
+  "slot_utc": "2026-12-15T14:30:00Z",
+  "feito": "2026-12-12T10:01:19.596476+00:00"
  },
  {
   "quando_utc": "2026-12-12T10:30:00Z",
