@@ -1067,7 +1067,8 @@
   "acao": "publicar",
   "json": "data/lote_14a20/quiz_321.json",
   "destinos": "facebook_pagina",
-  "plataforma": "pagina"
+  "plataforma": "pagina",
+  "feito": "2026-12-14T15:30:45.609956+00:00"
  },
  {
   "quando_utc": "2026-12-12T14:33:28Z",
