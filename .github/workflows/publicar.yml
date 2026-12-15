@@ -10,6 +10,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Garantir a miniatura (cria automaticamente se faltar)
+        if: contains(inputs.destinos, 'youtube')
+        env: { GH_TOKEN: '${{ secrets.PUBLICAR_TOKEN }}' }
+        run: |
+          ID=$(python3 -c "import json;print(json.load(open('${{ inputs.json }}'))['video_id'])")
+          if curl -sfI "https://raw.githubusercontent.com/pina61552-design/corujinha-videos/main/miniaturas/$ID.jpg" >/dev/null; then
+            echo "miniatura de $ID ja existe"
+          else
+            echo "miniatura de $ID em falta: a criar"
+            pip install -q pillow
+            python3 scripts/miniatura.py "${{ inputs.json }}" "$ID.jpg"
+            bash scripts/subir_miniatura.sh "$ID.jpg" "$ID"
+            sleep 20
+          fi
       - name: Enviar ao Zapier
         env: { ZAPIER_HOOK: '${{ secrets.ZAPIER_HOOK }}' }
         run: |
