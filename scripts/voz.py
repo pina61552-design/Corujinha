@@ -59,18 +59,22 @@ def put(x, at):
     i = int(at * SR); buf[i:i + len(x)] += x[:len(buf) - i]
 falas = []; ev = {'whoosh': [0.0], 'tick': [], 'ding': [], 'fim': []}
 def fala(txt, x, at): falas.append((txt, at, len(x) / SR))
-put(h, 0.05); pos = ab / 1000; marcas = {'itens': []}
+put(h, 0.05); fala(HOOK, h, 0.05); pos = ab / 1000; marcas = {'itens': []}
 for it in its:
     put(it['q'], pos + LEAD); fala(V['conteudo'][len(marcas['itens'])]['pergunta_fala'], it['q'], pos + LEAD); ev['whoosh'].append(pos)
-    for o, off in zip(it['ops'], it['offs']): put(o, pos + off)
+    for j_, (o, off) in enumerate(zip(it['ops'], it['offs'])):
+        put(o, pos + off); fala('%s, %s.' % (LETRAS[j_], V['conteudo'][len(marcas['itens'])]['opcoes'][j_]), o, pos + off)
     marcas['itens'].append({'leitura_ms': it['leit'], 'revelacao_ms': it['rev'],
                             'opcoes_ms': [max(0, round((off - 0.06) * 1000)) for off in it['offs']]})
     t0 = pos + it['leit'] / 1000
     ev['tick'] += [t0 + j for j in range(it['cont'] // 1000)]
     pos += it['leit'] / 1000 + it['cont'] / 1000; ev['ding'].append(pos); put(it['r'], pos + 0.08)
-    if it['e'] is not None: put(it['e'], pos + 0.08 + len(it['r']) / SR + 0.30)   # curiosidade lida depois da resposta (só vídeos longos)
+    ic_ = len(marcas['itens']) - 1; ct_ = V['conteudo'][ic_]
+    fala('É a %s, %s!' % (ct_['correta'], ct_['opcoes'][LETRAS.index(ct_['correta'])]), it['r'], pos + 0.08)
+    if it['e'] is not None:
+        put(it['e'], pos + 0.08 + len(it['r']) / SR + 0.30); fala(ct_['explicacao'], it['e'], pos + 0.08 + len(it['r']) / SR + 0.30)   # curiosidade lida depois da resposta (só vídeos longos)
     pos += it['rev'] / 1000
-put(c, pos + 0.15); ev['fim'].append(pos)
+put(c, pos + 0.15); fala(CONC, c, pos + 0.15); ev['fim'].append(pos)
 marcas['abertura_ms'] = ab; marcas['final_ms'] = fin
 buf = buf[:int(total / 1000 * SR)]
 os.makedirs(os.path.join(RAIZ, 'data'), exist_ok=True); os.makedirs(os.path.join(RAIZ, 'out'), exist_ok=True)
@@ -121,12 +125,12 @@ L = ['[Script Info]', 'ScriptType: v4.00+', 'PlayResX: %d' % LW, 'PlayResY: %d' 
      'Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding',
      'Style: Leg,Inter,%d,&H0000E5FF,&H00FFFFFF,&H00201010,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,90,90,%d,1' % (FS, MV),
      '', '[Events]', 'Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text']
-for txt, at, dur in ([] if (H16 or V.get('categoria') == 'longo') else falas):   # 16:9: a barra inferior já mostra o texto; legendas ficavam por cima
+for txt, at, dur in falas:   # legendas em TODA a fala (abertura, pergunta, opcoes, resposta, curiosidade e final)
     pal = limpa(txt).replace('!', '! ').replace('?', '? ').split()
     pesos = [max(2, len(re.sub(r'\W', '', w))) for w in pal]; tot = float(sum(pesos)); acc = 0.0; partes = []
     for w, pe in zip(pal, pesos):
         cs = max(1, int(round(dur * 100 * pe / tot))); partes.append('{\\kf%d}%s' % (cs, w)); acc += pe
     # cada palavra "salta" (zoom 118% -> 100%) quando entra a cor de destaque
-    L.append('Dialogue: 0,%s,%s,Leg,,0,0,0,,{\\fad(120,160)}%s' % (t_ass(at), t_ass(at + dur + 0.25), ' '.join(partes)))
+    L.append('Dialogue: 0,%s,%s,Leg,,0,0,0,,{\\fad(120,160)}%s' % (t_ass(at), t_ass(at + dur + 0.06), ' '.join(partes)))
 open(os.path.join(RAIZ, 'out', 'legendas.ass'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 print('sfx e legendas gravados (%d falas, %d tiques, %d dings)' % (len(falas), len(ev['tick']), len(ev['ding'])))
