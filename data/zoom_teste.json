@@ -1,0 +1,149 @@
+{
+ "video_id": "quiz_499",
+ "tipo": "zoom",
+ "titulo": "Que animal é este?: Quiz de Zoom",
+ "tema": "Animais em Zoom",
+ "modelo": 6,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "misterio",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>animais</b> engana muita gente. Você cai nela?",
+ "gancho_fala": "A primeira pergunta de animais engana muita gente. Você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0b2a1f",
+  "b": "#14b87a",
+  "c": "#06170f",
+  "vidro": "rgba(80,220,160,.20)",
+  "sombra": "rgba(3,30,20,.6)"
+ },
+ "cor_tema": "#22C55E",
+ "conteudo": [
+  {
+   "imagem_prompt": "a plains zebra close-up showing black and white stripes, realistic wildlife photograph, natural light, sharp focus, vertical composition, the animal fills the entire frame edge to edge, rich texture everywhere, no text, no watermark, no logo",
+   "pergunta": "Que animal é este?",
+   "foco": {
+    "x": 0.25,
+    "y": 0.3
+   },
+   "zoom": [
+    3,
+    1.8,
+    1
+   ],
+   "resposta": "Zebra",
+   "opcoes": [
+    "Tigre",
+    "Zebra",
+    "Okapi"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "explicacao": "Cada zebra tem listras únicas, como uma impressão digital.",
+   "narracao": "Que animal é este? A, Tigre. B, Zebra. C, Okapi.",
+   "pergunta_fala": "Que animal é este?",
+   "imagem": "assets/geradas/quiz_499_1.jpg"
+  },
+  {
+   "imagem_prompt": "a pink flamingo close-up of neck and feathers, realistic wildlife photograph, natural light, sharp focus, vertical composition, the animal fills the entire frame edge to edge, rich texture everywhere, no text, no watermark, no logo",
+   "pergunta": "Que animal é este?",
+   "foco": {
+    "x": 0.75,
+    "y": 0.65
+   },
+   "zoom": [
+    3,
+    1.8,
+    1
+   ],
+   "resposta": "Flamingo",
+   "opcoes": [
+    "Garça",
+    "Pelicano",
+    "Flamingo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "explicacao": "A cor rosa do flamingo vem dos pigmentos da sua alimentação.",
+   "narracao": "Que animal é este? A, Garça. B, Pelicano. C, Flamingo.",
+   "pergunta_fala": "Que animal é este?",
+   "imagem": "assets/geradas/quiz_499_2.jpg"
+  },
+  {
+   "imagem_prompt": "a nine-banded armadillo close-up of its armored banded shell, realistic wildlife photograph, natural light, sharp focus, vertical composition, the animal fills the entire frame edge to edge, rich texture everywhere, no text, no watermark, no logo",
+   "pergunta": "Que animal é este?",
+   "foco": {
+    "x": 0.22,
+    "y": 0.72
+   },
+   "zoom": [
+    3,
+    1.8,
+    1
+   ],
+   "resposta": "Tatu",
+   "opcoes": [
+    "Tatu",
+    "Tartaruga",
+    "Pangolim"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "explicacao": "O tatu tem uma carapaça de placas ósseas com faixas móveis.",
+   "narracao": "Que animal é este? A, Tatu. B, Tartaruga. C, Pangolim.",
+   "pergunta_fala": "Que animal é este?",
+   "imagem": "assets/geradas/quiz_499_3.jpg"
+  },
+  {
+   "imagem_prompt": "an African elephant close-up of wrinkled gray skin, realistic wildlife photograph, natural light, sharp focus, vertical composition, the animal fills the entire frame edge to edge, rich texture everywhere, no text, no watermark, no logo",
+   "pergunta": "Que animal é este?",
+   "foco": {
+    "x": 0.78,
+    "y": 0.3
+   },
+   "zoom": [
+    3,
+    1.8,
+    1
+   ],
+   "resposta": "Elefante",
+   "opcoes": [
+    "Rinoceronte",
+    "Hipopótamo",
+    "Elefante"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "explicacao": "A pele enrugada ajuda o elefante a reter água e a se refrescar.",
+   "narracao": "Que animal é este? A, Rinoceronte. B, Hipopótamo. C, Elefante.",
+   "pergunta_fala": "Que animal é este?",
+   "imagem": "assets/geradas/quiz_499_4.jpg"
+  }
+ ],
+ "capa": {
+  "texto": "QUE ANIMAL É?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_499.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Que animal é este?: Quiz de Zoom",
+  "descricao": "Quiz de Zoom com animais. Será que você descobre só com um pedacinho da imagem?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#animais",
+   "#zoom"
+  ]
+ },
+ "conclusao_fala": "Nos animais em zoom, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "NEM SEMPRE A 1ª IDEIA É A CERTA",
+ "final_tipo": "4_resumo"
+}
