@@ -15,8 +15,8 @@
  "musica": "tensao",
  "musica_db": -18,
  "gancho": 3,
- "gancho_texto": "A primeira pergunta de <b>ciência</b> engana muita gente. Você cai nela?",
- "gancho_fala": "A primeira pergunta de ciência engana muita gente. Você cai nela?",
+ "gancho_texto": "A primeira pergunta de <b>ciência</b> engana muita gente. Será que você cai nela?",
+ "gancho_fala": "A primeira pergunta de ciência engana muita gente. Será que você cai nela?",
  "total_perguntas": 4,
  "paleta": {
   "a": "#0a1a3a",

@@ -16,8 +16,8 @@
  "musica": "curiosidade-leve",
  "musica_db": -18,
  "gancho": 3,
- "gancho_texto": "A primeira pergunta de <b>matemática</b> engana muita gente. Você cai nela?",
- "gancho_fala": "A primeira pergunta de matemática engana muita gente. Você cai nela?",
+ "gancho_texto": "A primeira pergunta de <b>matemática</b> engana muita gente. Será que você cai nela?",
+ "gancho_fala": "A primeira pergunta de matemática engana muita gente. Será que você cai nela?",
  "total_perguntas": 10,
  "paleta": {
   "a": "#032a3a",

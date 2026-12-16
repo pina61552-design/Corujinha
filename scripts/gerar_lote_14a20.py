@@ -25,7 +25,7 @@ from conteudo_14a20 import C
 
 GANCHOS = {1:("Poucas pessoas acertam as {N} perguntas de {T}. Será que você consegue?","VOCÊ ACERTA TUDO?","Poucas pessoas acertam as {N} perguntas de <b>{T}</b>. Será que você consegue?"),
  2:("Aposto que você erra pelo menos uma de {T}. Prove que estou errado!","APOSTO QUE VOCÊ ERRA","Aposto que você erra <b>pelo menos uma</b> de {T}. Prove que estou errado!"),
- 3:("A primeira pergunta de {T} engana muita gente. Você cai nela?","PEGADINHA NA 1ª","A primeira pergunta de <b>{T}</b> engana muita gente. Você cai nela?"),
+ 3:("A primeira pergunta de {T} engana muita gente. Será que você cai nela?","PEGADINHA NA 1ª","A primeira pergunta de <b>{T}</b> engana muita gente. Será que você cai nela?"),
  4:("Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!","5 SEGUNDOS. SEM ERROS.","Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!"),
  5:("Todo mundo se acha bom em {T}. Vamos ver se você é mesmo?","SERÁ QUE ERRA?","Todo mundo se acha bom em <b>{T}</b>. Vamos ver se você é mesmo?")}
 ordem_fin = [t for t in FIN if any(f['fala'] for f in FIN[t])]
