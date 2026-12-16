@@ -8,8 +8,11 @@
 
 /* ----- media (lado) ----- */
 .stage[data-formato="16x9"] .midia{flex:0 0 300px}
-.stage[data-formato="9x16"].tem-midia{--h-pergunta:150px;--h-opcao:104px}
-.stage[data-formato="9x16"].tem-midia .area-lado{height:360px;align-self:stretch}
+.stage[data-formato="9x16"].tem-midia{--h-pergunta:130px;--h-opcao:100px;--f-pergunta:54px;--f-opcao:46px;--gap:14px}
+.stage[data-formato="9x16"].tem-midia .area-header{display:none}
+.stage[data-formato="9x16"].tem-midia .opcoes.tres{grid-auto-rows:minmax(0,100px);align-content:start}
+.stage[data-formato="9x16"].tem-midia .opcao{min-height:100px}
+.stage[data-formato="9x16"].tem-midia .area-lado{height:610px;align-self:stretch}
 .stage[data-formato="9x16"].tem-midia .midia{height:100%;flex:1}
 .stage[data-formato="9x16"].tem-midia .timer-bar{display:none}
 .stage[data-formato="9x16"].tem-midia .cartao-pergunta{padding-top:18px;padding-bottom:18px}
@@ -48,11 +51,6 @@
 .zoom-rev{animation:zoomRev 1s ease-out both}
 @keyframes zoomRev{from{transform:scale(var(--z2,1))}to{transform:scale(1)}}
 /* zoom vertical com opções: a imagem é a estrela (caixa alta, sem cabeçalho, imagem a cobrir tudo) */
-.stage[data-formato="9x16"][data-modelo="6"].tem-midia{--h-pergunta:120px;--h-opcao:100px;--f-pergunta:54px;--f-opcao:46px;--gap:14px}
-.stage[data-formato="9x16"][data-modelo="6"].tem-midia .area-header{display:none}
-.stage[data-formato="9x16"][data-modelo="6"].tem-midia .area-lado{height:610px}
-.stage[data-formato="9x16"][data-modelo="6"].tem-midia .opcoes.tres{grid-auto-rows:minmax(0,100px);align-content:start}
-.stage[data-formato="9x16"][data-modelo="6"].tem-midia .opcao{min-height:100px}
 .zoom-ponto{position:absolute;right:16px;top:14px;z-index:3;font-weight:800;font-size:22px;padding:6px 16px;border-radius:999px;background:rgba(6,8,24,.6);color:#fff}
 
 /* ----- 7 bandeiras ----- */
@@ -133,13 +131,13 @@
 .stage[data-formato="16x9"] .resp-big{font-size:48px;padding:8px 44px;bottom:8px}
 
 /* ---- v3.3 · 9:16 com imagem: quadros e letras maiores, ocupando tudo o que fica acima do Corujinha (que começa por volta de y=1250) ---- */
-.stage[data-formato="9x16"][data-modelo="7"].tem-midia{--h-pergunta:140px;--h-opcao:138px;--f-pergunta:56px;--f-opcao:56px;--gap:16px}
+.stage[data-formato="9x16"][data-modelo="7"].tem-midia{--h-pergunta:140px;--h-opcao:118px;--f-pergunta:56px;--f-opcao:52px;--gap:14px}
 .stage[data-formato="9x16"][data-modelo="7"].tem-midia .area-header{display:none}
-.stage[data-formato="9x16"][data-modelo="7"].tem-midia .area-lado{height:330px}
-.stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcoes.tres{grid-auto-rows:minmax(0,138px);align-content:start;gap:14px}
-.stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao{min-height:138px;gap:22px;padding:0 30px 0 18px}
-.stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao .letra{width:102px;height:102px;font-size:60px;border-radius:28px}
-.stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao .texto{font-size:58px}
-.stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao .texto.sm{font-size:50px}
+.stage[data-formato="9x16"][data-modelo="7"].tem-midia .area-lado{height:610px}
+.stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcoes.tres{grid-auto-rows:minmax(0,118px);align-content:start;gap:14px}
+.stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao{min-height:118px;gap:22px;padding:0 30px 0 18px}
+.stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao .letra{width:90px;height:90px;font-size:54px;border-radius:26px}
+.stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao .texto{font-size:52px}
+.stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao .texto.sm{font-size:46px}
 .stage[data-formato="9x16"][data-modelo="7"].tem-midia .cartao-pergunta{padding:18px 40px 18px 50px}
 

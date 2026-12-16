@@ -28,7 +28,7 @@
  "cor_tema": "#22C55E",
  "conteudo": [
   {
-   "imagem_prompt": "extreme macro close-up photograph of keratin scales of a pangolin, realistic wildlife photography, natural light, sharp focus, vertical composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
+   "imagem_prompt": "extreme macro close-up photograph of keratin scales of a pangolin, realistic wildlife photography, natural light, sharp focus, horizontal landscape composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
    "pergunta": "Que animal é este?",
    "foco": {
     "x": 0.25,
@@ -53,7 +53,7 @@
    "imagem": "assets/geradas/quiz_499_1.jpg"
   },
   {
-   "imagem_prompt": "extreme macro close-up photograph of the striped orange and black beak of a toco toucan, realistic wildlife photography, natural light, sharp focus, vertical composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
+   "imagem_prompt": "extreme macro close-up photograph of the striped orange and black beak of a toco toucan, realistic wildlife photography, natural light, sharp focus, horizontal landscape composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
    "pergunta": "Que animal é este?",
    "foco": {
     "x": 0.72,
@@ -78,7 +78,7 @@
    "imagem": "assets/geradas/quiz_499_2.jpg"
   },
   {
-   "imagem_prompt": "extreme macro close-up photograph of the large yellow eye and feathered facial disc of an owl, realistic wildlife photography, natural light, sharp focus, vertical composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
+   "imagem_prompt": "extreme macro close-up photograph of the large yellow eye and feathered facial disc of an owl, realistic wildlife photography, natural light, sharp focus, horizontal landscape composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
    "pergunta": "Que animal é este?",
    "foco": {
     "x": 0.3,
@@ -103,7 +103,7 @@
    "imagem": "assets/geradas/quiz_499_3.jpg"
   },
   {
-   "imagem_prompt": "extreme macro close-up photograph of the transparent veined wing and compound eye of a dragonfly, realistic wildlife photography, natural light, sharp focus, vertical composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
+   "imagem_prompt": "extreme macro close-up photograph of the transparent veined wing and compound eye of a dragonfly, realistic wildlife photography, natural light, sharp focus, horizontal landscape composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
    "pergunta": "Que animal é este?",
    "foco": {
     "x": 0.75,
