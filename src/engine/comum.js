@@ -43,7 +43,7 @@
   function caixa(box, src, cls, dentro, imgCls) {
     const d = dim[src];
     if (!d) return falta(src);
-    const W = box.offsetWidth, H = box.offsetHeight, r = Math.min(W / d[0], H / d[1]), w = d[0] * r, h = d[1] * r;
+    const W = box.offsetWidth, H = box.offsetHeight, cobrir = /(^|\s)cobrir(\s|$)/.test(cls || ''), r = (cobrir ? Math.max : Math.min)(W / d[0], H / d[1]), w = d[0] * r, h = d[1] * r;
     return '<div class="fitbox ' + (cls || '') + '" style="left:' + ((W - w) / 2).toFixed(1) + 'px;top:' + ((H - h) / 2).toFixed(1) + 'px;width:' + w.toFixed(1) + 'px;height:' + h.toFixed(1) + 'px">' +
       '<img class="' + (imgCls || '') + '" src="' + url(src) + '" alt="">' + (dentro || '') + '</div>';
   }

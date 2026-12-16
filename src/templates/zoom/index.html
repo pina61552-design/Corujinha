@@ -16,7 +16,7 @@ const ABC = { tipo: 'tres', textos: (it) => it.opcoes, correta: idx };
 
 const comOp = !!(VIDEO.conteudo[0] && VIDEO.conteudo[0].opcoes);
 const zoomHTML = (it, i, c) => {
-  const html = c.caixa(c.box, it.imagem, 'zoom-0', '', '');
+  const html = c.caixa(c.box, it.imagem, 'zoom-0 cobrir', '', '');
   return comOp ? html + '<div class="zoom-ponto">🔍 zoom</div>'
     : '<div class="unica">' + html + '<div class="resp-big">' + c.esc(it.resposta) + '</div></div>';
 };
@@ -26,11 +26,12 @@ QF.criar({
   midia: comOp ? zoomHTML : null, grande: comOp ? null : zoomHTML, classeMidia: 'recorta',
   instrucao: (it, t) => 'Olha bem para o detalhe. Vou abrir um pouco mais. Tens <b>' + t + ' segundos</b>!',
   revelacao: (it, k) => comOp ? revABCD(it, k) : '<b>É: ' + it.resposta + '!</b> ' + (it.explicacao || ''),
-  aoMontar: (it) => { const fb = document.querySelector('.fitbox'); if (fb) fb.style.transformOrigin = (it.foco.x * 100) + '% ' + (it.foco.y * 100) + '%'; },
+  aoMontar: (it) => { const fb = document.querySelector('.fitbox'); if (!fb) return; fb.style.transformOrigin = (it.foco.x * 100) + '% ' + (it.foco.y * 100) + '%'; const z = it.zoom || [3, 1.8, 1]; fb.style.setProperty('--z0', z[0]); fb.style.setProperty('--z1', z[1]); fb.style.setProperty('--z2', z[2]); },
   aoFase: (f, local, it, c) => {
     const fb = document.querySelector('.fitbox'); if (!fb) return;
-    if (f.tipo === 'leitura') { fb.classList.add('zoom-0'); fb.classList.remove('zoom-1'); }
-    else { fb.classList.remove('zoom-0'); fb.classList.add('zoom-1'); fb.style.setProperty('--dur', (it.tempo || 8) + 's'); window.since(fb, c.cont.ini); }
+    if (f.tipo === 'leitura') { fb.classList.add('zoom-0'); fb.classList.remove('zoom-1', 'zoom-rev'); }
+    else if (f.tipo === 'revelacao') { fb.classList.remove('zoom-0', 'zoom-1'); fb.classList.add('zoom-rev'); window.since(fb, f.ini); }
+    else { fb.classList.remove('zoom-0', 'zoom-rev'); fb.classList.add('zoom-1'); fb.style.setProperty('--dur', (it.tempo || 8) + 's'); window.since(fb, c.cont.ini); }
   }
 });
 </script>

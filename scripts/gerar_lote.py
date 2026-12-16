@@ -48,6 +48,7 @@ C['S10'] = (7,'Bandeiras',[("mc","Mônaco","Mônaco","É quase igual à da Indon
 C['S11'] = (4,'Literatura Brasileira',[("Quem escreveu Dom Casmurro?","Machado de Assis","José de Alencar","Lima Barreto"),("Quem escreveu A Hora da Estrela?","Clarice Lispector","Cecília Meireles","Rachel de Queiroz"),("Qual livro de Guimarães Rosa é um clássico do sertão?","Grande Sertão: Veredas","Vidas Secas","O Quinze"),("Quem escreveu O Cortiço?","Aluísio Azevedo","Raul Pompeia","Lima Barreto")])
 C['S12'] = (3,'Matemática',[("Quanto é doze vezes doze?","144","124","164"),("Qual é a raiz quadrada de 169?","13","14","12"),("Qual é o próximo número primo depois de 23?","29","27","31"),("Quanto é 15 por cento de 240?","36","32","40")])
 
+from ganchos_variados import gancho_v
 GANCHOS = {1:("Poucas pessoas acertam as 4 perguntas de {T}. Será que você consegue?","VOCÊ ACERTA TUDO?","Poucas pessoas acertam as 4 perguntas de <b>{T}</b>. Será que você consegue?"),
  2:("Aposto que você erra pelo menos uma de {T}. Prove que estou errado!","APOSTO QUE VOCÊ ERRA","Aposto que você erra <b>pelo menos uma</b> de {T}. Prove que estou errado!"),
  3:("A primeira pergunta de {T} engana muita gente. Será que você cai nela?","PEGADINHA NA 1ª","A primeira pergunta de <b>{T}</b> engana muita gente. Será que você cai nela?"),
@@ -60,10 +61,10 @@ def final_fb(k, tema):
 
 def montar(vid, chave, plataforma, k):
     m, tema, itens = C[chave]; g = (k % 5) + 1; T = tema.lower()
-    v = {'video_id': vid, 'tipo': TIPO[m], 'titulo': GANCHOS[g][1].capitalize() + ': Quiz de ' + tema, 'tema': tema, 'modelo': m,
+    v = {'video_id': vid, 'tipo': TIPO[m], 'titulo': gancho_v(GANCHOS[g], g, k)[1].capitalize() + ': Quiz de ' + tema, 'tema': tema, 'modelo': m,
          'formato': ['9:16'], 'categoria': 'short', 'duracao_alvo_s': 60, 'lingua': 'pt-AO', 'lingua_ecra': 'pt-BR',
          'voz': 'Kokoro pm_alex', 'musica': MUS.get(m, 'curiosidade-leve'), 'musica_db': -18, 'gancho': g,
-         'gancho_texto': GANCHOS[g][2].replace('{T}', T), 'gancho_fala': GANCHOS[g][0].replace('{T}', T), 'total_perguntas': 4}
+         'gancho_texto': gancho_v(GANCHOS[g], g, k)[2].replace('{T}', T), 'gancho_fala': gancho_v(GANCHOS[g], g, k)[0].replace('{T}', T), 'total_perguntas': 4}
     if m == 14: v['voz_velocidade'] = 1.2
     p = PAL[k % len(PAL)]
     v['paleta'] = dict(zip(['a','b','c','vidro','sombra'], p)); v['cor_tema'] = COR[k % len(COR)]
@@ -102,7 +103,7 @@ def montar(vid, chave, plataforma, k):
         v['publicacao'] = {'titulo_youtube': v['titulo'], 'descricao': 'Quiz de %s em 1 minuto. Será que você acerta tudo? Segue o perfil: tem quiz novo todos os dias.' % tema,
                            'hashtags': ['#quiz', '#culturageral', '#desafio', '#' + re.sub(r'\W', '', tema.lower())]}
     if plataforma != 'perfil': v['duracao_livre'] = True; v['duracao_alvo_s'] = 75   # Pagina e YouTube Shorts: 50 a 90 s, nada se encurta
-    v['capa'] = {'texto': GANCHOS[g][1], 'cor': '#facc15', 'imagem': 'assets/capas/%s.png' % vid}
+    v['capa'] = {'texto': gancho_v(GANCHOS[g], g, k)[1], 'cor': '#facc15', 'imagem': 'assets/capas/%s.png' % vid}
     return v
 
 lista = []

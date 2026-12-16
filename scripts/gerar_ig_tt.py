@@ -14,6 +14,7 @@ PAL = [('#032a3a','#0f8a96','#04303f','rgba(40,200,210,.20)','rgba(2,30,40,.6)')
        ('#3a0a14','#d6284a','#2a050c','rgba(255,110,140,.20)','rgba(50,5,15,.6)'),('#0a1a3a','#2b6be2','#06122a','rgba(110,160,255,.20)','rgba(5,15,50,.6)')]
 COR = ['#F97316','#22D3EE','#FACC15','#10B981','#EC4899','#A855F7']
 MUS = ['curiosidade-leve', 'leve-divertida', 'curiosidade-leve', 'misterio', 'leve-divertida', 'tensao']
+from ganchos_variados import gancho_v
 G = {1: ("Poucas pessoas acertam as dez perguntas de {T}. Será que você consegue?", "VOCÊ ACERTA TUDO?", "Poucas pessoas acertam as dez perguntas de <b>{T}</b>. Será que você consegue?"),
      2: ("Aposto que você erra pelo menos uma de {T}. Prove que estou errado!", "APOSTO QUE VOCÊ ERRA", "Aposto que você erra <b>pelo menos uma</b> de {T}. Prove que estou errado!"),
      3: ("A primeira pergunta de {T} engana muita gente. Será que você cai nela?", "PEGADINHA NA 1ª", "A primeira pergunta de <b>{T}</b> engana muita gente. Será que você cai nela?"),
@@ -25,9 +26,9 @@ def final_fb(k, tema):
 indice = {}
 for k, (tema, m, itens) in enumerate(T):
     vid = 'quiz_%03d' % (401 + k); g = (k % 5) + 1; Tm = tema.lower(); p = PAL[k % 6]
-    v = {'video_id': vid, 'tipo': TIPO[m], 'titulo': G[g][1].capitalize() + ' Quiz de ' + tema, 'tema': tema, 'modelo': m, 'formato': ['9:16'],
+    v = {'video_id': vid, 'tipo': TIPO[m], 'titulo': gancho_v(G[g], g, k)[1].capitalize() + ' Quiz de ' + tema, 'tema': tema, 'modelo': m, 'formato': ['9:16'],
          'categoria': 'short', 'duracao_alvo_s': 150, 'duracao_livre': True, 'lingua': 'pt-AO', 'lingua_ecra': 'pt-BR', 'voz': 'Kokoro pm_alex',
-         'musica': MUS[k % 6], 'musica_db': -18, 'gancho': g, 'gancho_texto': G[g][2].replace('{T}', Tm), 'gancho_fala': G[g][0].replace('{T}', Tm),
+         'musica': MUS[k % 6], 'musica_db': -18, 'gancho': g, 'gancho_texto': gancho_v(G[g], g, k)[2].replace('{T}', Tm), 'gancho_fala': gancho_v(G[g], g, k)[0].replace('{T}', Tm),
          'total_perguntas': 10, 'paleta': dict(zip(['a','b','c','vidro','sombra'], p)), 'cor_tema': COR[k % 6]}
     cont = []
     for i, (q, ce, e1, e2) in enumerate(itens):
@@ -39,7 +40,7 @@ for k, (tema, m, itens) in enumerate(T):
     tag = '#' + re.sub(r'\W', '', tema.lower())
     v['publicacao'] = {'titulo_youtube': v['titulo'], 'descricao': 'Quiz de %s com 10 perguntas. Será que você acerta tudo?' % tema,
                        'hashtags': ['#quiz', '#culturageral', '#desafio', tag]}
-    v['capa'] = {'texto': G[g][1], 'cor': '#facc15', 'imagem': 'assets/capas/%s.png' % vid}
+    v['capa'] = {'texto': gancho_v(G[g], g, k)[1], 'cor': '#facc15', 'imagem': 'assets/capas/%s.png' % vid}
     json.dump(v, open(os.path.join(OUT, vid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     indice[vid] = {'tema': tema, 'modelo': m, 'plataformas': ['tiktok'] + (['instagram'] if k % 3 == 0 else [])}
 json.dump(indice, open(os.path.join(OUT, '_indice.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

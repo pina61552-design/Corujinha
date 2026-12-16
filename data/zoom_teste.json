@@ -15,8 +15,8 @@
  "musica": "misterio",
  "musica_db": -18,
  "gancho": 3,
- "gancho_texto": "A primeira pergunta de <b>animais</b> engana muita gente. Será que você cai nela?",
- "gancho_fala": "A primeira pergunta de animais engana muita gente. Será que você cai nela?",
+ "gancho_texto": "Só um <b>pedacinho</b> da imagem. Consegue descobrir qual é o animal?",
+ "gancho_fala": "Só um pedacinho da imagem. Consegue descobrir qual é o animal?",
  "total_perguntas": 4,
  "paleta": {
   "a": "#0b2a1f",
@@ -28,102 +28,102 @@
  "cor_tema": "#22C55E",
  "conteudo": [
   {
-   "imagem_prompt": "a plains zebra close-up showing black and white stripes, realistic wildlife photograph, natural light, sharp focus, vertical composition, the animal fills the entire frame edge to edge, rich texture everywhere, no text, no watermark, no logo",
+   "imagem_prompt": "extreme macro close-up photograph of keratin scales of a pangolin, realistic wildlife photography, natural light, sharp focus, vertical composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
    "pergunta": "Que animal é este?",
    "foco": {
     "x": 0.25,
     "y": 0.3
    },
    "zoom": [
-    3,
-    1.8,
-    1
+    8,
+    5,
+    2.6
    ],
-   "resposta": "Zebra",
+   "resposta": "Pangolim",
    "opcoes": [
-    "Tigre",
-    "Zebra",
-    "Okapi"
+    "Tatu",
+    "Pangolim",
+    "Tartaruga"
    ],
    "correta": "B",
    "tempo": 5,
-   "explicacao": "Cada zebra tem listras únicas, como uma impressão digital.",
-   "narracao": "Que animal é este? A, Tigre. B, Zebra. C, Okapi.",
+   "explicacao": "Os pangolins são os únicos mamíferos cobertos de escamas de queratina, a mesma substância das nossas unhas.",
+   "narracao": "Que animal é este? A, Tatu. B, Pangolim. C, Tartaruga.",
    "pergunta_fala": "Que animal é este?",
    "imagem": "assets/geradas/quiz_499_1.jpg"
   },
   {
-   "imagem_prompt": "a pink flamingo close-up of neck and feathers, realistic wildlife photograph, natural light, sharp focus, vertical composition, the animal fills the entire frame edge to edge, rich texture everywhere, no text, no watermark, no logo",
+   "imagem_prompt": "extreme macro close-up photograph of the striped orange and black beak of a toco toucan, realistic wildlife photography, natural light, sharp focus, vertical composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
    "pergunta": "Que animal é este?",
    "foco": {
-    "x": 0.75,
-    "y": 0.65
+    "x": 0.72,
+    "y": 0.3
    },
    "zoom": [
-    3,
-    1.8,
-    1
+    8,
+    5,
+    2.6
    ],
-   "resposta": "Flamingo",
+   "resposta": "Tucano",
    "opcoes": [
-    "Garça",
-    "Pelicano",
-    "Flamingo"
+    "Arara",
+    "Papagaio",
+    "Tucano"
    ],
    "correta": "C",
    "tempo": 5,
-   "explicacao": "A cor rosa do flamingo vem dos pigmentos da sua alimentação.",
-   "narracao": "Que animal é este? A, Garça. B, Pelicano. C, Flamingo.",
+   "explicacao": "O bico do tucano é grande, mas muito leve, e ajuda o pássaro a regular a temperatura do corpo.",
+   "narracao": "Que animal é este? A, Arara. B, Papagaio. C, Tucano.",
    "pergunta_fala": "Que animal é este?",
    "imagem": "assets/geradas/quiz_499_2.jpg"
   },
   {
-   "imagem_prompt": "a nine-banded armadillo close-up of its armored banded shell, realistic wildlife photograph, natural light, sharp focus, vertical composition, the animal fills the entire frame edge to edge, rich texture everywhere, no text, no watermark, no logo",
+   "imagem_prompt": "extreme macro close-up photograph of the large yellow eye and feathered facial disc of an owl, realistic wildlife photography, natural light, sharp focus, vertical composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
    "pergunta": "Que animal é este?",
    "foco": {
-    "x": 0.22,
-    "y": 0.72
+    "x": 0.3,
+    "y": 0.7
    },
    "zoom": [
-    3,
-    1.8,
-    1
+    8,
+    5,
+    2.6
    ],
-   "resposta": "Tatu",
+   "resposta": "Coruja",
    "opcoes": [
-    "Tatu",
-    "Tartaruga",
-    "Pangolim"
+    "Coruja",
+    "Falcão",
+    "Gavião"
    ],
    "correta": "A",
    "tempo": 5,
-   "explicacao": "O tatu tem uma carapaça de placas ósseas com faixas móveis.",
-   "narracao": "Que animal é este? A, Tatu. B, Tartaruga. C, Pangolim.",
+   "explicacao": "As corujas não mexem os olhos: giram a cabeça até 270 graus para olhar em volta.",
+   "narracao": "Que animal é este? A, Coruja. B, Falcão. C, Gavião.",
    "pergunta_fala": "Que animal é este?",
    "imagem": "assets/geradas/quiz_499_3.jpg"
   },
   {
-   "imagem_prompt": "an African elephant close-up of wrinkled gray skin, realistic wildlife photograph, natural light, sharp focus, vertical composition, the animal fills the entire frame edge to edge, rich texture everywhere, no text, no watermark, no logo",
+   "imagem_prompt": "extreme macro close-up photograph of the transparent veined wing and compound eye of a dragonfly, realistic wildlife photography, natural light, sharp focus, vertical composition, detail fills the entire frame edge to edge, rich texture everywhere, the whole animal is NOT visible, no text, no watermark, no logo",
    "pergunta": "Que animal é este?",
    "foco": {
-    "x": 0.78,
-    "y": 0.3
+    "x": 0.75,
+    "y": 0.7
    },
    "zoom": [
-    3,
-    1.8,
-    1
+    8,
+    5,
+    2.6
    ],
-   "resposta": "Elefante",
+   "resposta": "Libélula",
    "opcoes": [
-    "Rinoceronte",
-    "Hipopótamo",
-    "Elefante"
+    "Mosca",
+    "Libélula",
+    "Abelha"
    ],
-   "correta": "C",
+   "correta": "B",
    "tempo": 5,
-   "explicacao": "A pele enrugada ajuda o elefante a reter água e a se refrescar.",
-   "narracao": "Que animal é este? A, Rinoceronte. B, Hipopótamo. C, Elefante.",
+   "explicacao": "A libélula tem olhos compostos e consegue voar para trás e parar no ar.",
+   "narracao": "Que animal é este? A, Mosca. B, Libélula. C, Abelha.",
    "pergunta_fala": "Que animal é este?",
    "imagem": "assets/geradas/quiz_499_4.jpg"
   }
@@ -135,7 +135,7 @@
  },
  "publicacao": {
   "titulo_youtube": "Que animal é este?: Quiz de Zoom",
-  "descricao": "Quiz de Zoom com animais. Será que você descobre só com um pedacinho da imagem?",
+  "descricao": "Quiz de Zoom com animais. Você descobre o animal só com um pedacinho da imagem?",
   "hashtags": [
    "#quiz",
    "#culturageral",

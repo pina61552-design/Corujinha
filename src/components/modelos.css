@@ -42,9 +42,17 @@
 
 /* ----- 6 zoom ----- */
 .midia.recorta{overflow:hidden}
-.zoom-0{transform:scale(3)}
+.zoom-0{transform:scale(var(--z0,3))}
 .zoom-1{animation:zoomAbrir var(--dur) linear both}
-@keyframes zoomAbrir{0%{transform:scale(3)}50%{transform:scale(1.8)}100%{transform:scale(1)}}
+@keyframes zoomAbrir{0%{transform:scale(var(--z0,3))}50%{transform:scale(var(--z1,1.8))}100%{transform:scale(var(--z2,1))}}
+.zoom-rev{animation:zoomRev 1s ease-out both}
+@keyframes zoomRev{from{transform:scale(var(--z2,1))}to{transform:scale(1)}}
+/* zoom vertical com opções: a imagem é a estrela (caixa alta, sem cabeçalho, imagem a cobrir tudo) */
+.stage[data-formato="9x16"][data-modelo="6"].tem-midia{--h-pergunta:120px;--h-opcao:100px;--f-pergunta:54px;--f-opcao:46px;--gap:14px}
+.stage[data-formato="9x16"][data-modelo="6"].tem-midia .area-header{display:none}
+.stage[data-formato="9x16"][data-modelo="6"].tem-midia .area-lado{height:610px}
+.stage[data-formato="9x16"][data-modelo="6"].tem-midia .opcoes.tres{grid-auto-rows:minmax(0,100px);align-content:start}
+.stage[data-formato="9x16"][data-modelo="6"].tem-midia .opcao{min-height:100px}
 .zoom-ponto{position:absolute;right:16px;top:14px;z-index:3;font-weight:800;font-size:22px;padding:6px 16px;border-radius:999px;background:rgba(6,8,24,.6);color:#fff}
 
 /* ----- 7 bandeiras ----- */

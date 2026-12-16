@@ -121,8 +121,8 @@ const REGRAS = {
     }
     if (it.zoom !== undefined) {
       const z = it.zoom;
-      if (!Array.isArray(z) || z.length !== 3 || z[0] !== 3 || z[1] !== 1.8 || z[2] !== 1) {
-        err(`${p} "zoom" tem de ser [3, 1.8, 1].`);
+      if (!Array.isArray(z) || z.length !== 3 || z.some((n) => typeof n !== 'number' || n < 1 || n > 12) || !(z[0] >= z[1] && z[1] >= z[2])) {
+        err(`${p} "zoom" tem de ser [inicio, meio, fim] decrescente entre 1 e 12 (ex.: [3, 1.8, 1] ou [8, 5, 2.6]).`);
       }
     }
     if (it.opcoes !== undefined && opcoes(it, 3, p, err)) coerencia(it, 'resposta', p, err);
