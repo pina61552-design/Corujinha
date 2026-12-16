@@ -1313,7 +1313,8 @@
   "acao": "publicar",
   "json": "data/lote_14a20/quiz_363.json",
   "destinos": "youtube",
-  "plataforma": "youtube"
+  "plataforma": "youtube",
+  "feito": "2026-12-16T18:01:18.961374+00:00"
  },
  {
   "quando_utc": "2026-12-12T14:33:28Z",
