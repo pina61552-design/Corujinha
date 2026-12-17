@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Voz neural gratuita (Microsoft Edge TTS, pt-BR) com entoacao natural de ? e !.
 sintetizar(k, texto, velocidade) -> numpy float32 (24 kHz), mesma interface do voz_expressiva (k e ignorado).
-Variaveis de ambiente: VOZ_EDGE (padrao pt-BR-ThalitaMultilingualNeural)."""
+Variaveis de ambiente: VOZ_EDGE (padrao pt-BR-AntonioNeural)."""
 import os, re, asyncio, subprocess, tempfile, numpy as np, soundfile as sf
 import edge_tts
 SR = 24000
-VOZ = os.environ.get('VOZ_EDGE', 'pt-BR-ThalitaMultilingualNeural')
+VOZ = os.environ.get('VOZ_EDGE', 'pt-BR-AntonioNeural')
 def _pct(x): return '%+d%%' % round(x)
 def _hz(x): return '%+dHz' % round(x)
 async def _tts(txt, voz, rate, pitch, vol, arq):

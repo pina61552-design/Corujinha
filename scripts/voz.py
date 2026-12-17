@@ -9,7 +9,9 @@ import json, sys, os, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 from pedalboard import Pedalboard, HighpassFilter, Compressor, Reverb, Limiter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import voz_expressiva   # entoacao de ? e !, pronuncia corrigida, vozes misturadas
+import voz_expressiva   # reserva: Kokoro com entoacao de ? e !
+import voz_edge   # voz neural Edge (pt-BR-AntonioNeural), entoacao natural de ? e !
+MOTOR = os.environ.get('MOTOR_VOZ', 'edge')   # 'edge' (padrao) ou 'kokoro'
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 V = json.load(open(sys.argv[1]))
@@ -18,6 +20,9 @@ k = Kokoro(os.path.join(RAIZ, 'rig', 'kokoro.onnx'), os.path.join(RAIZ, 'rig', '
 LETRAS = 'ABCD'
 
 def clip(txt, speed):
+    if MOTOR == 'edge':
+        try: return voz_edge.sintetizar(k, txt, speed)
+        except Exception as e: print('AVISO: Edge falhou (%r); a usar Kokoro' % (e,))
     return voz_expressiva.sintetizar(k, txt, speed)
 
 HOOK = V['gancho_fala']; CONC = V['conclusao_fala']
