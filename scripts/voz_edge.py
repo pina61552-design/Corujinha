@@ -23,8 +23,12 @@ def _frase(f, speed, voz):
             try: asyncio.run(_tts(f, voz, _pct(rate), _hz(pitch), vol, mp3)); break
             except Exception:
                 if t == 3: raise
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp3, '-ac', '1', '-ar', str(SR), wav], check=True)
-        s, _ = sf.read(wav, dtype='float32')
+        s, sr0 = sf.read(mp3, dtype='float32')   # libsndfile le mp3 (a Edge devolve 24 kHz mono)
+        if s.ndim > 1: s = s.mean(axis=1)
+        if sr0 != SR:
+            from scipy.signal import resample_poly
+            from math import gcd
+            g = gcd(SR, sr0); s = resample_poly(s, SR // g, sr0 // g).astype(np.float32)
     idx = np.where(np.abs(s) > 0.012)[0]
     if len(idx): s = s[max(0, idx[0] - int(.03 * SR)):min(len(s), idx[-1] + int(.06 * SR))]
     return s.astype(np.float32)
