@@ -1,0 +1,28 @@
+name: Teste de vozes
+on:
+  workflow_dispatch:
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q edge-tts kokoro-onnx num2words soundfile numpy pedalboard
+      - uses: actions/cache@v4
+        id: modelo
+        with:
+          path: |
+            rig/kokoro.onnx
+            rig/voices.bin
+          key: kokoro-v1.0
+      - if: steps.modelo.outputs.cache-hit != 'true'
+        run: |
+          curl -sL -o rig/kokoro.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sL -o rig/voices.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - run: python3 scripts/teste_voz.py
+      - name: Publicar numa Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "teste-voz-${{ github.run_id }}" out_teste/*.wav --repo "${{ github.repository }}" --title "Teste de vozes ${{ github.run_id }}" --notes "Kokoro atual vs Edge neural"
