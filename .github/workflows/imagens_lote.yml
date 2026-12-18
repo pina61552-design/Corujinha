@@ -1,0 +1,51 @@
+name: Fotos realistas das miniaturas (lote, FLUX.2 Klein)
+on:
+  workflow_dispatch:
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - run: gh release view fotos-miniaturas --repo "${{ github.repository }}" >/dev/null 2>&1 || gh release create fotos-miniaturas --repo "${{ github.repository }}" --title "Fotos das miniaturas" --notes "Fotos realistas FLUX (1080x1920) para as miniaturas"
+  gerar:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions: { contents: write }
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        item:
+          - { id: multipla, p: "realistic photo of a glowing golden question mark made of light floating above an old open book in a dark library, cinematic, shallow depth of field, vertical" }
+          - { id: vf, p: "realistic photo of a man's hand flipping a shiny gold coin in the air against a dark blue studio background, dramatic lighting, sharp focus, vertical" }
+          - { id: niveis, p: "realistic photo of a stone staircase climbing up a mountain to a bright sunrise summit, epic landscape, dramatic light, vertical" }
+          - { id: geografia, p: "realistic photo of a vintage wooden globe on a desk next to an old compass and map, warm light, shallow depth of field, vertical" }
+          - { id: historia, p: "realistic photo of the Roman Colosseum at golden hour, dramatic sky, wide angle, vertical" }
+          - { id: fisica, p: "realistic photo of a bright blue lightning bolt over a dark stormy sky, long exposure, vertical" }
+          - { id: quimica, p: "realistic photo of colorful glowing chemistry flasks with bubbling liquids in a dark laboratory, cinematic, vertical" }
+          - { id: informatica, p: "realistic macro photo of a green circuit board with glowing blue lights and a microchip, shallow depth of field, vertical" }
+          - { id: logotipo, p: "realistic photo of a colorful abstract bokeh of blurred city neon lights, out of focus, vibrant pink and blue, vertical" }
+          - { id: erro, p: "realistic photo of a detective magnifying glass over a wooden table with scattered puzzle pieces, warm light, sharp focus, vertical" }
+          - { id: palavra, p: "realistic photo of an old typewriter with a blank sheet of paper, warm moody light, shallow depth of field, vertical" }
+          - { id: personalidade, p: "realistic photo of a colorful chameleon on a branch, sharp focus, green background bokeh, vertical" }
+          - { id: quemsou, p: "realistic photo of a mysterious silhouette of a person standing in thick fog with a spotlight behind, cinematic, vertical" }
+          - { id: relampago, p: "realistic photo of a silver stopwatch with a lightning bolt of electric blue light behind it, dark background, dramatic, vertical" }
+          - { id: vm, p: "realistic photo of two wooden doors side by side, one glowing green and one glowing red, in a dark corridor, cinematic, vertical" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow numpy
+      - uses: actions/cache@v4
+        with: { path: .sd, key: sd-flux2-klein-v2 }
+      - name: Instalar (so demora na 1a vez)
+        run: bash scripts/instalar_sd.sh 2>&1 | tail -5
+      - name: Gerar
+        run: |
+          mkdir -p assets/geradas
+          python3 scripts/imagem_local.py "${{ matrix.item.p }}" "assets/geradas/${{ matrix.item.id }}.jpg" 1080x1920 7
+      - name: Publicar
+        if: always()
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          [ -f "assets/geradas/${{ matrix.item.id }}.jpg" ] && gh release upload fotos-miniaturas "assets/geradas/${{ matrix.item.id }}.jpg" --clobber --repo "${{ github.repository }}"
