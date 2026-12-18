@@ -1483,7 +1483,8 @@
   "acao": "publicar",
   "json": "data/lote_14a20/quiz_349.json",
   "destinos": "youtube",
-  "plataforma": "youtube"
+  "plataforma": "youtube",
+  "feito": "2026-12-18T15:01:07.921732+00:00"
  },
  {
   "quando_utc": "2026-12-18T15:30:00Z",
