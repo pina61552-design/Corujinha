@@ -85,6 +85,12 @@ const REGRAS = {
     if (!txt(it.pergunta)) return err(`${p} falta "pergunta".`);
     if (palavras(it.pergunta) > 12) err(`${p} a pergunta tem ${palavras(it.pergunta)} palavras (máximo 12).`);
     if (!opcoes(it, v.categoria === 'longo' ? 4 : 3, p, err)) return;   // longo (YouTube/Página): 4 opções
+    if (txt(it.imagem_prompt) || txt(it.imagem)) {   // imagem opcional: nunca pode dar a resposta
+      const pr = norm(it.imagem_prompt || '').replace(/[^a-z0-9 ]/g, ' ');
+      const ops = it.opcoes.map((o) => norm(o).replace(/[^a-z0-9 ]/g, ' ').trim()).filter((o) => o.length > 2);
+      ops.forEach((o) => { if ((' ' + pr + ' ').includes(' ' + o + ' ')) err(`${p} o "imagem_prompt" contém a opção "${o}": a imagem não pode dar a resposta.`); });
+      if (/\b(answer|correct|label|caption|text)\b/.test(pr) && !/no text/.test(pr)) err(`${p} o "imagem_prompt" não deve pedir texto/legendas na imagem.`);
+    }
     it.opcoes.forEach((o) => {
       if (palavras(o) > 3) err(`${p} a opção "${o}" tem mais de 3 palavras.`);
       if (/todas as anteriores|nenhuma das anteriores/i.test(o)) err(`${p} nunca uses "todas as anteriores".`);

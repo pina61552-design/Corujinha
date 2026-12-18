@@ -66,7 +66,10 @@ async function main() {
 
   /* 3) página: o template + sprite da Corujinha */
   const dirTpl = path.join(RAIZ, 'src', 'templates', MODELOS[video.modelo]);
-  const htmlTpl = path.join(dirTpl, 'index.html');
+  let htmlTpl = path.join(dirTpl, 'index.html');
+  /* imagem opcional por pergunta: se alguma pergunta tiver imagem (ou imagem_prompt), usa index_imagem.html quando existir */
+  const htmlImg = path.join(dirTpl, 'index_imagem.html');
+  if (fs.existsSync(htmlImg) && (video.conteudo || []).some((q) => q && (q.imagem || q.imagem_prompt))) htmlTpl = htmlImg;
   if (!fs.existsSync(htmlTpl)) { console.error(`❌ O template do modelo ${video.modelo} (${MODELOS[video.modelo]}) ainda não existe.`); process.exit(1); }
   const sprite = fs.readFileSync(path.join(RAIZ, 'assets', 'marca', 'corujinha_sprite.html'), 'utf8');
   const tmp = path.join(dirTpl, `_render_${formato}.html`);

@@ -8,7 +8,7 @@ import json, os, sys, time, urllib.parse, urllib.request, urllib.error
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F = sys.argv[1]; V = json.load(open(F)); VID = V['video_id']; mudou = False
 # modelos com caixa de imagem larga no ecra vertical (sombra 5, zoom 6, logotipo 9): imagem em paisagem (1,75:1), enche a caixa sem ficar pequena
-_pais = V.get('modelo') in (5, 6, 9) and '9:16' in (V.get('formato') or ['9:16'])
+_pais = V.get('modelo') in (1, 5, 6, 9) and '9:16' in (V.get('formato') or ['9:16'])
 LARG, ALT = int(os.environ.get('IMG_L', 1792 if _pais else 1152)), int(os.environ.get('IMG_A', 1024 if _pais else 2048))
 os.makedirs(os.path.join(RAIZ, 'assets', 'geradas'), exist_ok=True)
 

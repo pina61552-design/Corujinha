@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="UTF-8"><title>Modelo 1 · Múltipla escolha (com imagem opcional)</title>
+<link rel="stylesheet" href="../../components/base.css"><link rel="stylesheet" href="../../components/header.css">
+<link rel="stylesheet" href="../../components/timer.css"><link rel="stylesheet" href="../../components/options.css">
+<link rel="stylesheet" href="../../components/reveal.css"><link rel="stylesheet" href="../../components/progress.css">
+<link rel="stylesheet" href="../../components/cenas.css"><link rel="stylesheet" href="../../components/modelos.css">
+</head><body>
+<!--CORUJINHA_SPRITE-->
+<div class="stage" id="stage" data-formato="16x9"></div>
+<script src="../../engine/comum.js"></script>
+<script>
+/* Modelo 1 · Múltipla escolha com IMAGEM OPCIONAL por pergunta.
+   Perguntas com "imagem" mostram a foto por cima das opções; sem "imagem" o ecrã fica como no modelo 1 normal.
+   A imagem nunca pode dar a resposta (o validador recusa imagem_prompt que contenha a resposta ou as opções). */
+const abcd = window.VIDEO && window.VIDEO.categoria === 'longo';
+QF.criar({
+  opcoes: { tipo: abcd ? 'abcd' : 'tres', textos: (it) => it.opcoes, correta: (it) => 'ABCD'.indexOf(it.correta) },
+  midia: (it, i, c) => c.caixa(c.box, it.imagem, 'cobrir', ''), classeMidia: 'recorta',
+  temMidia: (it) => !!it.imagem,
+  revelacao: (it, k) => '<b>Resposta certa: ' + it.correta + ' — ' + it.opcoes[k] + '.</b> ' + (it.explicacao || '')
+});
+</script>
+<script src="../../engine/player.js" defer></script>
+</body></html>

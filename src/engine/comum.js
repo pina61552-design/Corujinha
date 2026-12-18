@@ -76,7 +76,8 @@
     const stage = $('stage');
     stage.innerHTML = ESQUELETO;
     stage.dataset.modelo = V.modelo;
-    if (cfg.midia) stage.classList.add('tem-midia');
+    const temM = (it) => !!cfg.midia && (!cfg.temMidia || !!cfg.temMidia(it));   // cfg.temMidia: imagem opcional por pergunta
+    if (cfg.midia && !cfg.temMidia) stage.classList.add('tem-midia');
     if (cfg.classe) stage.classList.add(cfg.classe);
     const opc = cfg.opcoes || { tipo: 'tres' };
     const FASES = TL.fases;
@@ -113,10 +114,11 @@
         const tempo = it.tempo || 5;
         t.style.cssText = '--total:' + tempo + ';--dur:' + tempo + 's;--seg:' + tempo;
         const mid = $('midia');
-        mid.style.display = cfg.midia ? '' : 'none';
+        if (cfg.temMidia) stage.classList.toggle('tem-midia', temM(it));
+        mid.style.display = temM(it) ? '' : 'none';
         mid.className = 'midia ' + (cfg.classeMidia || '');
         mid.innerHTML = '';
-        if (cfg.midia) mid.innerHTML = cfg.midia(it, i, Object.assign({ box: mid }, ctx)) || '';
+        if (temM(it)) mid.innerHTML = cfg.midia(it, i, Object.assign({ box: mid }, ctx)) || '';
         if (opc.tipo === 'none' && cfg.grande) op.innerHTML = cfg.grande(it, i, Object.assign({ box: op }, ctx)) || '';
         $('prog').className = 'progresso ' + (cfg.prog || 'pontos');
         $('prog').innerHTML = (cfg.rotuloProg ? '<span class="rotulo">' + cfg.rotuloProg(i, n, it) + '</span>' : '<span class="rotulo"></span>') +

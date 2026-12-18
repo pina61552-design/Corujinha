@@ -1,0 +1,134 @@
+{
+ "video_id": "quiz_501",
+ "tipo": "multipla",
+ "titulo": "Teste: quiz com imagens e legendas",
+ "tema": "Curiosidades",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Kokoro pm_alex",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>curiosidades</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de curiosidades. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior animal terrestre?",
+   "opcoes": [
+    "Girafa",
+    "Elefante",
+    "Rinoceronte"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o maior animal terrestre? A, Girafa. B, Elefante. C, Rinoceronte.",
+   "pergunta_fala": "Qual é o maior animal terrestre?",
+   "explicacao": "O elefante-africano pode passar de seis toneladas.",
+   "imagem_prompt": "wide African savanna landscape at sunrise, dry grass and acacia trees, empty of animals, realistic photo, landscape"
+  },
+  {
+   "pergunta": "Qual planeta é conhecido como planeta vermelho?",
+   "opcoes": [
+    "Vênus",
+    "Júpiter",
+    "Marte"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual planeta é conhecido como planeta vermelho? A, Vênus. B, Júpiter. C, Marte.",
+   "pergunta_fala": "Qual planeta é conhecido como planeta vermelho?",
+   "explicacao": "Marte é vermelho por causa do óxido de ferro no solo.",
+   "imagem_prompt": "realistic photo of a starry night sky over a quiet desert with a telescope on a tripod, landscape, no text"
+  },
+  {
+   "pergunta": "Em que continente fica o Egito?",
+   "opcoes": [
+    "Ásia",
+    "África",
+    "Europa"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em que continente fica o Egito? A, Ásia. B, África. C, Europa.",
+   "pergunta_fala": "Em que continente fica o Egito?",
+   "explicacao": "O Egito fica no nordeste da África.",
+   "imagem_prompt": "realistic photo of ancient sandstone temple columns in a sunny desert, blue sky, landscape, no text"
+  },
+  {
+   "pergunta": "Quantos lados tem um hexágono?",
+   "opcoes": [
+    "Cinco",
+    "Seis",
+    "Oito"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos lados tem um hexágono? A, Cinco. B, Seis. C, Oito.",
+   "pergunta_fala": "Quantos lados tem um hexágono?",
+   "explicacao": "Hexa vem do grego e quer dizer seis.",
+   "imagem_prompt": "realistic photo of a classroom chalkboard with chalk and a ruler on the ledge, blurred background, landscape, no text"
+  },
+  {
+   "pergunta": "Qual é o maior oceano do mundo?",
+   "opcoes": [
+    "Atlântico",
+    "Pacífico",
+    "Índico"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o maior oceano do mundo? A, Atlântico. B, Pacífico. C, Índico.",
+   "pergunta_fala": "Qual é o maior oceano do mundo?",
+   "explicacao": "O Pacífico cobre cerca de um terço da superfície da Terra.",
+   "imagem_prompt": "realistic photo of an empty sandy beach at sunrise looking at the sea horizon, soft light, landscape, no text"
+  },
+  {
+   "pergunta": "Quem pintou a Mona Lisa?",
+   "opcoes": [
+    "Van Gogh",
+    "Picasso",
+    "Leonardo da Vinci"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem pintou a Mona Lisa? A, Van Gogh. B, Picasso. C, Leonardo da Vinci.",
+   "pergunta_fala": "Quem pintou a Mona Lisa?",
+   "explicacao": "Leonardo da Vinci pintou a obra no início do século dezesseis.",
+   "imagem_prompt": "realistic photo of an empty art museum gallery with soft light and blurred framed paintings, landscape, no text"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de América do Sul",
+  "descricao": "Quiz de América do Sul. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#américadosul"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_501.png"
+ }
+}
