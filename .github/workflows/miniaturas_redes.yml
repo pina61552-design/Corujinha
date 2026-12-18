@@ -1,0 +1,25 @@
+name: Miniaturas realistas por rede
+on:
+  workflow_dispatch:
+    inputs:
+      jsons: { description: 'JSON separados por espaco (vazio = todos os JSON de data/lote_14a20 e data/lote_ig_tt_14a19)', required: false, default: '' }
+      rede: { description: 'pagina, instagram, tiktok, youtube, perfil ou todas', required: false, default: 'todas' }
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: gh release download fotos-miniaturas --repo "${{ github.repository }}" --pattern '*.jpg' --dir .fotos
+      - run: |
+          LISTA="${{ inputs.jsons }}"
+          [ -z "$LISTA" ] && LISTA=$(ls data/lote_14a20/quiz_*.json data/lote_ig_tt_14a19/quiz_*.json 2>/dev/null)
+          for J in $LISTA; do python3 scripts/miniatura_real.py "$J" --rede "${{ inputs.rede }}" --saida out || echo "aviso: falhou $J"; done
+          ls out | wc -l
+      - run: |
+          gh release view miniaturas-redes --repo "${{ github.repository }}" >/dev/null 2>&1 || gh release create miniaturas-redes --repo "${{ github.repository }}" --title "Miniaturas por rede" --notes "Miniaturas realistas por rede (video_id_rede.jpg)"
+          gh release upload miniaturas-redes out/*.jpg --repo "${{ github.repository }}" --clobber
+      - uses: actions/upload-artifact@v4
+        with: { name: miniaturas-redes, path: out }
