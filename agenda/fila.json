@@ -1652,6 +1652,7 @@
   "acao": "publicar",
   "json": "data/lote_14a20/quiz_386.json",
   "destinos": "facebook_pagina",
-  "plataforma": "pagina"
+  "plataforma": "pagina",
+  "feito": "2026-12-19T22:30:41.704614+00:00"
  }
 ]
