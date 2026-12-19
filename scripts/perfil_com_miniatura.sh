@@ -2,7 +2,7 @@
 # Poe a miniatura (versao "perfil") no INICIO do video, para publicar no perfil pessoal do Facebook
 # (o perfil nao tem acao de capa). Uso: scripts/perfil_com_miniatura.sh video.mp4 miniatura.jpg saida.mp4 [segundos]
 set -e
-V="$1"; M="$2"; S="$3"; D="${4:-1.2}"
+V="$1"; M="$2"; S="$3"; D="${4:-3}"
 W=$(ffprobe -v error -select_streams v:0 -show_entries stream=width -of default=nw=1:nk=1 "$V" | head -1)
 H=$(ffprobe -v error -select_streams v:0 -show_entries stream=height -of default=nw=1:nk=1 "$V" | head -1)
 FPS=$(ffprobe -v error -select_streams v:0 -show_entries stream=r_frame_rate -of default=nw=1:nk=1 "$V" | head -1)

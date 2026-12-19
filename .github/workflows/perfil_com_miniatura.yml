@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       ids: { description: 'video_id separados por espaco (ex. quiz_301 quiz_302)', required: true, default: 'quiz_301' }
-      segundos: { description: 'Duracao da miniatura no inicio (s)', required: false, default: '1.2' }
+      segundos: { description: 'Duracao da miniatura no inicio (s)', required: false, default: '3' }
 jobs:
   juntar:
     runs-on: ubuntu-latest
