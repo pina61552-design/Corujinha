@@ -17,8 +17,9 @@ const ABC = { tipo: 'tres', textos: (it) => it.opcoes, correta: idx };
 const comTema = !!VIDEO.imagem_tema;
 QF.criar({
   classe: 'tematico', opcoes: ABC, revelacao: revABCD,
-  midia: comTema ? (it, i, c) => c.caixa(c.box, VIDEO.imagem_tema, '', '') : null,
-  classeMidia: 'quente'
+  midia: (it, i, c) => it.imagem ? c.caixa(c.box, it.imagem, 'cobrir', '') : c.caixa(c.box, VIDEO.imagem_tema, '', ''),
+  temMidia: (it) => !!it.imagem || comTema,
+  classeMidia: 'quente recorta'
 });
 </script>
 <script src="../../engine/player.js" defer></script>

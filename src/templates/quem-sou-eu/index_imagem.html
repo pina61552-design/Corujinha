@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-AO"><head><meta charset="UTF-8"><title>Modelo 13 · Quem sou eu? (com imagem)</title>
+<link rel="stylesheet" href="../../components/base.css"><link rel="stylesheet" href="../../components/header.css">
+<link rel="stylesheet" href="../../components/timer.css"><link rel="stylesheet" href="../../components/options.css">
+<link rel="stylesheet" href="../../components/reveal.css"><link rel="stylesheet" href="../../components/progress.css">
+<link rel="stylesheet" href="../../components/cenas.css"><link rel="stylesheet" href="../../components/modelos.css">
+</head><body>
+<!--CORUJINHA_SPRITE-->
+<div class="stage" id="stage" data-formato="16x9"></div>
+<script src="../../engine/comum.js"></script>
+<script>
+/* Modelo 13 · Quem sou eu? com IMAGEM. Acima da pergunta há uma caixa preta; dentro dela está a imagem
+   verdadeira da resposta certa, escondida (preta) durante as pistas e revelada quando a resposta aparece. */
+QF.criar({
+  texto: (it) => it.pistas.join(' '),
+  opcoes: { tipo: 'tres', textos: (it) => it.opcoes, correta: (it) => 'ABC'.indexOf(it.correta) },
+  midia: (it, i, c) => c.caixa(c.box, it.imagem, 'cobrir', '<div class="preta-tag" id="ptag">QUEM SOU EU?</div>', 'im-preta'),
+  classeMidia: 'recorta preta',
+  temMidia: (it) => !!it.imagem,
+  instrucao: (it, t) => 'Quem sou eu? <b>A</b>, <b>B</b> ou <b>C</b>. Você tem <b>' + t + ' segundos</b>!',
+  revelacao: (it) => '<b>Eu sou: ' + it.resposta + '!</b>',
+  aoFase: (f, local, it, c) => {
+    const fb = document.querySelector('.fitbox'), r = f.tipo === 'revelacao', tag = document.getElementById('ptag');
+    if (tag) { tag.textContent = r ? 'EU SOU ' + String(it.resposta).toUpperCase() + '!' : 'QUEM SOU EU?'; tag.classList.toggle('rev', r); }
+    if (fb) fb.classList.toggle('rev', r);
+  }
+});
+</script>
+<script src="../../engine/player.js" defer></script>
+</body></html>

@@ -141,3 +141,10 @@
 .stage[data-formato="9x16"][data-modelo="7"].tem-midia .opcao .texto.sm{font-size:46px}
 .stage[data-formato="9x16"][data-modelo="7"].tem-midia .cartao-pergunta{padding:18px 40px 18px 50px}
 
+
+/* ----- 13 quem sou eu com imagem: caixa preta que abre na revelação ----- */
+.midia.preta{background:#000}
+.fitbox .im-preta{position:absolute;inset:0;filter:brightness(0);transition:filter .8s ease}
+.fitbox.rev .im-preta{filter:none}
+.preta-tag{position:absolute;left:20px;top:16px;z-index:3;font-weight:900;font-size:22px;letter-spacing:.18em;padding:7px 18px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff}
+.preta-tag.rev{background:#16A34A}
