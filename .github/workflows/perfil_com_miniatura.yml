@@ -12,13 +12,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: gh release download miniaturas-redes --repo "${{ github.repository }}" --pattern '*_perfil.jpg' --dir .min
-      - run: |
+      - env: { GH_TOKEN: '${{ secrets.PUBLICAR_TOKEN }}' }
+        run: |
           mkdir -p out
           for ID in ${{ inputs.ids }}; do
-            curl -sfL -o "$ID.mp4" "https://github.com/pina61552-design/corujinha-videos/releases/download/$ID/$ID.mp4" || { echo "aviso: video $ID nao encontrado"; continue; }
+            gh release download "$ID" --repo pina61552-design/corujinha-videos --pattern "$ID.mp4" --dir . --clobber || { echo "aviso: video $ID nao encontrado"; continue; }
             bash scripts/perfil_com_miniatura.sh "$ID.mp4" ".min/${ID}_perfil.jpg" "out/${ID}_perfil.mp4" "${{ inputs.segundos }}" || echo "aviso: falhou $ID"
           done
           ls -la out
       - run: |
           gh release view perfil-final --repo "${{ github.repository }}" >/dev/null 2>&1 || gh release create perfil-final --repo "${{ github.repository }}" --title "Videos do perfil com miniatura" --notes "video_id_perfil.mp4 (miniatura no inicio)"
+          ls out/*.mp4 >/dev/null 2>&1 || { echo "nenhum video gerado"; exit 1; }
           gh release upload perfil-final out/*.mp4 --repo "${{ github.repository }}" --clobber
