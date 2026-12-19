@@ -19,6 +19,14 @@ VID = V['video_id']; SR = 24000
 k = Kokoro(os.path.join(RAIZ, 'rig', 'kokoro.onnx'), os.path.join(RAIZ, 'rig', 'voices.bin'))
 LETRAS = 'ABCD'
 
+# Verdadeiro/falso: sem letras A, B, C (o item traz 'afirmacao' e correta 'V' ou 'F', sem 'opcoes')
+def e_vf(it): return 'opcoes' not in it and 'afirmacao' in it
+def ops_item(it): return ['Verdadeiro', 'Falso'] if e_vf(it) else it['opcoes']
+def fala_op(i, it): return ('%s.' % ops_item(it)[i]) if e_vf(it) else ('%s, %s.' % (LETRAS[i], it['opcoes'][i]))
+def fala_resp(it):
+    if e_vf(it): return 'É %s!' % ('verdadeiro' if it['correta'] == 'V' else 'falso')
+    return 'É a %s, %s!' % (it['correta'], it['opcoes'][LETRAS.index(it['correta'])])
+
 def clip(txt, speed):
     if MOTOR == 'edge':
         try: return voz_edge.sintetizar(k, txt, speed)
@@ -34,9 +42,8 @@ def montar(speed):
     h = clip(HOOK, speed); c = clip(CONC, speed); its = []
     for it in V['conteudo']:
         q = clip(it['pergunta_fala'], speed)
-        ops = [clip('%s, %s.' % (LETRAS[i], o), speed) for i, o in enumerate(it['opcoes'])]
-        kx = LETRAS.index(it['correta'])
-        r = clip('É a %s, %s!' % (it['correta'], it['opcoes'][kx]), speed)
+        ops = [clip(fala_op(i, it), speed) for i in range(len(ops_item(it)))]
+        r = clip(fala_resp(it), speed)
         e = clip(it['explicacao'], speed) if (V.get('categoria') == 'longo' and it.get('explicacao')) else None
         rev = REV if e is None else max(REV, round((0.08 + len(r) / SR + 0.30 + len(e) / SR + 0.50) * 1000))   # longo: resposta + curiosidade lida
         pos = LEAD + len(q) / SR + GAPQ; offs = []
@@ -68,14 +75,14 @@ put(h, 0.05); fala(HOOK, h, 0.05); pos = ab / 1000; marcas = {'itens': []}
 for it in its:
     put(it['q'], pos + LEAD); fala(V['conteudo'][len(marcas['itens'])]['pergunta_fala'], it['q'], pos + LEAD); ev['whoosh'].append(pos)
     for j_, (o, off) in enumerate(zip(it['ops'], it['offs'])):
-        put(o, pos + off); fala('%s, %s.' % (LETRAS[j_], V['conteudo'][len(marcas['itens'])]['opcoes'][j_]), o, pos + off)
+        put(o, pos + off); fala(fala_op(j_, V['conteudo'][len(marcas['itens'])]), o, pos + off)
     marcas['itens'].append({'leitura_ms': it['leit'], 'revelacao_ms': it['rev'],
                             'opcoes_ms': [max(0, round((off - 0.06) * 1000)) for off in it['offs']]})
     t0 = pos + it['leit'] / 1000
     ev['tick'] += [t0 + j for j in range(it['cont'] // 1000)]
     pos += it['leit'] / 1000 + it['cont'] / 1000; ev['ding'].append(pos); put(it['r'], pos + 0.08)
     ic_ = len(marcas['itens']) - 1; ct_ = V['conteudo'][ic_]
-    fala('É a %s, %s!' % (ct_['correta'], ct_['opcoes'][LETRAS.index(ct_['correta'])]), it['r'], pos + 0.08)
+    fala(fala_resp(ct_), it['r'], pos + 0.08)
     if it['e'] is not None:
         put(it['e'], pos + 0.08 + len(it['r']) / SR + 0.30); fala(ct_['explicacao'], it['e'], pos + 0.08 + len(it['r']) / SR + 0.30)   # curiosidade lida depois da resposta (só vídeos longos)
     pos += it['rev'] / 1000
