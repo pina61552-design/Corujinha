@@ -57,7 +57,8 @@
    "tempo": 10,
    "narracao": "Qual rio atravessa a cidade de Paris? A, Tâmisa. B, Reno. C, Sena. D, Danúbio.",
    "pergunta_fala": "Qual rio atravessa a cidade de Paris?",
-   "explicacao": "A Torre Eiffel fica às margens do Sena."
+   "explicacao": "A Torre Eiffel fica às margens do Sena.",
+   "imagem_prompt": "elegant European riverside city at dusk with stone bridges and street lamps, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual país europeu tem o formato de uma bota?",
@@ -71,7 +72,8 @@
    "tempo": 10,
    "narracao": "Qual país europeu tem o formato de uma bota? A, Grécia. B, Espanha. C, Portugal. D, Itália.",
    "pergunta_fala": "Qual país europeu tem o formato de uma bota?",
-   "explicacao": "A ilha da Sicília fica na ponta da bota."
+   "explicacao": "A ilha da Sicília fica na ponta da bota.",
+   "imagem_prompt": "Mediterranean coastal village with colorful houses on cliffs, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o menor país do mundo, dentro da cidade de Roma?",
@@ -85,7 +87,8 @@
    "tempo": 10,
    "narracao": "Qual é o menor país do mundo, dentro da cidade de Roma? A, Vaticano. B, Mônaco. C, San Marino. D, Liechtenstein.",
    "pergunta_fala": "Qual é o menor país do mundo, dentro da cidade de Roma?",
-   "explicacao": "O Vaticano tem menos de meio quilômetro quadrado."
+   "explicacao": "O Vaticano tem menos de meio quilômetro quadrado.",
+   "imagem_prompt": "narrow cobblestone street in a historic old town, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual país europeu é famoso pelas tulipas e moinhos de vento?",
@@ -99,7 +102,8 @@
    "tempo": 10,
    "narracao": "Qual país europeu é famoso pelas tulipas e moinhos de vento? A, Suécia. B, Holanda. C, Áustria. D, Bélgica.",
    "pergunta_fala": "Qual país europeu é famoso pelas tulipas e moinhos de vento?",
-   "explicacao": "A Holanda tem grande parte do território abaixo do nível do mar."
+   "explicacao": "A Holanda tem grande parte do território abaixo do nível do mar.",
+   "imagem_prompt": "flat green countryside with a red brick farmhouse and blue sky, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a moeda usada em grande parte da União Europeia?",
@@ -113,7 +117,8 @@
    "tempo": 10,
    "narracao": "Qual é a moeda usada em grande parte da União Europeia? A, Libra. B, Franco. C, Euro. D, Dólar.",
    "pergunta_fala": "Qual é a moeda usada em grande parte da União Europeia?",
-   "explicacao": "O euro começou a circular em dois mil e dois."
+   "explicacao": "O euro começou a circular em dois mil e dois.",
+   "imagem_prompt": "busy European shopping street with cafes, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual cadeia de montanhas separa a França da Espanha?",
@@ -127,7 +132,8 @@
    "tempo": 10,
    "narracao": "Qual cadeia de montanhas separa a França da Espanha? A, Alpes. B, Cárpatos. C, Urais. D, Pirenéus.",
    "pergunta_fala": "Qual cadeia de montanhas separa a França da Espanha?",
-   "explicacao": "Andorra fica nos Pirenéus."
+   "explicacao": "Andorra fica nos Pirenéus.",
+   "imagem_prompt": "snowy mountain peaks with a green valley and a shepherd hut, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual cidade europeia é famosa pelos canais e gôndolas?",
@@ -141,7 +147,8 @@
    "tempo": 10,
    "narracao": "Qual cidade europeia é famosa pelos canais e gôndolas? A, Veneza. B, Roma. C, Florença. D, Milão.",
    "pergunta_fala": "Qual cidade europeia é famosa pelos canais e gôndolas?",
-   "explicacao": "Veneza foi construída sobre mais de cem ilhotas."
+   "explicacao": "Veneza foi construída sobre mais de cem ilhotas.",
+   "imagem_prompt": "romantic old town with stone bridges and calm water at sunset, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual país europeu abriga o Parténon?",
@@ -155,7 +162,8 @@
    "tempo": 10,
    "narracao": "Qual país europeu abriga o Parténon? A, Itália. B, Grécia. C, Turquia. D, Egito.",
    "pergunta_fala": "Qual país europeu abriga o Parténon?",
-   "explicacao": "O Parténon fica na Acrópole de Atenas."
+   "explicacao": "O Parténon fica na Acrópole de Atenas.",
+   "imagem_prompt": "Mediterranean sea with sailboats at sunset, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o rio mais longo da Europa?",
@@ -169,7 +177,8 @@
    "tempo": 10,
    "narracao": "Qual é o rio mais longo da Europa? A, Danúbio. B, Reno. C, Volga. D, Sena.",
    "pergunta_fala": "Qual é o rio mais longo da Europa?",
-   "explicacao": "O Volga corre na Rússia."
+   "explicacao": "O Volga corre na Rússia.",
+   "imagem_prompt": "wide river flowing through green plains and forests, aerial view, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Em qual país europeu fica a cidade de Barcelona?",
@@ -183,7 +192,8 @@
    "tempo": 10,
    "narracao": "Em qual país europeu fica a cidade de Barcelona? A, Portugal. B, França. C, Itália. D, Espanha.",
    "pergunta_fala": "Em qual país europeu fica a cidade de Barcelona?",
-   "explicacao": "Barcelona é famosa pelas obras de Gaudí."
+   "explicacao": "Barcelona é famosa pelas obras de Gaudí.",
+   "imagem_prompt": "sunny Mediterranean city beach with palm trees and old buildings, realistic photograph, high detail, no text, no letters, no logos"
   }
  ]
 }

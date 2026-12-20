@@ -57,7 +57,8 @@
    "tempo": 10,
    "narracao": "Qual é o maior órgão do corpo humano? A, Fígado. B, Pele. C, Pulmão. D, Intestino.",
    "pergunta_fala": "Qual é o maior órgão do corpo humano?",
-   "explicacao": "A pele de um adulto cobre cerca de dois metros quadrados."
+   "explicacao": "A pele de um adulto cobre cerca de dois metros quadrados.",
+   "imagem_prompt": "human silhouette with glowing blue outline, medical background, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Quantos ossos tem o corpo de um adulto?",
@@ -71,7 +72,8 @@
    "tempo": 10,
    "narracao": "Quantos ossos tem o corpo de um adulto? A, Cento e seis. B, Trezentos e seis. C, Duzentos e seis. D, Duzentos e cinquenta.",
    "pergunta_fala": "Quantos ossos tem o corpo de um adulto?",
-   "explicacao": "Os bebês nascem com mais ossos, que se vão unindo com o crescimento."
+   "explicacao": "Os bebês nascem com mais ossos, que se vão unindo com o crescimento.",
+   "imagem_prompt": "human skeleton model in a bright classroom, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual órgão bombeia o sangue pelo corpo?",
@@ -85,7 +87,8 @@
    "tempo": 10,
    "narracao": "Qual órgão bombeia o sangue pelo corpo? A, Pulmão. B, Rim. C, Estômago. D, Coração.",
    "pergunta_fala": "Qual órgão bombeia o sangue pelo corpo?",
-   "explicacao": "O coração bate cerca de cem mil vezes por dia."
+   "explicacao": "O coração bate cerca de cem mil vezes por dia.",
+   "imagem_prompt": "heartbeat monitor line glowing on a dark background, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o osso mais longo do corpo humano?",
@@ -99,7 +102,8 @@
    "tempo": 10,
    "narracao": "Qual é o osso mais longo do corpo humano? A, Fêmur. B, Tíbia. C, Úmero. D, Costela.",
    "pergunta_fala": "Qual é o osso mais longo do corpo humano?",
-   "explicacao": "O fêmur fica na coxa e é também o mais forte."
+   "explicacao": "O fêmur fica na coxa e é também o mais forte.",
+   "imagem_prompt": "athlete running on a track at sunrise, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual órgão troca o oxigênio do ar com o sangue?",
@@ -113,7 +117,8 @@
    "tempo": 10,
    "narracao": "Qual órgão troca o oxigênio do ar com o sangue? A, Fígado. B, Pulmão. C, Rim. D, Baço.",
    "pergunta_fala": "Qual órgão troca o oxigênio do ar com o sangue?",
-   "explicacao": "Os pulmões têm milhões de pequenos sacos de ar."
+   "explicacao": "Os pulmões têm milhões de pequenos sacos de ar.",
+   "imagem_prompt": "person breathing deeply in a misty forest at dawn, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual célula do sangue transporta oxigênio?",
@@ -127,7 +132,8 @@
    "tempo": 10,
    "narracao": "Qual célula do sangue transporta oxigênio? A, Plaqueta. B, Glóbulo branco. C, Glóbulo vermelho. D, Plasma.",
    "pergunta_fala": "Qual célula do sangue transporta oxigênio?",
-   "explicacao": "Os glóbulos vermelhos dão ao sangue a sua cor."
+   "explicacao": "Os glóbulos vermelhos dão ao sangue a sua cor.",
+   "imagem_prompt": "microscope view of colorful blood cells, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual órgão produz a bile?",
@@ -141,7 +147,8 @@
    "tempo": 10,
    "narracao": "Qual órgão produz a bile? A, Pâncreas. B, Estômago. C, Baço. D, Fígado.",
    "pergunta_fala": "Qual órgão produz a bile?",
-   "explicacao": "O fígado tem mais de quinhentas funções."
+   "explicacao": "O fígado tem mais de quinhentas funções.",
+   "imagem_prompt": "healthy colorful food on a wooden table, vegetables and fruits, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Quantos dentes tem um adulto com todos os dentes, incluindo o siso?",
@@ -155,7 +162,8 @@
    "tempo": 10,
    "narracao": "Quantos dentes tem um adulto com todos os dentes, incluindo o siso? A, Trinta e dois. B, Vinte e oito. C, Trinta. D, Trinta e seis.",
    "pergunta_fala": "Quantos dentes tem um adulto com todos os dentes, incluindo o siso?",
-   "explicacao": "As crianças têm vinte dentes de leite."
+   "explicacao": "As crianças têm vinte dentes de leite.",
+   "imagem_prompt": "smiling person with white teeth in a bright clinic, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual sentido depende da cóclea, no ouvido?",
@@ -169,7 +177,8 @@
    "tempo": 10,
    "narracao": "Qual sentido depende da cóclea, no ouvido? A, Olfato. B, Audição. C, Visão. D, Paladar.",
    "pergunta_fala": "Qual sentido depende da cóclea, no ouvido?",
-   "explicacao": "A cóclea tem o formato de um caracol."
+   "explicacao": "A cóclea tem o formato de um caracol.",
+   "imagem_prompt": "person listening to music with headphones, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual parte do cérebro controla o equilíbrio e a coordenação?",
@@ -183,7 +192,8 @@
    "tempo": 10,
    "narracao": "Qual parte do cérebro controla o equilíbrio e a coordenação? A, Cérebro. B, Bulbo. C, Cerebelo. D, Hipotálamo.",
    "pergunta_fala": "Qual parte do cérebro controla o equilíbrio e a coordenação?",
-   "explicacao": "O cerebelo fica na parte de trás da cabeça."
+   "explicacao": "O cerebelo fica na parte de trás da cabeça.",
+   "imagem_prompt": "person balancing on one leg doing yoga outdoors, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual vitamina o corpo produz com a luz do sol?",
@@ -197,7 +207,8 @@
    "tempo": 10,
    "narracao": "Qual vitamina o corpo produz com a luz do sol? A, Vitamina C. B, Vitamina A. C, Vitamina K. D, Vitamina D.",
    "pergunta_fala": "Qual vitamina o corpo produz com a luz do sol?",
-   "explicacao": "A vitamina D ajuda a fixar o cálcio nos ossos."
+   "explicacao": "A vitamina D ajuda a fixar o cálcio nos ossos.",
+   "imagem_prompt": "sunny beach morning with a person enjoying the sunlight, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Quantas câmaras tem o coração humano?",
@@ -211,7 +222,8 @@
    "tempo": 10,
    "narracao": "Quantas câmaras tem o coração humano? A, Quatro. B, Duas. C, Três. D, Seis.",
    "pergunta_fala": "Quantas câmaras tem o coração humano?",
-   "explicacao": "São dois átrios e dois ventrículos."
+   "explicacao": "São dois átrios e dois ventrículos.",
+   "imagem_prompt": "stethoscope on a wooden table beside a red paper heart, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual órgão filtra o sangue e produz a urina?",
@@ -225,7 +237,8 @@
    "tempo": 10,
    "narracao": "Qual órgão filtra o sangue e produz a urina? A, Fígado. B, Rins. C, Bexiga. D, Pulmões.",
    "pergunta_fala": "Qual órgão filtra o sangue e produz a urina?",
-   "explicacao": "Os rins filtram o sangue dezenas de vezes por dia."
+   "explicacao": "Os rins filtram o sangue dezenas de vezes por dia.",
+   "imagem_prompt": "glass of water being poured with clear drops, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o menor osso do corpo humano?",
@@ -239,7 +252,8 @@
    "tempo": 10,
    "narracao": "Qual é o menor osso do corpo humano? A, Rótula. B, Costela. C, Estribo. D, Clavícula.",
    "pergunta_fala": "Qual é o menor osso do corpo humano?",
-   "explicacao": "O estribo fica no ouvido e mede cerca de três milímetros."
+   "explicacao": "O estribo fica no ouvido e mede cerca de três milímetros.",
+   "imagem_prompt": "a person whispering into another person's ear, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual substância dá cor à pele?",
@@ -253,7 +267,8 @@
    "tempo": 10,
    "narracao": "Qual substância dá cor à pele? A, Queratina. B, Hemoglobina. C, Colágeno. D, Melanina.",
    "pergunta_fala": "Qual substância dá cor à pele?",
-   "explicacao": "A melanina também protege a pele do sol."
+   "explicacao": "A melanina também protege a pele do sol.",
+   "imagem_prompt": "diverse people of different skin tones standing together, portrait, realistic photograph, high detail, no text, no letters, no logos"
   }
  ]
 }

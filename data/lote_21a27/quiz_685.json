@@ -57,7 +57,8 @@
    "tempo": 10,
    "narracao": "Quem dirigiu o filme Tubarão, de mil novecentos e setenta e cinco? A, George Lucas. B, James Cameron. C, Steven Spielberg. D, Tim Burton.",
    "pergunta_fala": "Quem dirigiu o filme Tubarão, de mil novecentos e setenta e cinco?",
-   "explicacao": "Tubarão é considerado o primeiro grande sucesso de verão do cinema."
+   "explicacao": "Tubarão é considerado o primeiro grande sucesso de verão do cinema.",
+   "imagem_prompt": "vintage movie theater interior with red velvet seats and warm light, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Em que cidade se entrega a Palma de Ouro?",
@@ -71,7 +72,8 @@
    "tempo": 10,
    "narracao": "Em que cidade se entrega a Palma de Ouro? A, Veneza. B, Berlim. C, Los Angeles. D, Cannes.",
    "pergunta_fala": "Em que cidade se entrega a Palma de Ouro?",
-   "explicacao": "O festival de Cannes acontece na França."
+   "explicacao": "O festival de Cannes acontece na França.",
+   "imagem_prompt": "red carpet evening with camera flashes by the seaside, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o nome da estatueta dourada entregue pela Academia de Hollywood?",
@@ -85,7 +87,8 @@
    "tempo": 10,
    "narracao": "Qual é o nome da estatueta dourada entregue pela Academia de Hollywood? A, Oscar. B, Grammy. C, Emmy. D, Tony.",
    "pergunta_fala": "Qual é o nome da estatueta dourada entregue pela Academia de Hollywood?",
-   "explicacao": "O primeiro Oscar foi entregue em mil novecentos e vinte e nove."
+   "explicacao": "O primeiro Oscar foi entregue em mil novecentos e vinte e nove.",
+   "imagem_prompt": "golden statuette trophy on a red velvet stand under a spotlight, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Quem dirigiu o filme Titanic?",
@@ -99,7 +102,8 @@
    "tempo": 10,
    "narracao": "Quem dirigiu o filme Titanic? A, Steven Spielberg. B, James Cameron. C, Christopher Nolan. D, Ridley Scott.",
    "pergunta_fala": "Quem dirigiu o filme Titanic?",
-   "explicacao": "Titanic foi lançado em mil novecentos e noventa e sete."
+   "explicacao": "Titanic foi lançado em mil novecentos e noventa e sete.",
+   "imagem_prompt": "dramatic dark sea at night with a starry sky, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual atriz brasileira foi indicada ao Oscar por Central do Brasil?",
@@ -113,7 +117,8 @@
    "tempo": 10,
    "narracao": "Qual atriz brasileira foi indicada ao Oscar por Central do Brasil? A, Sônia Braga. B, Regina Casé. C, Fernanda Montenegro. D, Marieta Severo.",
    "pergunta_fala": "Qual atriz brasileira foi indicada ao Oscar por Central do Brasil?",
-   "explicacao": "Foi a primeira brasileira indicada ao Oscar de Melhor Atriz."
+   "explicacao": "Foi a primeira brasileira indicada ao Oscar de Melhor Atriz.",
+   "imagem_prompt": "Brazilian countryside road with an old bus at sunset, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual país é a casa do cinema de Bollywood?",
@@ -127,7 +132,8 @@
    "tempo": 10,
    "narracao": "Qual país é a casa do cinema de Bollywood? A, China. B, Japão. C, Nigéria. D, Índia.",
    "pergunta_fala": "Qual país é a casa do cinema de Bollywood?",
-   "explicacao": "Bollywood produz centenas de filmes por ano."
+   "explicacao": "Bollywood produz centenas de filmes por ano.",
+   "imagem_prompt": "colorful Indian street festival with dancers in bright costumes, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Em qual cidade americana fica o famoso letreiro de Hollywood?",
@@ -141,7 +147,8 @@
    "tempo": 10,
    "narracao": "Em qual cidade americana fica o famoso letreiro de Hollywood? A, Los Angeles. B, Nova York. C, Las Vegas. D, São Francisco.",
    "pergunta_fala": "Em qual cidade americana fica o famoso letreiro de Hollywood?",
-   "explicacao": "O letreiro foi criado em mil novecentos e vinte e três."
+   "explicacao": "O letreiro foi criado em mil novecentos e vinte e três.",
+   "imagem_prompt": "Los Angeles hills at sunrise with palm trees, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Quem criou o personagem Mickey Mouse?",
@@ -155,7 +162,8 @@
    "tempo": 10,
    "narracao": "Quem criou o personagem Mickey Mouse? A, Chuck Jones. B, Walt Disney. C, Tex Avery. D, Hanna e Barbera.",
    "pergunta_fala": "Quem criou o personagem Mickey Mouse?",
-   "explicacao": "Mickey estreou em mil novecentos e vinte e oito."
+   "explicacao": "Mickey estreou em mil novecentos e vinte e oito.",
+   "imagem_prompt": "vintage animation studio desk with pencils and cartoon sketches, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o nome do vaqueiro de brinquedo do filme Toy Story?",
@@ -169,7 +177,8 @@
    "tempo": 10,
    "narracao": "Qual é o nome do vaqueiro de brinquedo do filme Toy Story? A, Buzz. B, Rex. C, Woody. D, Slinky.",
    "pergunta_fala": "Qual é o nome do vaqueiro de brinquedo do filme Toy Story?",
-   "explicacao": "Toy Story foi o primeiro longa-metragem totalmente animado por computador."
+   "explicacao": "Toy Story foi o primeiro longa-metragem totalmente animado por computador.",
+   "imagem_prompt": "child's bedroom with toys on a shelf in warm light, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Como se chama a pessoa que escreve o roteiro de um filme?",
@@ -183,7 +192,8 @@
    "tempo": 10,
    "narracao": "Como se chama a pessoa que escreve o roteiro de um filme? A, Montador. B, Figurinista. C, Produtor. D, Roteirista.",
    "pergunta_fala": "Como se chama a pessoa que escreve o roteiro de um filme?",
-   "explicacao": "Sem roteiro não existe filme."
+   "explicacao": "Sem roteiro não existe filme.",
+   "imagem_prompt": "screenwriter's desk with a typewriter, papers and coffee under a warm lamp, realistic photograph, high detail, no text, no letters, no logos"
   }
  ]
 }

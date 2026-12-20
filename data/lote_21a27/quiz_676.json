@@ -57,7 +57,8 @@
    "tempo": 10,
    "narracao": "Qual é o maior oceano do planeta? A, Atlântico. B, Pacífico. C, Índico. D, Ártico.",
    "pergunta_fala": "Qual é o maior oceano do planeta?",
-   "explicacao": "O Pacífico cobre cerca de um terço da superfície da Terra."
+   "explicacao": "O Pacífico cobre cerca de um terço da superfície da Terra.",
+   "imagem_prompt": "vast calm blue ocean horizon at sunrise, aerial view, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual oceano banha a costa do Brasil?",
@@ -71,7 +72,8 @@
    "tempo": 10,
    "narracao": "Qual oceano banha a costa do Brasil? A, Pacífico. B, Índico. C, Atlântico. D, Ártico.",
    "pergunta_fala": "Qual oceano banha a costa do Brasil?",
-   "explicacao": "O litoral brasileiro tem mais de sete mil quilômetros."
+   "explicacao": "O litoral brasileiro tem mais de sete mil quilômetros.",
+   "imagem_prompt": "tropical beach with palm trees and turquoise water, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o maior animal marinho do mundo?",
@@ -85,7 +87,8 @@
    "tempo": 10,
    "narracao": "Qual é o maior animal marinho do mundo? A, Tubarão-baleia. B, Orca. C, Lula-gigante. D, Baleia-azul.",
    "pergunta_fala": "Qual é o maior animal marinho do mundo?",
-   "explicacao": "A baleia-azul é o maior animal que já existiu."
+   "explicacao": "A baleia-azul é o maior animal que já existiu.",
+   "imagem_prompt": "deep blue underwater scene with sunbeams and tiny fish, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual oceano fica ao redor do Polo Norte?",
@@ -99,7 +102,8 @@
    "tempo": 10,
    "narracao": "Qual oceano fica ao redor do Polo Norte? A, Ártico. B, Índico. C, Pacífico. D, Atlântico.",
    "pergunta_fala": "Qual oceano fica ao redor do Polo Norte?",
-   "explicacao": "O Ártico é o menor e o mais frio dos oceanos."
+   "explicacao": "O Ártico é o menor e o mais frio dos oceanos.",
+   "imagem_prompt": "snowy icy landscape with cold blue light and floating ice, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o ponto mais profundo dos oceanos?",
@@ -113,7 +117,8 @@
    "tempo": 10,
    "narracao": "Qual é o ponto mais profundo dos oceanos? A, Mar Negro. B, Fossa das Marianas. C, Fossa de Java. D, Mar Vermelho.",
    "pergunta_fala": "Qual é o ponto mais profundo dos oceanos?",
-   "explicacao": "A Fossa das Marianas tem cerca de onze quilômetros de profundidade."
+   "explicacao": "A Fossa das Marianas tem cerca de onze quilômetros de profundidade.",
+   "imagem_prompt": "dark deep sea with a submersible light and glowing creatures, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual animal marinho tem oito braços?",
@@ -127,7 +132,8 @@
    "tempo": 10,
    "narracao": "Qual animal marinho tem oito braços? A, Lula. B, Estrela-do-mar. C, Polvo. D, Água-viva.",
    "pergunta_fala": "Qual animal marinho tem oito braços?",
-   "explicacao": "O polvo tem três corações."
+   "explicacao": "O polvo tem três corações.",
+   "imagem_prompt": "colorful coral reef with sea anemones and small fish, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o maior recife de coral do mundo?",
@@ -141,7 +147,8 @@
    "tempo": 10,
    "narracao": "Qual é o maior recife de coral do mundo? A, Recifes dos Abrolhos. B, Recife Vermelho. C, Barreira de Belize. D, Grande Barreira.",
    "pergunta_fala": "Qual é o maior recife de coral do mundo?",
-   "explicacao": "A Grande Barreira de Corais fica na Austrália."
+   "explicacao": "A Grande Barreira de Corais fica na Austrália.",
+   "imagem_prompt": "aerial view of a turquoise tropical reef lagoon, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual mamífero marinho é muito inteligente e se comunica por sons?",
@@ -155,7 +162,8 @@
    "tempo": 10,
    "narracao": "Qual mamífero marinho é muito inteligente e se comunica por sons? A, Golfinho. B, Foca. C, Morsa. D, Peixe-boi.",
    "pergunta_fala": "Qual mamífero marinho é muito inteligente e se comunica por sons?",
-   "explicacao": "Os golfinhos chamam uns aos outros por assobios."
+   "explicacao": "Os golfinhos chamam uns aos outros por assobios.",
+   "imagem_prompt": "ocean waves splashing in sunlight near the surface, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Que fenômeno é causado principalmente pela atração da Lua sobre as águas?",
@@ -169,7 +177,8 @@
    "tempo": 10,
    "narracao": "Que fenômeno é causado principalmente pela atração da Lua sobre as águas? A, Tsunamis. B, Marés. C, Correntes. D, Ondas de calor.",
    "pergunta_fala": "Que fenômeno é causado principalmente pela atração da Lua sobre as águas?",
-   "explicacao": "Existem duas marés altas por dia."
+   "explicacao": "Existem duas marés altas por dia.",
+   "imagem_prompt": "beach at low tide with wet sand and boats resting on the shore, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual mar separa a Europa da África?",
@@ -183,7 +192,8 @@
    "tempo": 10,
    "narracao": "Qual mar separa a Europa da África? A, Báltico. B, Vermelho. C, Mediterrâneo. D, Negro.",
    "pergunta_fala": "Qual mar separa a Europa da África?",
-   "explicacao": "Mediterrâneo quer dizer no meio das terras."
+   "explicacao": "Mediterrâneo quer dizer no meio das terras.",
+   "imagem_prompt": "blue sea with a whitewashed coastal town and fishing boats, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a parte aproximada da superfície da Terra coberta por água?",
@@ -197,7 +207,8 @@
    "tempo": 10,
    "narracao": "Qual é a parte aproximada da superfície da Terra coberta por água? A, Cinquenta por cento. B, Noventa por cento. C, Trinta por cento. D, Setenta por cento.",
    "pergunta_fala": "Qual é a parte aproximada da superfície da Terra coberta por água?",
-   "explicacao": "Por isso a Terra é chamada de planeta azul."
+   "explicacao": "Por isso a Terra é chamada de planeta azul.",
+   "imagem_prompt": "planet Earth seen from space showing blue oceans, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual peixe sobe os rios contra a corrente para desovar?",
@@ -211,7 +222,8 @@
    "tempo": 10,
    "narracao": "Qual peixe sobe os rios contra a corrente para desovar? A, Salmão. B, Atum. C, Sardinha. D, Bacalhau.",
    "pergunta_fala": "Qual peixe sobe os rios contra a corrente para desovar?",
-   "explicacao": "O salmão volta ao rio onde nasceu."
+   "explicacao": "O salmão volta ao rio onde nasceu.",
+   "imagem_prompt": "mountain river with rapids and pine forests, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o maior tubarão do mundo?",
@@ -225,7 +237,8 @@
    "tempo": 10,
    "narracao": "Qual é o maior tubarão do mundo? A, Tubarão-branco. B, Tubarão-baleia. C, Tubarão-tigre. D, Tubarão-martelo.",
    "pergunta_fala": "Qual é o maior tubarão do mundo?",
-   "explicacao": "Ele se alimenta de plâncton e é inofensivo para as pessoas."
+   "explicacao": "Ele se alimenta de plâncton e é inofensivo para as pessoas.",
+   "imagem_prompt": "clear tropical sea with sun rays and a scuba diver silhouette, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual destes animais não é um peixe?",
@@ -239,7 +252,8 @@
    "tempo": 10,
    "narracao": "Qual destes animais não é um peixe? A, Atum. B, Tubarão. C, Golfinho. D, Cavalo-marinho.",
    "pergunta_fala": "Qual destes animais não é um peixe?",
-   "explicacao": "O golfinho é um mamífero e respira ar."
+   "explicacao": "O golfinho é um mamífero e respira ar.",
+   "imagem_prompt": "school of colorful tropical fish near coral, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "O que é um iceberg?",
@@ -253,7 +267,8 @@
    "tempo": 10,
    "narracao": "O que é um iceberg? A, Ilha vulcânica. B, Corrente quente. C, Peixe polar. D, Bloco de gelo.",
    "pergunta_fala": "O que é um iceberg?",
-   "explicacao": "Cerca de noventa por cento de um iceberg fica debaixo da água."
+   "explicacao": "Cerca de noventa por cento de um iceberg fica debaixo da água.",
+   "imagem_prompt": "cold polar sea at dusk with fog, realistic photograph, high detail, no text, no letters, no logos"
   }
  ]
 }

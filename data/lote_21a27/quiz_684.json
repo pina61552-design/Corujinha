@@ -57,7 +57,8 @@
    "tempo": 10,
    "narracao": "Quem é o deus grego dos mares? A, Zeus. B, Poseidon. C, Hades. D, Apolo.",
    "pergunta_fala": "Quem é o deus grego dos mares?",
-   "explicacao": "Poseidon carregava um tridente."
+   "explicacao": "Poseidon carregava um tridente.",
+   "imagem_prompt": "stormy sea with giant waves and dramatic clouds, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual deus nórdico empunha um martelo mágico?",
@@ -71,7 +72,8 @@
    "tempo": 10,
    "narracao": "Qual deus nórdico empunha um martelo mágico? A, Odin. B, Loki. C, Thor. D, Baldur.",
    "pergunta_fala": "Qual deus nórdico empunha um martelo mágico?",
-   "explicacao": "Thor é o deus do trovão."
+   "explicacao": "Thor é o deus do trovão.",
+   "imagem_prompt": "dramatic thunderstorm clouds over a Nordic fjord, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Quem é a deusa grega da sabedoria?",
@@ -85,7 +87,8 @@
    "tempo": 10,
    "narracao": "Quem é a deusa grega da sabedoria? A, Afrodite. B, Hera. C, Ártemis. D, Atena.",
    "pergunta_fala": "Quem é a deusa grega da sabedoria?",
-   "explicacao": "Atena deu nome à cidade de Atenas."
+   "explicacao": "Atena deu nome à cidade de Atenas.",
+   "imagem_prompt": "ancient owl perched on a stone column in golden light, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual monstro de cabelos de serpentes transformava em pedra?",
@@ -99,7 +102,8 @@
    "tempo": 10,
    "narracao": "Qual monstro de cabelos de serpentes transformava em pedra? A, Medusa. B, Hidra. C, Quimera. D, Esfinge.",
    "pergunta_fala": "Qual monstro de cabelos de serpentes transformava em pedra?",
-   "explicacao": "Perseu derrotou Medusa."
+   "explicacao": "Perseu derrotou Medusa.",
+   "imagem_prompt": "ancient stone statue ruins covered in moss in a dark temple, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é o deus romano equivalente a Zeus?",
@@ -113,7 +117,8 @@
    "tempo": 10,
    "narracao": "Qual é o deus romano equivalente a Zeus? A, Marte. B, Júpiter. C, Netuno. D, Saturno.",
    "pergunta_fala": "Qual é o deus romano equivalente a Zeus?",
-   "explicacao": "Júpiter era o rei dos deuses romanos."
+   "explicacao": "Júpiter era o rei dos deuses romanos.",
+   "imagem_prompt": "ancient Roman temple columns and marble steps at sunrise, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual herói grego realizou doze trabalhos?",
@@ -127,7 +132,8 @@
    "tempo": 10,
    "narracao": "Qual herói grego realizou doze trabalhos? A, Aquiles. B, Ulisses. C, Hércules. D, Perseu.",
    "pergunta_fala": "Qual herói grego realizou doze trabalhos?",
-   "explicacao": "Hércules era filho de Zeus."
+   "explicacao": "Hércules era filho de Zeus.",
+   "imagem_prompt": "ancient Greek stone statue of a warrior in a museum, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual deus egípcio com cabeça de chacal está ligado à morte?",
@@ -141,7 +147,8 @@
    "tempo": 10,
    "narracao": "Qual deus egípcio com cabeça de chacal está ligado à morte? A, Rá. B, Hórus. C, Osíris. D, Anúbis.",
    "pergunta_fala": "Qual deus egípcio com cabeça de chacal está ligado à morte?",
-   "explicacao": "Anúbis guiava as almas no mundo dos mortos."
+   "explicacao": "Anúbis guiava as almas no mundo dos mortos.",
+   "imagem_prompt": "golden Egyptian temple wall with hieroglyphs in torchlight, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual criatura é metade homem e metade cavalo?",
@@ -155,7 +162,8 @@
    "tempo": 10,
    "narracao": "Qual criatura é metade homem e metade cavalo? A, Centauro. B, Minotauro. C, Sátiro. D, Pégaso.",
    "pergunta_fala": "Qual criatura é metade homem e metade cavalo?",
-   "explicacao": "Os centauros viviam nas florestas da Grécia."
+   "explicacao": "Os centauros viviam nas florestas da Grécia.",
+   "imagem_prompt": "wild horses running through a misty green forest, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual deusa grega representa o amor e a beleza?",
@@ -169,7 +177,8 @@
    "tempo": 10,
    "narracao": "Qual deusa grega representa o amor e a beleza? A, Atena. B, Afrodite. C, Deméter. D, Héstia.",
    "pergunta_fala": "Qual deusa grega representa o amor e a beleza?",
-   "explicacao": "Os romanos a chamavam de Vênus."
+   "explicacao": "Os romanos a chamavam de Vênus.",
+   "imagem_prompt": "white marble Greek temple with roses and doves at sunset, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Em qual montanha viviam os deuses gregos?",
@@ -183,7 +192,8 @@
    "tempo": 10,
    "narracao": "Em qual montanha viviam os deuses gregos? A, Everest. B, Etna. C, Olimpo. D, Parnaso.",
    "pergunta_fala": "Em qual montanha viviam os deuses gregos?",
-   "explicacao": "O monte Olimpo é a montanha mais alta da Grécia."
+   "explicacao": "O monte Olimpo é a montanha mais alta da Grécia.",
+   "imagem_prompt": "snowy mountain peak above the clouds at sunrise, realistic photograph, high detail, no text, no letters, no logos"
   }
  ]
 }

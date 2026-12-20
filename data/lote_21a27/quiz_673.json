@@ -57,7 +57,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital da Austrália? A, Sydney. B, Melbourne. C, Camberra. D, Brisbane.",
    "pergunta_fala": "Qual é a capital da Austrália?",
-   "explicacao": "Camberra foi criada de propósito para ser capital."
+   "explicacao": "Camberra foi criada de propósito para ser capital.",
+   "imagem_prompt": "red desert outback landscape at sunset, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital do Canadá?",
@@ -71,7 +72,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital do Canadá? A, Toronto. B, Vancouver. C, Montreal. D, Ottawa.",
    "pergunta_fala": "Qual é a capital do Canadá?",
-   "explicacao": "Ottawa fica na província de Ontário."
+   "explicacao": "Ottawa fica na província de Ontário.",
+   "imagem_prompt": "autumn forest and mountain lake with red maple leaves, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital do Japão?",
@@ -85,7 +87,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital do Japão? A, Tóquio. B, Quioto. C, Osaka. D, Nagoya.",
    "pergunta_fala": "Qual é a capital do Japão?",
-   "explicacao": "Tóquio é uma das maiores cidades do mundo."
+   "explicacao": "Tóquio é uma das maiores cidades do mundo.",
+   "imagem_prompt": "Mount Fuji with cherry blossoms at dawn, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital do Egito?",
@@ -99,7 +102,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital do Egito? A, Alexandria. B, Cairo. C, Luxor. D, Gizé.",
    "pergunta_fala": "Qual é a capital do Egito?",
-   "explicacao": "O Cairo fica às margens do rio Nilo."
+   "explicacao": "O Cairo fica às margens do rio Nilo.",
+   "imagem_prompt": "pyramids and camels in the desert at sunset, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital da Turquia?",
@@ -113,7 +117,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital da Turquia? A, Istambul. B, Esmirna. C, Ancara. D, Antália.",
    "pergunta_fala": "Qual é a capital da Turquia?",
-   "explicacao": "Istambul é maior, mas a capital é Ancara."
+   "explicacao": "Istambul é maior, mas a capital é Ancara.",
+   "imagem_prompt": "colorful hot air balloons over a rocky valley at sunrise, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital da Argentina?",
@@ -127,7 +132,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital da Argentina? A, Córdoba. B, Rosário. C, Mendoza. D, Buenos Aires.",
    "pergunta_fala": "Qual é a capital da Argentina?",
-   "explicacao": "Buenos Aires fica às margens do Rio da Prata."
+   "explicacao": "Buenos Aires fica às margens do Rio da Prata.",
+   "imagem_prompt": "snowy Patagonian mountains and a glacier lake, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital de Portugal?",
@@ -141,7 +147,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital de Portugal? A, Lisboa. B, Porto. C, Coimbra. D, Braga.",
    "pergunta_fala": "Qual é a capital de Portugal?",
-   "explicacao": "Lisboa é uma das capitais mais antigas da Europa."
+   "explicacao": "Lisboa é uma das capitais mais antigas da Europa.",
+   "imagem_prompt": "yellow tram on a cobbled hillside street with red roofs, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital de Angola?",
@@ -155,7 +162,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital de Angola? A, Benguela. B, Luanda. C, Huambo. D, Lobito.",
    "pergunta_fala": "Qual é a capital de Angola?",
-   "explicacao": "Luanda fica no litoral do oceano Atlântico."
+   "explicacao": "Luanda fica no litoral do oceano Atlântico.",
+   "imagem_prompt": "dramatic red cliffs by the Atlantic coast and savanna, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital de Moçambique?",
@@ -169,7 +177,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital de Moçambique? A, Beira. B, Nampula. C, Maputo. D, Matola.",
    "pergunta_fala": "Qual é a capital de Moçambique?",
-   "explicacao": "Maputo já se chamou Lourenço Marques."
+   "explicacao": "Maputo já se chamou Lourenço Marques.",
+   "imagem_prompt": "white sand tropical beach with palm trees and wooden sailing boats, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital da Suíça?",
@@ -183,7 +192,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital da Suíça? A, Zurique. B, Genebra. C, Basileia. D, Berna.",
    "pergunta_fala": "Qual é a capital da Suíça?",
-   "explicacao": "Zurique é maior, mas a capital é Berna."
+   "explicacao": "Zurique é maior, mas a capital é Berna.",
+   "imagem_prompt": "Swiss Alps village with snowy peaks and wooden chalets, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital da Rússia?",
@@ -197,7 +207,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital da Rússia? A, Moscou. B, São Petersburgo. C, Kiev. D, Minsk.",
    "pergunta_fala": "Qual é a capital da Rússia?",
-   "explicacao": "Moscou tem a famosa Praça Vermelha."
+   "explicacao": "Moscou tem a famosa Praça Vermelha.",
+   "imagem_prompt": "snowy birch forest in winter with soft light, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital da China?",
@@ -211,7 +222,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital da China? A, Xangai. B, Pequim. C, Cantão. D, Hong Kong.",
    "pergunta_fala": "Qual é a capital da China?",
-   "explicacao": "Pequim tem a Cidade Proibida."
+   "explicacao": "Pequim tem a Cidade Proibida.",
+   "imagem_prompt": "Great Wall winding over green mountains, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital da Índia?",
@@ -225,7 +237,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital da Índia? A, Mumbai. B, Calcutá. C, Nova Délhi. D, Bangalore.",
    "pergunta_fala": "Qual é a capital da Índia?",
-   "explicacao": "Mumbai é a cidade mais populosa, mas a capital é Nova Délhi."
+   "explicacao": "Mumbai é a cidade mais populosa, mas a capital é Nova Délhi.",
+   "imagem_prompt": "Taj Mahal at sunrise with reflecting pool, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital de Marrocos?",
@@ -239,7 +252,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital de Marrocos? A, Casablanca. B, Marrakech. C, Fez. D, Rabat.",
    "pergunta_fala": "Qual é a capital de Marrocos?",
-   "explicacao": "Casablanca é a maior cidade, mas a capital é Rabat."
+   "explicacao": "Casablanca é a maior cidade, mas a capital é Rabat.",
+   "imagem_prompt": "blue painted narrow alley with potted plants in a hillside town, realistic photograph, high detail, no text, no letters, no logos"
   },
   {
    "pergunta": "Qual é a capital do Chile?",
@@ -253,7 +267,8 @@
    "tempo": 10,
    "narracao": "Qual é a capital do Chile? A, Santiago. B, Valparaíso. C, Lima. D, Concepción.",
    "pergunta_fala": "Qual é a capital do Chile?",
-   "explicacao": "Santiago fica ao pé da Cordilheira dos Andes."
+   "explicacao": "Santiago fica ao pé da Cordilheira dos Andes.",
+   "imagem_prompt": "salt flat desert with a volcano and pink flamingos, realistic photograph, high detail, no text, no letters, no logos"
   }
  ]
 }
