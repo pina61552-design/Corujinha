@@ -1,0 +1,113 @@
+{
+ "video_id": "quiz_604",
+ "tipo": "quem-sou-eu",
+ "titulo": "5 segundos. sem erros.: Quiz de Animais do Mundo",
+ "tema": "Animais do Mundo",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou o animal terrestre mais rápido e corro nas savanas."
+   ],
+   "resposta": "Guepardo",
+   "opcoes": [
+    "Leão",
+    "Guepardo",
+    "Antílope"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o animal terrestre mais rápido e corro nas savanas. A, Leão. B, Guepardo. C, Antílope.",
+   "pergunta_fala": "Quem sou eu? Sou o animal terrestre mais rápido e corro nas savanas.",
+   "imagem_prompt": "african savanna grassland at golden hour, empty of animals, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou o único mamífero que voa e uso o som para me orientar."
+   ],
+   "resposta": "Morcego",
+   "opcoes": [
+    "Coruja",
+    "Beija-flor",
+    "Morcego"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o único mamífero que voa e uso o som para me orientar. A, Coruja. B, Beija-flor. C, Morcego.",
+   "pergunta_fala": "Quem sou eu? Sou o único mamífero que voa e uso o som para me orientar.",
+   "imagem_prompt": "dark cave entrance at dusk with mist, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Vivo na Austrália, carrego o filhote numa bolsa e salto."
+   ],
+   "resposta": "Canguru",
+   "opcoes": [
+    "Canguru",
+    "Coala",
+    "Ornitorrinco"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Vivo na Austrália, carrego o filhote numa bolsa e salto. A, Canguru. B, Coala. C, Ornitorrinco.",
+   "pergunta_fala": "Quem sou eu? Vivo na Austrália, carrego o filhote numa bolsa e salto.",
+   "imagem_prompt": "red dirt outback landscape with sparse bushes, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Tenho uma tromba, orelhas enormes e vivo em manada."
+   ],
+   "resposta": "Elefante",
+   "opcoes": [
+    "Hipopótamo",
+    "Elefante",
+    "Rinoceronte"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Tenho uma tromba, orelhas enormes e vivo em manada. A, Hipopótamo. B, Elefante. C, Rinoceronte.",
+   "pergunta_fala": "Quem sou eu? Tenho uma tromba, orelhas enormes e vivo em manada.",
+   "imagem_prompt": "dusty plain with a watering hole at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Mandou bem! O Corujinha está orgulhoso de você.",
+ "conclusao_texto": "MANDOU BEM!",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Animais do Mundo",
+  "descricao": "Quiz de Animais do Mundo. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#animaisdomundo"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_604.png"
+ }
+}

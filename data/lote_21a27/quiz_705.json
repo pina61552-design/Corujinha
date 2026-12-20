@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_705",
+ "tipo": "tematico",
+ "titulo": "Será que erra?: Quiz de Curiosidades Gerais",
+ "tema": "Curiosidades Gerais",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>curiosidades gerais</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em curiosidades gerais. Vamos ver se você é mesmo?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Quantos dias tem um ano bissexto?",
+   "opcoes": [
+    "365",
+    "366",
+    "364"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos dias tem um ano bissexto? A, 365. B, 366. C, 364.",
+   "pergunta_fala": "Quantos dias tem um ano bissexto?"
+  },
+  {
+   "pergunta": "Qual é o único mamífero capaz de voar de verdade?",
+   "opcoes": [
+    "Esquilo-voador",
+    "Colugo",
+    "Morcego"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o único mamífero capaz de voar de verdade? A, Esquilo-voador. B, Colugo. C, Morcego.",
+   "pergunta_fala": "Qual é o único mamífero capaz de voar de verdade?"
+  },
+  {
+   "pergunta": "Qual cor se obtém misturando azul e amarelo?",
+   "opcoes": [
+    "Verde",
+    "Roxo",
+    "Laranja"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual cor se obtém misturando azul e amarelo? A, Verde. B, Roxo. C, Laranja.",
+   "pergunta_fala": "Qual cor se obtém misturando azul e amarelo?"
+  },
+  {
+   "pergunta": "Quantas cores tem o arco-íris?",
+   "opcoes": [
+    "Seis",
+    "Sete",
+    "Oito"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantas cores tem o arco-íris? A, Seis. B, Sete. C, Oito.",
+   "pergunta_fala": "Quantas cores tem o arco-íris?"
+  },
+  {
+   "pergunta": "Qual é o menor osso do corpo humano?",
+   "opcoes": [
+    "Rótula",
+    "Úmero",
+    "Estribo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o menor osso do corpo humano? A, Rótula. B, Úmero. C, Estribo.",
+   "pergunta_fala": "Qual é o menor osso do corpo humano?"
+  },
+  {
+   "pergunta": "Qual é o metal líquido à temperatura ambiente?",
+   "opcoes": [
+    "Mercúrio",
+    "Ferro",
+    "Alumínio"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o metal líquido à temperatura ambiente? A, Mercúrio. B, Ferro. C, Alumínio.",
+   "pergunta_fala": "Qual é o metal líquido à temperatura ambiente?"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em curiosidades gerais, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Curiosidades Gerais",
+  "descricao": "Quiz de Curiosidades Gerais. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#curiosidadesgerais"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_705.png"
+ }
+}

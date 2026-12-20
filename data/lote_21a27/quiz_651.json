@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_651",
+ "tipo": "multipla",
+ "titulo": "Pegadinha na 1ª: Quiz de Dinossauros",
+ "tema": "Dinossauros",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>dinossauros</b> engana muita gente. Será que você cai nela?",
+ "gancho_fala": "A primeira pergunta de dinossauros engana muita gente. Será que você cai nela?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Qual dinossauro carnívoro de dentes enormes é chamado de rei dos dinossauros?",
+   "opcoes": [
+    "Tiranossauro",
+    "Estegossauro",
+    "Braquiossauro"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual dinossauro carnívoro de dentes enormes é chamado de rei dos dinossauros? A, Tiranossauro. B, Estegossauro. C, Braquiossauro.",
+   "pergunta_fala": "Qual dinossauro carnívoro de dentes enormes é chamado de rei dos dinossauros?",
+   "imagem_prompt": "prehistoric jungle with giant ferns and misty morning light, no animals, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual dinossauro tinha três chifres no rosto?",
+   "opcoes": [
+    "Anquilossauro",
+    "Triceratops",
+    "Espinossauro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual dinossauro tinha três chifres no rosto? A, Anquilossauro. B, Triceratops. C, Espinossauro.",
+   "pergunta_fala": "Qual dinossauro tinha três chifres no rosto?",
+   "imagem_prompt": "prehistoric plains with volcanoes in the distance, no animals, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Há quantos anos os dinossauros desapareceram, mais ou menos?",
+   "opcoes": [
+    "10 milhões",
+    "200 milhões",
+    "66 milhões"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Há quantos anos os dinossauros desapareceram, mais ou menos? A, 10 milhões. B, 200 milhões. C, 66 milhões.",
+   "pergunta_fala": "Há quantos anos os dinossauros desapareceram, mais ou menos?",
+   "imagem_prompt": "dramatic night sky with a bright glowing streak, space art, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "O que causou a extinção dos dinossauros, segundo a maioria dos cientistas?",
+   "opcoes": [
+    "Um asteroide",
+    "Uma era glacial",
+    "Uma grande seca"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "O que causou a extinção dos dinossauros, segundo a maioria dos cientistas? A, Um asteroide. B, Uma era glacial. C, Uma grande seca.",
+   "pergunta_fala": "O que causou a extinção dos dinossauros, segundo a maioria dos cientistas?",
+   "imagem_prompt": "huge crater landscape seen from above, realistic, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual grupo de animais atuais descende dos dinossauros?",
+   "opcoes": [
+    "Lagartos",
+    "Aves",
+    "Tartarugas"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual grupo de animais atuais descende dos dinossauros? A, Lagartos. B, Aves. C, Tartarugas.",
+   "pergunta_fala": "Qual grupo de animais atuais descende dos dinossauros?",
+   "imagem_prompt": "a quiet forest at dawn with golden light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Como se chama o cientista que estuda fósseis de dinossauros?",
+   "opcoes": [
+    "Arqueólogo",
+    "Geólogo",
+    "Paleontólogo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Como se chama o cientista que estuda fósseis de dinossauros? A, Arqueólogo. B, Geólogo. C, Paleontólogo.",
+   "pergunta_fala": "Como se chama o cientista que estuda fósseis de dinossauros?",
+   "imagem_prompt": "a fossil dig site in a dry canyon, tools laid on the ground, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Dinossauros #Shorts",
+  "descricao": "Quiz de Dinossauros. Será que você acerta tudo? Novo quiz todos os dias no canal Teste Seu Conhecimento.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_651.png"
+ }
+}

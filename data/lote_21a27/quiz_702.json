@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_702",
+ "tipo": "tematico",
+ "titulo": "Aposto que você erra: Quiz de Livros e Escritores",
+ "tema": "Livros e Escritores",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de livros e escritores. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de livros e escritores. Prove que estou errado!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Quem escreveu Dom Casmurro?",
+   "opcoes": [
+    "José de Alencar",
+    "Machado de Assis",
+    "Graciliano Ramos"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem escreveu Dom Casmurro? A, José de Alencar. B, Machado de Assis. C, Graciliano Ramos.",
+   "pergunta_fala": "Quem escreveu Dom Casmurro?"
+  },
+  {
+   "pergunta": "Quem escreveu O Pequeno Príncipe?",
+   "opcoes": [
+    "Victor Hugo",
+    "Júlio Verne",
+    "Saint-Exupéry"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem escreveu O Pequeno Príncipe? A, Victor Hugo. B, Júlio Verne. C, Saint-Exupéry.",
+   "pergunta_fala": "Quem escreveu O Pequeno Príncipe?"
+  },
+  {
+   "pergunta": "Qual escritor criou o detetive Sherlock Holmes?",
+   "opcoes": [
+    "Arthur Conan Doyle",
+    "Agatha Christie",
+    "Edgar Allan Poe"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual escritor criou o detetive Sherlock Holmes? A, Arthur Conan Doyle. B, Agatha Christie. C, Edgar Allan Poe.",
+   "pergunta_fala": "Qual escritor criou o detetive Sherlock Holmes?"
+  },
+  {
+   "pergunta": "Quem escreveu Os Lusíadas?",
+   "opcoes": [
+    "Fernando Pessoa",
+    "Camões",
+    "Eça de Queirós"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem escreveu Os Lusíadas? A, Fernando Pessoa. B, Camões. C, Eça de Queirós.",
+   "pergunta_fala": "Quem escreveu Os Lusíadas?"
+  },
+  {
+   "pergunta": "Quem escreveu a série Harry Potter?",
+   "opcoes": [
+    "J. R. R. Tolkien",
+    "C. S. Lewis",
+    "J. K. Rowling"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem escreveu a série Harry Potter? A, J. R. R. Tolkien. B, C. S. Lewis. C, J. K. Rowling.",
+   "pergunta_fala": "Quem escreveu a série Harry Potter?"
+  },
+  {
+   "pergunta": "Quem escreveu Vidas Secas?",
+   "opcoes": [
+    "Graciliano Ramos",
+    "Jorge Amado",
+    "Clarice Lispector"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem escreveu Vidas Secas? A, Graciliano Ramos. B, Jorge Amado. C, Clarice Lispector.",
+   "pergunta_fala": "Quem escreveu Vidas Secas?"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de livros e escritores: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Livros e Escritores",
+  "descricao": "Quiz de Livros e Escritores. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#livroseescritores"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_702.png"
+ }
+}

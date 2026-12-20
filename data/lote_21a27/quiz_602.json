@@ -1,0 +1,85 @@
+{
+ "video_id": "quiz_602",
+ "tipo": "verdadeiro-falso",
+ "titulo": "Aposto que você erra: Quiz de Corpo Humano",
+ "tema": "Corpo Humano",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de corpo humano. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de corpo humano. Prove que estou errado!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "afirmacao": "O coração humano tem quatro cavidades.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O coração humano tem quatro cavidades.",
+   "pergunta_fala": "Verdadeiro ou falso? O coração humano tem quatro cavidades.",
+   "explicacao": "Dois átrios e dois ventrículos.",
+   "imagem_prompt": "a person resting a hand on their chest, soft warm light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Os humanos usam apenas dez por cento do cérebro.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Os humanos usam apenas dez por cento do cérebro.",
+   "pergunta_fala": "Verdadeiro ou falso? Os humanos usam apenas dez por cento do cérebro.",
+   "explicacao": "É um mito: usamos o cérebro todo.",
+   "imagem_prompt": "abstract glowing blue network of lights on a dark background, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O osso mais longo do corpo é o fêmur.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O osso mais longo do corpo é o fêmur.",
+   "pergunta_fala": "Verdadeiro ou falso? O osso mais longo do corpo é o fêmur.",
+   "explicacao": "Fica na coxa e é também o mais forte.",
+   "imagem_prompt": "a runner's legs on an athletics track, motion blur, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Os adultos têm mais ossos do que os bebês.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Os adultos têm mais ossos do que os bebês.",
+   "pergunta_fala": "Verdadeiro ou falso? Os adultos têm mais ossos do que os bebês.",
+   "explicacao": "Bebês nascem com cerca de trezentos ossos, que se fundem e ficam em duzentos e seis.",
+   "imagem_prompt": "tiny newborn baby feet in soft light, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Até as corujas erram, só que elas fazem isso de noite.",
+ "conclusao_texto": "ATÉ AS CORUJAS ERRAM",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Corpo Humano",
+  "descricao": "Quiz de Corpo Humano. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#corpohumano"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_602.png"
+ }
+}

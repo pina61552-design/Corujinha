@@ -1,0 +1,146 @@
+{
+ "video_id": "quiz_704",
+ "tipo": "quem-sou-eu",
+ "titulo": "5 segundos. sem erros.: Quiz de Comidas do Mundo",
+ "tema": "Comidas do Mundo",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou um prato italiano redondo, com molho de tomate e queijo."
+   ],
+   "resposta": "Pizza",
+   "opcoes": [
+    "Pizza",
+    "Lasanha",
+    "Risoto"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou um prato italiano redondo, com molho de tomate e queijo. A, Pizza. B, Lasanha. C, Risoto.",
+   "pergunta_fala": "Quem sou eu? Sou um prato italiano redondo, com molho de tomate e queijo.",
+   "imagem_prompt": "rustic wooden table with flour and basil leaves, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou um bolinho de arroz com peixe cru, típico do Japão."
+   ],
+   "resposta": "Sushi",
+   "opcoes": [
+    "Tempura",
+    "Sushi",
+    "Lámen"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou um bolinho de arroz com peixe cru, típico do Japão. A, Tempura. B, Sushi. C, Lámen.",
+   "pergunta_fala": "Quem sou eu? Sou um bolinho de arroz com peixe cru, típico do Japão.",
+   "imagem_prompt": "a bamboo mat on a wooden table with chopsticks, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou uma tortilha de milho dobrada e recheada, típica do México."
+   ],
+   "resposta": "Taco",
+   "opcoes": [
+    "Pastel",
+    "Crepe",
+    "Taco"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou uma tortilha de milho dobrada e recheada, típica do México. A, Pastel. B, Crepe. C, Taco.",
+   "pergunta_fala": "Quem sou eu? Sou uma tortilha de milho dobrada e recheada, típica do México.",
+   "imagem_prompt": "colorful mexican market stall with chili peppers, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou um prato brasileiro de feijão preto com carnes de porco."
+   ],
+   "resposta": "Feijoada",
+   "opcoes": [
+    "Feijoada",
+    "Moqueca",
+    "Vatapá"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou um prato brasileiro de feijão preto com carnes de porco. A, Feijoada. B, Moqueca. C, Vatapá.",
+   "pergunta_fala": "Quem sou eu? Sou um prato brasileiro de feijão preto com carnes de porco.",
+   "imagem_prompt": "a clay pot on a wooden table with rising steam, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou um queijo francês macio, de casca branca."
+   ],
+   "resposta": "Brie",
+   "opcoes": [
+    "Gouda",
+    "Brie",
+    "Parmesão"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou um queijo francês macio, de casca branca. A, Gouda. B, Brie. C, Parmesão.",
+   "pergunta_fala": "Quem sou eu? Sou um queijo francês macio, de casca branca.",
+   "imagem_prompt": "a wooden board with grapes and a knife, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou uma sobremesa italiana de café, mascarpone e cacau."
+   ],
+   "resposta": "Tiramisù",
+   "opcoes": [
+    "Pudim",
+    "Cannoli",
+    "Tiramisù"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou uma sobremesa italiana de café, mascarpone e cacau. A, Pudim. B, Cannoli. C, Tiramisù.",
+   "pergunta_fala": "Quem sou eu? Sou uma sobremesa italiana de café, mascarpone e cacau.",
+   "imagem_prompt": "an espresso cup next to cocoa powder on a dark table, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Comidas do Mundo",
+  "descricao": "Quiz de Comidas do Mundo. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#comidasdomundo"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_704.png"
+ }
+}

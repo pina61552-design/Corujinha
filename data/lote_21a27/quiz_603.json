@@ -1,0 +1,109 @@
+{
+ "video_id": "quiz_603",
+ "tipo": "niveis",
+ "titulo": "Parece fácil, mas não é: Quiz de Sistema Solar",
+ "tema": "Sistema Solar",
+ "modelo": 3,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>sistema solar</b> parece fácil, mas não é. Qual será a resposta?",
+ "gancho_fala": "A primeira pergunta de sistema solar parece fácil, mas não é. Qual será a resposta?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o planeta mais próximo do Sol?",
+   "opcoes": [
+    "Mercúrio",
+    "Vênus",
+    "Marte"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível um. Qual é o planeta mais próximo do Sol? A, Mercúrio. B, Vênus. C, Marte.",
+   "pergunta_fala": "Nível um. Qual é o planeta mais próximo do Sol?",
+   "nivel": 1,
+   "nome_nivel": "Fácil",
+   "imagem_prompt": "bright sun rising over a dark rocky horizon, space art, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual planeta é conhecido como planeta vermelho?",
+   "opcoes": [
+    "Júpiter",
+    "Marte",
+    "Saturno"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível dois. Qual planeta é conhecido como planeta vermelho? A, Júpiter. B, Marte. C, Saturno.",
+   "pergunta_fala": "Nível dois. Qual planeta é conhecido como planeta vermelho?",
+   "nivel": 2,
+   "nome_nivel": "Médio",
+   "imagem_prompt": "red sandy desert dunes under a pale sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é a maior lua de Saturno?",
+   "opcoes": [
+    "Europa",
+    "Ganimedes",
+    "Titã"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível três. Qual é a maior lua de Saturno? A, Europa. B, Ganimedes. C, Titã.",
+   "pergunta_fala": "Nível três. Qual é a maior lua de Saturno?",
+   "nivel": 3,
+   "nome_nivel": "Difícil",
+   "imagem_prompt": "deep space with distant stars and a glowing nebula, space art, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual planeta gira deitado, com o eixo muito inclinado?",
+   "opcoes": [
+    "Urano",
+    "Netuno",
+    "Vênus"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível quatro. Qual planeta gira deitado, com o eixo muito inclinado? A, Urano. B, Netuno. C, Vênus.",
+   "pergunta_fala": "Nível quatro. Qual planeta gira deitado, com o eixo muito inclinado?",
+   "nivel": 4,
+   "nome_nivel": "Impossível",
+   "imagem_prompt": "a spinning top lying on its side on a table, macro photograph, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Curiosidade final: quem acerta isso já sabe mais do que muita gente em sistema solar.",
+ "conclusao_texto": "CURIOSIDADE FINAL",
+ "publicacao": {
+  "titulo_youtube": "Parece fácil, mas não é: Quiz de Sistema Solar",
+  "descricao": "Quiz de Sistema Solar. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#sistemasolar"
+  ]
+ },
+ "capa": {
+  "texto": "PARECE FÁCIL, MAS NÃO É",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_603.png"
+ }
+}

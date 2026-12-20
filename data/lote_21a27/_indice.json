@@ -1,0 +1,128 @@
+{
+ "quiz_601": {
+  "plataforma": "perfil",
+  "conteudo": "P1",
+  "modelo": 1,
+  "tema": "Oceanos e Mares",
+  "imagens": 4
+ },
+ "quiz_602": {
+  "plataforma": "perfil",
+  "conteudo": "P2",
+  "modelo": 2,
+  "tema": "Corpo Humano",
+  "imagens": 4
+ },
+ "quiz_603": {
+  "plataforma": "perfil",
+  "conteudo": "P3",
+  "modelo": 3,
+  "tema": "Sistema Solar",
+  "imagens": 4
+ },
+ "quiz_604": {
+  "plataforma": "perfil",
+  "conteudo": "P4",
+  "modelo": 13,
+  "tema": "Animais do Mundo",
+  "imagens": 4
+ },
+ "quiz_631": {
+  "plataforma": "pagina",
+  "conteudo": "S1",
+  "modelo": 1,
+  "tema": "Dinossauros",
+  "imagens": 6
+ },
+ "quiz_651": {
+  "plataforma": "youtube",
+  "conteudo": "S1",
+  "modelo": 1,
+  "tema": "Dinossauros",
+  "imagens": 6
+ },
+ "quiz_632": {
+  "plataforma": "pagina",
+  "conteudo": "S2",
+  "modelo": 4,
+  "tema": "Grandes Exploradores",
+  "imagens": 0
+ },
+ "quiz_652": {
+  "plataforma": "youtube",
+  "conteudo": "S2",
+  "modelo": 4,
+  "tema": "Grandes Exploradores",
+  "imagens": 0
+ },
+ "quiz_633": {
+  "plataforma": "pagina",
+  "conteudo": "S3",
+  "modelo": 1,
+  "tema": "Tecnologia e Internet",
+  "imagens": 6
+ },
+ "quiz_653": {
+  "plataforma": "youtube",
+  "conteudo": "S3",
+  "modelo": 1,
+  "tema": "Tecnologia e Internet",
+  "imagens": 6
+ },
+ "quiz_634": {
+  "plataforma": "pagina",
+  "conteudo": "S4",
+  "modelo": 2,
+  "tema": "Mitos e Verdades",
+  "imagens": 6
+ },
+ "quiz_654": {
+  "plataforma": "youtube",
+  "conteudo": "S4",
+  "modelo": 2,
+  "tema": "Mitos e Verdades",
+  "imagens": 6
+ },
+ "quiz_701": {
+  "plataforma": "tiktok",
+  "conteudo": "T1",
+  "modelo": 1,
+  "tema": "Países da África",
+  "imagens": 6
+ },
+ "quiz_702": {
+  "plataforma": "tiktok",
+  "conteudo": "T2",
+  "modelo": 4,
+  "tema": "Livros e Escritores",
+  "imagens": 0
+ },
+ "quiz_703": {
+  "plataforma": "tiktok",
+  "conteudo": "T3",
+  "modelo": 2,
+  "tema": "Clima e Tempo",
+  "imagens": 6
+ },
+ "quiz_704": {
+  "plataforma": "tiktok",
+  "conteudo": "T4",
+  "modelo": 13,
+  "tema": "Comidas do Mundo",
+  "imagens": 6
+ },
+ "quiz_705": {
+  "plataforma": "tiktok",
+  "conteudo": "T5",
+  "modelo": 4,
+  "tema": "Curiosidades Gerais",
+  "imagens": 0
+ },
+ "quiz_706": {
+  "plataforma": "tiktok",
+  "conteudo": "T6",
+  "modelo": 4,
+  "tema": "Música Brasileira",
+  "imagens": 0
+ }
+}

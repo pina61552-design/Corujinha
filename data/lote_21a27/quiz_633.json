@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_633",
+ "tipo": "multipla",
+ "titulo": "Atenção na 1ª: Quiz de Tecnologia e Internet",
+ "tema": "Tecnologia e Internet",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Atenção na primeira pergunta de <b>tecnologia e internet</b>. Muita gente erra logo aí!",
+ "gancho_fala": "Atenção na primeira pergunta de tecnologia e internet. Muita gente erra logo aí!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual empresa é dona do sistema Android?",
+   "opcoes": [
+    "Apple",
+    "Microsoft",
+    "Google"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual empresa é dona do sistema Android? A, Apple. B, Microsoft. C, Google.",
+   "pergunta_fala": "Qual empresa é dona do sistema Android?",
+   "imagem_prompt": "a smartphone lying on a desk next to a coffee cup, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual parte do computador é conhecida como o cérebro da máquina?",
+   "opcoes": [
+    "Processador",
+    "Monitor",
+    "Teclado"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual parte do computador é conhecida como o cérebro da máquina? A, Processador. B, Monitor. C, Teclado.",
+   "pergunta_fala": "Qual parte do computador é conhecida como o cérebro da máquina?",
+   "imagem_prompt": "close-up of a computer circuit board with golden lines, macro photograph, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Quantos bits tem um byte?",
+   "opcoes": [
+    "Quatro",
+    "Oito",
+    "Dezesseis"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos bits tem um byte? A, Quatro. B, Oito. C, Dezesseis.",
+   "pergunta_fala": "Quantos bits tem um byte?",
+   "imagem_prompt": "abstract blue digital pattern of small glowing dots, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual cabo liga o computador à internet por fio?",
+   "opcoes": [
+    "HDMI",
+    "USB",
+    "Ethernet"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual cabo liga o computador à internet por fio? A, HDMI. B, USB. C, Ethernet.",
+   "pergunta_fala": "Qual cabo liga o computador à internet por fio?",
+   "imagem_prompt": "a tidy desk with a laptop and a router with blinking lights, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Quem fundou a Microsoft ao lado de Paul Allen?",
+   "opcoes": [
+    "Bill Gates",
+    "Steve Jobs",
+    "Mark Zuckerberg"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem fundou a Microsoft ao lado de Paul Allen? A, Bill Gates. B, Steve Jobs. C, Mark Zuckerberg.",
+   "pergunta_fala": "Quem fundou a Microsoft ao lado de Paul Allen?",
+   "imagem_prompt": "a vintage 1980s computer on a wooden desk, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "O que significa a sigla IA, muito falada hoje?",
+   "opcoes": [
+    "Internet Avançada",
+    "Inteligência Artificial",
+    "Informação Aplicada"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "O que significa a sigla IA, muito falada hoje? A, Internet Avançada. B, Inteligência Artificial. C, Informação Aplicada.",
+   "pergunta_fala": "O que significa a sigla IA, muito falada hoje?",
+   "imagem_prompt": "a friendly white humanoid robot head with soft lighting, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "publicacao": {
+  "titulo_youtube": "Atenção na 1ª: Quiz de Tecnologia e Internet",
+  "descricao": "Quiz de Tecnologia e Internet. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#tecnologiaeinternet"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "ATENÇÃO NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_633.png"
+ }
+}

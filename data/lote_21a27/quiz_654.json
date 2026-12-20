@@ -1,0 +1,104 @@
+{
+ "video_id": "quiz_654",
+ "tipo": "verdadeiro-falso",
+ "titulo": "Você acerta tudo?: Quiz de Mitos e Verdades",
+ "tema": "Mitos e Verdades",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>mitos e verdades</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de mitos e verdades. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "afirmacao": "Os morcegos são cegos.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Os morcegos são cegos.",
+   "pergunta_fala": "Verdadeiro ou falso? Os morcegos são cegos.",
+   "explicacao": "Eles enxergam, e ainda usam o som para se orientar.",
+   "imagem_prompt": "dark cave entrance with mist, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O relâmpago pode cair duas vezes no mesmo lugar.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O relâmpago pode cair duas vezes no mesmo lugar.",
+   "pergunta_fala": "Verdadeiro ou falso? O relâmpago pode cair duas vezes no mesmo lugar.",
+   "explicacao": "Prédios altos são atingidos várias vezes por ano.",
+   "imagem_prompt": "stormy sky over a city skyline at dusk, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "A Grande Muralha da China é visível a olho nu do espaço.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A Grande Muralha da China é visível a olho nu do espaço.",
+   "pergunta_fala": "Verdadeiro ou falso? A Grande Muralha da China é visível a olho nu do espaço.",
+   "explicacao": "É um mito: ela é muito comprida, mas estreita demais.",
+   "imagem_prompt": "planet Earth seen from orbit with clouds, space photograph, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O mel nunca estraga.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O mel nunca estraga.",
+   "pergunta_fala": "Verdadeiro ou falso? O mel nunca estraga.",
+   "explicacao": "Guardado direito, o mel pode durar milhares de anos.",
+   "imagem_prompt": "a jar of golden honey on a rustic wooden table, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Os camaleões mudam de cor só para se camuflar.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Os camaleões mudam de cor só para se camuflar.",
+   "pergunta_fala": "Verdadeiro ou falso? Os camaleões mudam de cor só para se camuflar.",
+   "explicacao": "Mudam de cor sobretudo para se comunicar e regular a temperatura.",
+   "imagem_prompt": "tropical leaves close-up with vibrant colors, no animals, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Os golfinhos são mamíferos.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Os golfinhos são mamíferos.",
+   "pergunta_fala": "Verdadeiro ou falso? Os golfinhos são mamíferos.",
+   "explicacao": "Eles respiram ar e amamentam os filhotes.",
+   "imagem_prompt": "ocean waves at sunrise with sparkling light, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Mitos e Verdades #Shorts",
+  "descricao": "Quiz de Mitos e Verdades. Será que você acerta tudo? Novo quiz todos os dias no canal Teste Seu Conhecimento.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_654.png"
+ }
+}

@@ -1,0 +1,110 @@
+[
+ {
+  "quando_utc": "2026-12-21T14:00:00Z",
+  "hora_brasilia": "11:00",
+  "plataforma": "tiktok",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_701.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T15:00:00Z",
+  "hora_brasilia": "12:00",
+  "plataforma": "instagram",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_631.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T19:00:00Z",
+  "hora_brasilia": "16:00",
+  "plataforma": "tiktok",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_702.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T21:00:00Z",
+  "hora_brasilia": "18:00",
+  "plataforma": "instagram",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_701.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T23:00:00Z",
+  "hora_brasilia": "20:00",
+  "plataforma": "tiktok",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_703.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T00:00:00Z",
+  "hora_brasilia": "21:00",
+  "plataforma": "instagram",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_632.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T14:00:00Z",
+  "hora_brasilia": "11:00",
+  "plataforma": "tiktok",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_704.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T15:00:00Z",
+  "hora_brasilia": "12:00",
+  "plataforma": "instagram",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_633.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T19:00:00Z",
+  "hora_brasilia": "16:00",
+  "plataforma": "tiktok",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_705.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T21:00:00Z",
+  "hora_brasilia": "18:00",
+  "plataforma": "instagram",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_704.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T23:00:00Z",
+  "hora_brasilia": "20:00",
+  "plataforma": "tiktok",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_706.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-23T00:00:00Z",
+  "hora_brasilia": "21:00",
+  "plataforma": "instagram",
+  "tipo": "6 perguntas",
+  "json": "data/lote_21a27/quiz_634.json",
+  "publicacao": "manual_windsor",
+  "estado": "criado"
+ }
+]

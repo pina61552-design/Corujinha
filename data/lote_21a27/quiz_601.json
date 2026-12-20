@@ -1,0 +1,101 @@
+{
+ "video_id": "quiz_601",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo?: Quiz de Oceanos e Mares",
+ "tema": "Oceanos e Mares",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as quatro perguntas de <b>oceanos e mares</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as quatro perguntas de oceanos e mares. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior oceano do planeta?",
+   "opcoes": [
+    "Atlântico",
+    "Pacífico",
+    "Índico"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o maior oceano do planeta? A, Atlântico. B, Pacífico. C, Índico.",
+   "pergunta_fala": "Qual é o maior oceano do planeta?",
+   "imagem_prompt": "vast open ocean at sunrise, calm blue water to the horizon, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual mar fica entre a Europa e a África?",
+   "opcoes": [
+    "Vermelho",
+    "Negro",
+    "Mediterrâneo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual mar fica entre a Europa e a África? A, Vermelho. B, Negro. C, Mediterrâneo.",
+   "pergunta_fala": "Qual mar fica entre a Europa e a África?",
+   "imagem_prompt": "sunny coastline with turquoise water seen from a cliff, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é o maior animal do oceano?",
+   "opcoes": [
+    "Baleia-azul",
+    "Tubarão-branco",
+    "Orca"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior animal do oceano? A, Baleia-azul. B, Tubarão-branco. C, Orca.",
+   "pergunta_fala": "Qual é o maior animal do oceano?",
+   "imagem_prompt": "deep blue underwater scene with rays of light, empty open water, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual mar é tão salgado que as pessoas flutuam nele?",
+   "opcoes": [
+    "Mar Vermelho",
+    "Mar Morto",
+    "Mar Negro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual mar é tão salgado que as pessoas flutuam nele? A, Mar Vermelho. B, Mar Morto. C, Mar Negro.",
+   "pergunta_fala": "Qual mar é tão salgado que as pessoas flutuam nele?",
+   "imagem_prompt": "still pale lake in a dry rocky landscape at dawn, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "Volte amanhã: o Corujinha já preparou outro desafio.",
+ "conclusao_texto": "AMANHÃ, OUTRO DESAFIO",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Oceanos e Mares",
+  "descricao": "Quiz de Oceanos e Mares. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#oceanosemares"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_601.png"
+ }
+}

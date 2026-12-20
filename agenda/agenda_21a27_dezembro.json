@@ -1,0 +1,86 @@
+[
+ {
+  "quando_utc": "2026-12-21T14:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_601.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T20:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_602.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T15:00:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_651.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T21:30:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_652.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T15:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_631.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T20:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_632.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T14:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_603.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T20:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_604.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T15:00:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_653.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T21:30:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_654.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T15:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_633.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T20:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_634.json",
+  "estado": "criado"
+ }
+]

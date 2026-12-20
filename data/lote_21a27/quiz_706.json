@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_706",
+ "tipo": "tematico",
+ "titulo": "Você acerta tudo?: Quiz de Música Brasileira",
+ "tema": "Música Brasileira",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>música brasileira</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de música brasileira. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Quem é conhecido como o Rei do Baião?",
+   "opcoes": [
+    "Tom Jobim",
+    "Gilberto Gil",
+    "Luiz Gonzaga"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem é conhecido como o Rei do Baião? A, Tom Jobim. B, Gilberto Gil. C, Luiz Gonzaga.",
+   "pergunta_fala": "Quem é conhecido como o Rei do Baião?"
+  },
+  {
+   "pergunta": "Qual ritmo brasileiro nasceu no Rio e é ligado a Cartola e Noel Rosa?",
+   "opcoes": [
+    "Samba",
+    "Forró",
+    "Sertanejo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual ritmo brasileiro nasceu no Rio e é ligado a Cartola e Noel Rosa? A, Samba. B, Forró. C, Sertanejo.",
+   "pergunta_fala": "Qual ritmo brasileiro nasceu no Rio e é ligado a Cartola e Noel Rosa?"
+  },
+  {
+   "pergunta": "Quem compôs Garota de Ipanema com Vinicius de Moraes?",
+   "opcoes": [
+    "Chico Buarque",
+    "Tom Jobim",
+    "Caetano Veloso"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem compôs Garota de Ipanema com Vinicius de Moraes? A, Chico Buarque. B, Tom Jobim. C, Caetano Veloso.",
+   "pergunta_fala": "Quem compôs Garota de Ipanema com Vinicius de Moraes?"
+  },
+  {
+   "pergunta": "Qual instrumento de foles é típico do forró?",
+   "opcoes": [
+    "Cavaquinho",
+    "Berimbau",
+    "Sanfona"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual instrumento de foles é típico do forró? A, Cavaquinho. B, Berimbau. C, Sanfona.",
+   "pergunta_fala": "Qual instrumento de foles é típico do forró?"
+  },
+  {
+   "pergunta": "Qual instrumento de uma corda e arco acompanha a capoeira?",
+   "opcoes": [
+    "Berimbau",
+    "Pandeiro",
+    "Atabaque"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual instrumento de uma corda e arco acompanha a capoeira? A, Berimbau. B, Pandeiro. C, Atabaque.",
+   "pergunta_fala": "Qual instrumento de uma corda e arco acompanha a capoeira?"
+  },
+  {
+   "pergunta": "Qual cantora é chamada de Rainha do Rock brasileiro?",
+   "opcoes": [
+    "Elis Regina",
+    "Rita Lee",
+    "Gal Costa"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual cantora é chamada de Rainha do Rock brasileiro? A, Elis Regina. B, Rita Lee. C, Gal Costa.",
+   "pergunta_fala": "Qual cantora é chamada de Rainha do Rock brasileiro?"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "E se a próxima pergunta fosse ainda mais difícil?",
+ "conclusao_texto": "E SE FOSSE MAIS DIFÍCIL?",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Música Brasileira",
+  "descricao": "Quiz de Música Brasileira. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#músicabrasileira"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_706.png"
+ }
+}

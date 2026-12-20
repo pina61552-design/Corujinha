@@ -1,0 +1,104 @@
+{
+ "video_id": "quiz_703",
+ "tipo": "verdadeiro-falso",
+ "titulo": "Pegadinha escondida: Quiz de Clima e Tempo",
+ "tema": "Clima e Tempo",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Tem uma <b>pegadinha</b> escondida logo na primeira pergunta de <b>clima e tempo</b>. Consegue achar?",
+ "gancho_fala": "Tem uma pegadinha escondida logo na primeira pergunta de clima e tempo. Consegue achar?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "afirmacao": "O arco-íris aparece quando há sol e chuva ao mesmo tempo.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O arco-íris aparece quando há sol e chuva ao mesmo tempo.",
+   "pergunta_fala": "Verdadeiro ou falso? O arco-íris aparece quando há sol e chuva ao mesmo tempo.",
+   "explicacao": "A luz do sol se divide nas gotas de água.",
+   "imagem_prompt": "dark rain clouds with a bright sun ray over green hills, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O Brasil tem estações do ano bem marcadas em todo o território.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O Brasil tem estações do ano bem marcadas em todo o território.",
+   "pergunta_fala": "Verdadeiro ou falso? O Brasil tem estações do ano bem marcadas em todo o território.",
+   "explicacao": "No Norte e no Nordeste há sobretudo períodos de chuva e de seca.",
+   "imagem_prompt": "tropical rainforest canopy after rain, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O trovão é mais rápido que o relâmpago.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O trovão é mais rápido que o relâmpago.",
+   "pergunta_fala": "Verdadeiro ou falso? O trovão é mais rápido que o relâmpago.",
+   "explicacao": "A luz viaja mais rápido que o som, por isso vemos o raio antes de ouvir o trovão.",
+   "imagem_prompt": "night storm with distant lightning over fields, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Furacão e tufão são o mesmo fenômeno, com nomes diferentes por região.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Furacão e tufão são o mesmo fenômeno, com nomes diferentes por região.",
+   "pergunta_fala": "Verdadeiro ou falso? Furacão e tufão são o mesmo fenômeno, com nomes diferentes por região.",
+   "explicacao": "Muda o nome conforme o oceano onde se forma.",
+   "imagem_prompt": "swirling clouds over an ocean seen from space, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "A neve é feita de gotas de chuva congeladas.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A neve é feita de gotas de chuva congeladas.",
+   "pergunta_fala": "Verdadeiro ou falso? A neve é feita de gotas de chuva congeladas.",
+   "explicacao": "A neve se forma de cristais de gelo dentro das nuvens.",
+   "imagem_prompt": "quiet snow-free winter forest in morning fog, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O Saara já foi uma região verde há milhares de anos.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O Saara já foi uma região verde há milhares de anos.",
+   "pergunta_fala": "Verdadeiro ou falso? O Saara já foi uma região verde há milhares de anos.",
+   "explicacao": "Há cerca de dez mil anos tinha lagos e vegetação.",
+   "imagem_prompt": "wide shot of dry desert dunes, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em clima e tempo.",
+ "conclusao_texto": "ESPECIALISTA EM CLIMA E TEMPO",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha escondida: Quiz de Clima e Tempo",
+  "descricao": "Quiz de Clima e Tempo. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#climaetempo"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA ESCONDIDA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_703.png"
+ }
+}

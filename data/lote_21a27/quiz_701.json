@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_701",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo?: Quiz de Países da África",
+ "tema": "Países da África",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>países da áfrica</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de países da áfrica. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o país mais populoso da África?",
+   "opcoes": [
+    "Nigéria",
+    "Etiópia",
+    "Egito"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o país mais populoso da África? A, Nigéria. B, Etiópia. C, Egito.",
+   "pergunta_fala": "Qual é o país mais populoso da África?",
+   "imagem_prompt": "busy african city street at sunset, realistic photograph, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é o maior rio da África?",
+   "opcoes": [
+    "Congo",
+    "Nilo",
+    "Níger"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o maior rio da África? A, Congo. B, Nilo. C, Níger.",
+   "pergunta_fala": "Qual é o maior rio da África?",
+   "imagem_prompt": "wide river winding through green land seen from above, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual país africano tem a Cidade do Cabo?",
+   "opcoes": [
+    "Namíbia",
+    "Quênia",
+    "África do Sul"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual país africano tem a Cidade do Cabo? A, Namíbia. B, Quênia. C, África do Sul.",
+   "pergunta_fala": "Qual país africano tem a Cidade do Cabo?",
+   "imagem_prompt": "coastal city under a flat mountain at dawn, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é a capital do Quênia?",
+   "opcoes": [
+    "Nairóbi",
+    "Mombaça",
+    "Campala"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Quênia? A, Nairóbi. B, Mombaça. C, Campala.",
+   "pergunta_fala": "Qual é a capital do Quênia?",
+   "imagem_prompt": "african savanna with a lone acacia tree at sunset, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é a capital de Angola?",
+   "opcoes": [
+    "Benguela",
+    "Luanda",
+    "Huambo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a capital de Angola? A, Benguela. B, Luanda. C, Huambo.",
+   "pergunta_fala": "Qual é a capital de Angola?",
+   "imagem_prompt": "atlantic coast bay with palm trees at sunset, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é o maior deserto quente da África?",
+   "opcoes": [
+    "Kalahari",
+    "Namibe",
+    "Saara"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o maior deserto quente da África? A, Kalahari. B, Namibe. C, Saara.",
+   "pergunta_fala": "Qual é o maior deserto quente da África?",
+   "imagem_prompt": "sand dunes under a clear sky, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Países da África",
+  "descricao": "Quiz de Países da África. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#paísesdaáfrica"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_701.png"
+ }
+}

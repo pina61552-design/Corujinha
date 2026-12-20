@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_652",
+ "tipo": "tematico",
+ "titulo": "5 segundos. sem erros.: Quiz de Grandes Exploradores",
+ "tema": "Grandes Exploradores",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Quem liderou a expedição que iniciou a primeira volta ao mundo, em 1519?",
+   "opcoes": [
+    "Cristóvão Colombo",
+    "Fernão de Magalhães",
+    "Pedro Álvares Cabral"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem liderou a expedição que iniciou a primeira volta ao mundo, em 1519? A, Cristóvão Colombo. B, Fernão de Magalhães. C, Pedro Álvares Cabral.",
+   "pergunta_fala": "Quem liderou a expedição que iniciou a primeira volta ao mundo, em 1519?"
+  },
+  {
+   "pergunta": "Qual navegador português chegou à Índia por mar em 1498?",
+   "opcoes": [
+    "Bartolomeu Dias",
+    "Diogo Cão",
+    "Vasco da Gama"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual navegador português chegou à Índia por mar em 1498? A, Bartolomeu Dias. B, Diogo Cão. C, Vasco da Gama.",
+   "pergunta_fala": "Qual navegador português chegou à Índia por mar em 1498?"
+  },
+  {
+   "pergunta": "Quem foi o primeiro a chegar ao Polo Sul, em 1911?",
+   "opcoes": [
+    "Roald Amundsen",
+    "Robert Scott",
+    "Ernest Shackleton"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem foi o primeiro a chegar ao Polo Sul, em 1911? A, Roald Amundsen. B, Robert Scott. C, Ernest Shackleton.",
+   "pergunta_fala": "Quem foi o primeiro a chegar ao Polo Sul, em 1911?"
+  },
+  {
+   "pergunta": "Qual navegador chegou à América em 1492?",
+   "opcoes": [
+    "Américo Vespúcio",
+    "Cristóvão Colombo",
+    "Marco Polo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual navegador chegou à América em 1492? A, Américo Vespúcio. B, Cristóvão Colombo. C, Marco Polo.",
+   "pergunta_fala": "Qual navegador chegou à América em 1492?"
+  },
+  {
+   "pergunta": "Quem foi o primeiro ser humano a ir ao espaço?",
+   "opcoes": [
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Yuri Gagarin"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem foi o primeiro ser humano a ir ao espaço? A, Neil Armstrong. B, Buzz Aldrin. C, Yuri Gagarin.",
+   "pergunta_fala": "Quem foi o primeiro ser humano a ir ao espaço?"
+  },
+  {
+   "pergunta": "Qual mercador veneziano viajou até a China e escreveu sobre a viagem?",
+   "opcoes": [
+    "Marco Polo",
+    "Ibn Battuta",
+    "Colombo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual mercador veneziano viajou até a China e escreveu sobre a viagem? A, Marco Polo. B, Ibn Battuta. C, Colombo.",
+   "pergunta_fala": "Qual mercador veneziano viajou até a China e escreveu sobre a viagem?"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Grandes Exploradores #Shorts",
+  "descricao": "Quiz de Grandes Exploradores. Será que você acerta tudo? Novo quiz todos os dias no canal Teste Seu Conhecimento.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_652.png"
+ }
+}
