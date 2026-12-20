@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_671",
+ "tipo": "multipla",
+ "titulo": "Quiz de História do Mundo: 15 perguntas, quantas você acerta?",
+ "tema": "História do Mundo",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 420,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Quinze perguntas de <b>história do mundo</b>. Será que você acerta todas?",
+ "gancho_fala": "Quinze perguntas de história do mundo. Será que você acerta todas?",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#041a3a",
+  "b": "#1d6fd1",
+  "c": "#031530",
+  "vidro": "rgba(80,160,255,.20)",
+  "sombra": "rgba(2,12,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_671.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de História do Mundo: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de história do mundo com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#históriadomundo",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual civilização construiu as pirâmides de Gizé?",
+   "opcoes": [
+    "Egípcia",
+    "Maia",
+    "Romana",
+    "Grega"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual civilização construiu as pirâmides de Gizé? A, Egípcia. B, Maia. C, Romana. D, Grega.",
+   "pergunta_fala": "Qual civilização construiu as pirâmides de Gizé?",
+   "explicacao": "A Grande Pirâmide tem cerca de quatro mil e quinhentos anos."
+  },
+  {
+   "pergunta": "Em que ano começou a Primeira Guerra Mundial?",
+   "opcoes": [
+    "1918",
+    "1914",
+    "1939",
+    "1905"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Em que ano começou a Primeira Guerra Mundial? A, 1918. B, 1914. C, 1939. D, 1905.",
+   "pergunta_fala": "Em que ano começou a Primeira Guerra Mundial?",
+   "explicacao": "A guerra começou em mil novecentos e catorze e terminou em mil novecentos e dezoito."
+  },
+  {
+   "pergunta": "Quem foi o primeiro imperador de Roma?",
+   "opcoes": [
+    "Júlio César",
+    "Nero",
+    "Augusto",
+    "Calígula"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem foi o primeiro imperador de Roma? A, Júlio César. B, Nero. C, Augusto. D, Calígula.",
+   "pergunta_fala": "Quem foi o primeiro imperador de Roma?",
+   "explicacao": "Augusto governou Roma por mais de quarenta anos."
+  },
+  {
+   "pergunta": "Qual muro dividiu Berlim até mil novecentos e oitenta e nove?",
+   "opcoes": [
+    "Muro de Adriano",
+    "Muralha da China",
+    "Muro das Lamentações",
+    "Muro de Berlim"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual muro dividiu Berlim até mil novecentos e oitenta e nove? A, Muro de Adriano. B, Muralha da China. C, Muro das Lamentações. D, Muro de Berlim.",
+   "pergunta_fala": "Qual muro dividiu Berlim até mil novecentos e oitenta e nove?",
+   "explicacao": "O muro caiu em nove de novembro de mil novecentos e oitenta e nove."
+  },
+  {
+   "pergunta": "Quem proclamou a independência do Brasil?",
+   "opcoes": [
+    "Dom Pedro Primeiro",
+    "Tiradentes",
+    "Dom João Sexto",
+    "Marechal Deodoro"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quem proclamou a independência do Brasil? A, Dom Pedro Primeiro. B, Tiradentes. C, Dom João Sexto. D, Marechal Deodoro.",
+   "pergunta_fala": "Quem proclamou a independência do Brasil?",
+   "explicacao": "A independência foi proclamada em sete de setembro de mil oitocentos e vinte e dois."
+  },
+  {
+   "pergunta": "Qual navegador chegou à América em mil quatrocentos e noventa e dois?",
+   "opcoes": [
+    "Vasco da Gama",
+    "Cristóvão Colombo",
+    "Fernão de Magalhães",
+    "Pedro Álvares Cabral"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual navegador chegou à América em mil quatrocentos e noventa e dois? A, Vasco da Gama. B, Cristóvão Colombo. C, Fernão de Magalhães. D, Pedro Álvares Cabral.",
+   "pergunta_fala": "Qual navegador chegou à América em mil quatrocentos e noventa e dois?",
+   "explicacao": "Colombo acreditava ter chegado às Índias."
+  },
+  {
+   "pergunta": "Qual povo construiu a cidade de Machu Picchu?",
+   "opcoes": [
+    "Asteca",
+    "Maia",
+    "Inca",
+    "Olmeca"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual povo construiu a cidade de Machu Picchu? A, Asteca. B, Maia. C, Inca. D, Olmeca.",
+   "pergunta_fala": "Qual povo construiu a cidade de Machu Picchu?",
+   "explicacao": "Machu Picchu fica nos Andes, no Peru."
+  },
+  {
+   "pergunta": "Qual revolução começou com a queda da Bastilha?",
+   "opcoes": [
+    "Revolução Americana",
+    "Revolução Russa",
+    "Revolução Industrial",
+    "Revolução Francesa"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual revolução começou com a queda da Bastilha? A, Revolução Americana. B, Revolução Russa. C, Revolução Industrial. D, Revolução Francesa.",
+   "pergunta_fala": "Qual revolução começou com a queda da Bastilha?",
+   "explicacao": "A Bastilha era uma prisão em Paris."
+  },
+  {
+   "pergunta": "Qual líder, chamado Mahatma, lutou pela independência da Índia?",
+   "opcoes": [
+    "Gandhi",
+    "Nehru",
+    "Buda",
+    "Mandela"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual líder, chamado Mahatma, lutou pela independência da Índia? A, Gandhi. B, Nehru. C, Buda. D, Mandela.",
+   "pergunta_fala": "Qual líder, chamado Mahatma, lutou pela independência da Índia?",
+   "explicacao": "A Índia tornou-se independente em mil novecentos e quarenta e sete."
+  },
+  {
+   "pergunta": "Em que ano terminou a Segunda Guerra Mundial?",
+   "opcoes": [
+    "1944",
+    "1945",
+    "1946",
+    "1939"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Em que ano terminou a Segunda Guerra Mundial? A, 1944. B, 1945. C, 1946. D, 1939.",
+   "pergunta_fala": "Em que ano terminou a Segunda Guerra Mundial?",
+   "explicacao": "A guerra terminou em mil novecentos e quarenta e cinco."
+  },
+  {
+   "pergunta": "Qual império era governado por Gengis Khan?",
+   "opcoes": [
+    "Otomano",
+    "Persa",
+    "Mongol",
+    "Bizantino"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual império era governado por Gengis Khan? A, Otomano. B, Persa. C, Mongol. D, Bizantino.",
+   "pergunta_fala": "Qual império era governado por Gengis Khan?",
+   "explicacao": "O Império Mongol foi o maior império contínuo da história."
+  },
+  {
+   "pergunta": "Qual cidade foi coberta pelas cinzas do Vesúvio?",
+   "opcoes": [
+    "Atenas",
+    "Cartago",
+    "Esparta",
+    "Pompeia"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual cidade foi coberta pelas cinzas do Vesúvio? A, Atenas. B, Cartago. C, Esparta. D, Pompeia.",
+   "pergunta_fala": "Qual cidade foi coberta pelas cinzas do Vesúvio?",
+   "explicacao": "As cinzas preservaram a cidade durante séculos."
+  },
+  {
+   "pergunta": "Quem foi o primeiro presidente dos Estados Unidos?",
+   "opcoes": [
+    "George Washington",
+    "Abraham Lincoln",
+    "Thomas Jefferson",
+    "John Adams"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quem foi o primeiro presidente dos Estados Unidos? A, George Washington. B, Abraham Lincoln. C, Thomas Jefferson. D, John Adams.",
+   "pergunta_fala": "Quem foi o primeiro presidente dos Estados Unidos?",
+   "explicacao": "Washington governou de mil setecentos e oitenta e nove a mil setecentos e noventa e sete."
+  },
+  {
+   "pergunta": "Qual rainha do Egito é famosa pela ligação com Júlio César?",
+   "opcoes": [
+    "Nefertiti",
+    "Cleópatra",
+    "Hatshepsut",
+    "Ísis"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual rainha do Egito é famosa pela ligação com Júlio César? A, Nefertiti. B, Cleópatra. C, Hatshepsut. D, Ísis.",
+   "pergunta_fala": "Qual rainha do Egito é famosa pela ligação com Júlio César?",
+   "explicacao": "Cleópatra foi a última governante da dinastia ptolomaica."
+  },
+  {
+   "pergunta": "Qual povo antigo usava a escrita em hieróglifos?",
+   "opcoes": [
+    "Gregos",
+    "Romanos",
+    "Egípcios",
+    "Vikings"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual povo antigo usava a escrita em hieróglifos? A, Gregos. B, Romanos. C, Egípcios. D, Vikings.",
+   "pergunta_fala": "Qual povo antigo usava a escrita em hieróglifos?",
+   "explicacao": "A Pedra de Roseta ajudou a decifrar os hieróglifos."
+  }
+ ]
+}

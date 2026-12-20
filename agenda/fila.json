@@ -2241,6 +2241,102 @@
   "feito": "2026-12-20T15:31:56.195134+00:00"
  },
  {
+  "quando_utc": "2026-12-20T17:00:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_671.json",
+  "formato": "16x9",
+  "plataforma": "youtube",
+  "slot_utc": "2026-12-21T18:00:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T17:30:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_681.json",
+  "formato": "9x16",
+  "plataforma": "pagina",
+  "slot_utc": "2026-12-21T22:30:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T18:00:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_672.json",
+  "formato": "16x9",
+  "plataforma": "youtube",
+  "slot_utc": "2026-12-22T18:00:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T18:30:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_682.json",
+  "formato": "9x16",
+  "plataforma": "pagina",
+  "slot_utc": "2026-12-22T22:30:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T19:00:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_673.json",
+  "formato": "16x9",
+  "plataforma": "youtube",
+  "slot_utc": "2026-12-23T18:00:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T19:30:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_683.json",
+  "formato": "9x16",
+  "plataforma": "pagina",
+  "slot_utc": "2026-12-23T22:30:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T20:00:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_674.json",
+  "formato": "16x9",
+  "plataforma": "youtube",
+  "slot_utc": "2026-12-24T18:00:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T20:30:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_684.json",
+  "formato": "9x16",
+  "plataforma": "pagina",
+  "slot_utc": "2026-12-24T22:30:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T21:00:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_675.json",
+  "formato": "16x9",
+  "plataforma": "youtube",
+  "slot_utc": "2026-12-25T18:00:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T21:30:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_685.json",
+  "formato": "9x16",
+  "plataforma": "pagina",
+  "slot_utc": "2026-12-25T22:30:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T22:00:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_676.json",
+  "formato": "16x9",
+  "plataforma": "youtube",
+  "slot_utc": "2026-12-26T18:00:00Z"
+ },
+ {
+  "quando_utc": "2026-12-20T22:30:00Z",
+  "acao": "render",
+  "json": "data/lote_21a27/quiz_686.json",
+  "formato": "9x16",
+  "plataforma": "pagina",
+  "slot_utc": "2026-12-26T22:30:00Z"
+ },
+ {
   "quando_utc": "2026-12-21T15:00:00Z",
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_651.json",
@@ -2253,6 +2349,13 @@
   "json": "data/lote_21a27/quiz_631.json",
   "destinos": "facebook_pagina",
   "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-21T18:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_671.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
  },
  {
   "quando_utc": "2026-12-21T20:30:00Z",
@@ -2269,6 +2372,13 @@
   "plataforma": "youtube"
  },
  {
+  "quando_utc": "2026-12-21T22:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_681.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
   "quando_utc": "2026-12-22T15:00:00Z",
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_653.json",
@@ -2281,6 +2391,13 @@
   "json": "data/lote_21a27/quiz_633.json",
   "destinos": "facebook_pagina",
   "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-22T18:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_672.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
  },
  {
   "quando_utc": "2026-12-22T20:30:00Z",
@@ -2297,6 +2414,13 @@
   "plataforma": "youtube"
  },
  {
+  "quando_utc": "2026-12-22T22:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_682.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
   "quando_utc": "2026-12-23T15:00:00Z",
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_655.json",
@@ -2309,6 +2433,13 @@
   "json": "data/lote_21a27/quiz_635.json",
   "destinos": "facebook_pagina",
   "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-23T18:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_673.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
  },
  {
   "quando_utc": "2026-12-23T20:30:00Z",
@@ -2325,6 +2456,13 @@
   "plataforma": "youtube"
  },
  {
+  "quando_utc": "2026-12-23T22:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_683.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
   "quando_utc": "2026-12-24T15:00:00Z",
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_657.json",
@@ -2337,6 +2475,13 @@
   "json": "data/lote_21a27/quiz_637.json",
   "destinos": "facebook_pagina",
   "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-24T18:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_674.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
  },
  {
   "quando_utc": "2026-12-24T20:30:00Z",
@@ -2353,6 +2498,13 @@
   "plataforma": "youtube"
  },
  {
+  "quando_utc": "2026-12-24T22:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_684.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
   "quando_utc": "2026-12-25T15:00:00Z",
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_659.json",
@@ -2365,6 +2517,13 @@
   "json": "data/lote_21a27/quiz_639.json",
   "destinos": "facebook_pagina",
   "plataforma": "pagina"
+ },
+ {
+  "quando_utc": "2026-12-25T18:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_675.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
  },
  {
   "quando_utc": "2026-12-25T20:30:00Z",
@@ -2381,6 +2540,13 @@
   "plataforma": "youtube"
  },
  {
+  "quando_utc": "2026-12-25T22:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_685.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
+ },
+ {
   "quando_utc": "2026-12-26T15:00:00Z",
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_661.json",
@@ -2395,6 +2561,13 @@
   "plataforma": "pagina"
  },
  {
+  "quando_utc": "2026-12-26T18:00:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_676.json",
+  "destinos": "youtube",
+  "plataforma": "youtube"
+ },
+ {
   "quando_utc": "2026-12-26T20:30:00Z",
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_642.json",
@@ -2407,6 +2580,13 @@
   "json": "data/lote_21a27/quiz_662.json",
   "destinos": "youtube",
   "plataforma": "youtube"
+ },
+ {
+  "quando_utc": "2026-12-26T22:30:00Z",
+  "acao": "publicar",
+  "json": "data/lote_21a27/quiz_686.json",
+  "destinos": "facebook_pagina",
+  "plataforma": "pagina"
  },
  {
   "quando_utc": "2026-12-27T15:00:00Z",

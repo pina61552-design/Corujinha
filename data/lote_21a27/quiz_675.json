@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_675",
+ "tipo": "multipla",
+ "titulo": "Quiz de Tecnologia e Internet: 15 perguntas, quantas você acerta?",
+ "tema": "Tecnologia e Internet",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 420,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Pegue papel e caneta: quinze perguntas de <b>tecnologia e internet</b> para testar o seu conhecimento.",
+ "gancho_fala": "Pegue papel e caneta: quinze perguntas de tecnologia e internet para testar o seu conhecimento.",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_675.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Tecnologia e Internet: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de tecnologia e internet com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#tecnologiaeinternet",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "O que significa a sigla USB?",
+   "opcoes": [
+    "Universal Serial Bus",
+    "United System Backup",
+    "Ultra Speed Broadband",
+    "Unified Storage Base"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "O que significa a sigla USB? A, Universal Serial Bus. B, United System Backup. C, Ultra Speed Broadband. D, Unified Storage Base.",
+   "pergunta_fala": "O que significa a sigla USB?",
+   "explicacao": "O USB foi criado para unificar as conexões dos aparelhos."
+  },
+  {
+   "pergunta": "Quem fundou a Microsoft ao lado de Paul Allen?",
+   "opcoes": [
+    "Steve Jobs",
+    "Bill Gates",
+    "Mark Zuckerberg",
+    "Elon Musk"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem fundou a Microsoft ao lado de Paul Allen? A, Steve Jobs. B, Bill Gates. C, Mark Zuckerberg. D, Elon Musk.",
+   "pergunta_fala": "Quem fundou a Microsoft ao lado de Paul Allen?",
+   "explicacao": "A Microsoft foi fundada em mil novecentos e setenta e cinco."
+  },
+  {
+   "pergunta": "Qual empresa criou o iPhone?",
+   "opcoes": [
+    "Samsung",
+    "Nokia",
+    "Apple",
+    "Google"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual empresa criou o iPhone? A, Samsung. B, Nokia. C, Apple. D, Google.",
+   "pergunta_fala": "Qual empresa criou o iPhone?",
+   "explicacao": "O primeiro iPhone foi lançado em dois mil e sete."
+  },
+  {
+   "pergunta": "Qual peça é o cérebro do computador?",
+   "opcoes": [
+    "Monitor",
+    "Teclado",
+    "Impressora",
+    "Processador"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual peça é o cérebro do computador? A, Monitor. B, Teclado. C, Impressora. D, Processador.",
+   "pergunta_fala": "Qual peça é o cérebro do computador?",
+   "explicacao": "O processador também se chama CPU."
+  },
+  {
+   "pergunta": "Qual rede social foi criada por Mark Zuckerberg?",
+   "opcoes": [
+    "Facebook",
+    "YouTube",
+    "LinkedIn",
+    "Pinterest"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual rede social foi criada por Mark Zuckerberg? A, Facebook. B, YouTube. C, LinkedIn. D, Pinterest.",
+   "pergunta_fala": "Qual rede social foi criada por Mark Zuckerberg?",
+   "explicacao": "O Facebook foi criado em dois mil e quatro."
+  },
+  {
+   "pergunta": "Qual linguagem de programação leva o nome de uma cobra?",
+   "opcoes": [
+    "Java",
+    "Python",
+    "Ruby",
+    "Swift"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual linguagem de programação leva o nome de uma cobra? A, Java. B, Python. C, Ruby. D, Swift.",
+   "pergunta_fala": "Qual linguagem de programação leva o nome de uma cobra?",
+   "explicacao": "O nome vem de um grupo de comédia, o Monty Python."
+  },
+  {
+   "pergunta": "Em que década a internet comercial se popularizou?",
+   "opcoes": [
+    "Década de sessenta",
+    "Década de setenta",
+    "Década de noventa",
+    "Década de oitenta"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Em que década a internet comercial se popularizou? A, Década de sessenta. B, Década de setenta. C, Década de noventa. D, Década de oitenta.",
+   "pergunta_fala": "Em que década a internet comercial se popularizou?",
+   "explicacao": "A World Wide Web foi criada em mil novecentos e noventa e um."
+  },
+  {
+   "pergunta": "O que significa a sigla PDF?",
+   "opcoes": [
+    "Personal Data File",
+    "Public Document Form",
+    "Printed Digital Format",
+    "Portable Document Format"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "O que significa a sigla PDF? A, Personal Data File. B, Public Document Form. C, Printed Digital Format. D, Portable Document Format.",
+   "pergunta_fala": "O que significa a sigla PDF?",
+   "explicacao": "O PDF mantém o mesmo visual em qualquer aparelho."
+  },
+  {
+   "pergunta": "Quantos bits tem um byte?",
+   "opcoes": [
+    "Oito",
+    "Quatro",
+    "Dezesseis",
+    "Dois"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quantos bits tem um byte? A, Oito. B, Quatro. C, Dezesseis. D, Dois.",
+   "pergunta_fala": "Quantos bits tem um byte?",
+   "explicacao": "Um byte consegue guardar uma letra."
+  },
+  {
+   "pergunta": "Qual empresa é dona do sistema Android?",
+   "opcoes": [
+    "Apple",
+    "Google",
+    "Microsoft",
+    "Intel"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual empresa é dona do sistema Android? A, Apple. B, Google. C, Microsoft. D, Intel.",
+   "pergunta_fala": "Qual empresa é dona do sistema Android?",
+   "explicacao": "O Android é usado em bilhões de celulares."
+  },
+  {
+   "pergunta": "Qual destes é um navegador de internet?",
+   "opcoes": [
+    "Photoshop",
+    "Excel",
+    "Firefox",
+    "Spotify"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual destes é um navegador de internet? A, Photoshop. B, Excel. C, Firefox. D, Spotify.",
+   "pergunta_fala": "Qual destes é um navegador de internet?",
+   "explicacao": "Navegadores abrem as páginas da internet."
+  },
+  {
+   "pergunta": "Na informática, o que é um bug?",
+   "opcoes": [
+    "Um vírus",
+    "Um antivírus",
+    "Uma atualização",
+    "Um erro"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Na informática, o que é um bug? A, Um vírus. B, Um antivírus. C, Uma atualização. D, Um erro.",
+   "pergunta_fala": "Na informática, o que é um bug?",
+   "explicacao": "Em mil novecentos e quarenta e sete, uma mariposa causou uma falha num computador."
+  },
+  {
+   "pergunta": "Para que serve um antivírus?",
+   "opcoes": [
+    "Proteger o computador",
+    "Aumentar a tela",
+    "Acelerar a internet",
+    "Guardar fotos"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Para que serve um antivírus? A, Proteger o computador. B, Aumentar a tela. C, Acelerar a internet. D, Guardar fotos.",
+   "pergunta_fala": "Para que serve um antivírus?",
+   "explicacao": "É importante manter o antivírus sempre atualizado."
+  },
+  {
+   "pergunta": "Qual é o nome do assistente de voz da Apple?",
+   "opcoes": [
+    "Alexa",
+    "Siri",
+    "Cortana",
+    "Bixby"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o nome do assistente de voz da Apple? A, Alexa. B, Siri. C, Cortana. D, Bixby.",
+   "pergunta_fala": "Qual é o nome do assistente de voz da Apple?",
+   "explicacao": "A Siri apareceu pela primeira vez em dois mil e onze."
+  },
+  {
+   "pergunta": "O que significa a sigla IA?",
+   "opcoes": [
+    "Internet Avançada",
+    "Interface Automática",
+    "Inteligência Artificial",
+    "Informação Aberta"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "O que significa a sigla IA? A, Internet Avançada. B, Interface Automática. C, Inteligência Artificial. D, Informação Aberta.",
+   "pergunta_fala": "O que significa a sigla IA?",
+   "explicacao": "A inteligência artificial aprende com grandes quantidades de dados."
+  }
+ ]
+}

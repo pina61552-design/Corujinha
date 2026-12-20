@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_682",
+ "tipo": "multipla",
+ "titulo": "Quiz de Física: 10 perguntas, quantas você acerta?",
+ "tema": "Física",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas de <b>física</b>. Será que você passa?",
+ "gancho_fala": "Dez perguntas de física. Será que você passa?",
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_682.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Física: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de física com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#física",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual cientista formulou a lei da gravidade universal?",
+   "opcoes": [
+    "Albert Einstein",
+    "Galileu Galilei",
+    "Nikola Tesla",
+    "Isaac Newton"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual cientista formulou a lei da gravidade universal? A, Albert Einstein. B, Galileu Galilei. C, Nikola Tesla. D, Isaac Newton.",
+   "pergunta_fala": "Qual cientista formulou a lei da gravidade universal?",
+   "explicacao": "Diz a história que Newton viu uma maçã cair."
+  },
+  {
+   "pergunta": "Qual é a unidade de força no Sistema Internacional?",
+   "opcoes": [
+    "Newton",
+    "Joule",
+    "Watt",
+    "Pascal"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é a unidade de força no Sistema Internacional? A, Newton. B, Joule. C, Watt. D, Pascal.",
+   "pergunta_fala": "Qual é a unidade de força no Sistema Internacional?",
+   "explicacao": "A unidade foi batizada em homenagem a Isaac Newton."
+  },
+  {
+   "pergunta": "Aproximadamente, quantos quilômetros por segundo a luz percorre?",
+   "opcoes": [
+    "Trinta mil",
+    "Trezentos mil",
+    "Três milhões",
+    "Oitenta mil"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Aproximadamente, quantos quilômetros por segundo a luz percorre? A, Trinta mil. B, Trezentos mil. C, Três milhões. D, Oitenta mil.",
+   "pergunta_fala": "Aproximadamente, quantos quilômetros por segundo a luz percorre?",
+   "explicacao": "A luz do Sol leva cerca de oito minutos para chegar à Terra."
+  },
+  {
+   "pergunta": "Qual cientista criou a teoria da relatividade?",
+   "opcoes": [
+    "Isaac Newton",
+    "Niels Bohr",
+    "Albert Einstein",
+    "Marie Curie"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual cientista criou a teoria da relatividade? A, Isaac Newton. B, Niels Bohr. C, Albert Einstein. D, Marie Curie.",
+   "pergunta_fala": "Qual cientista criou a teoria da relatividade?",
+   "explicacao": "Einstein ganhou o Nobel de Física em mil novecentos e vinte e um."
+  },
+  {
+   "pergunta": "Qual é a unidade de medida da energia?",
+   "opcoes": [
+    "Watt",
+    "Volt",
+    "Ohm",
+    "Joule"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é a unidade de medida da energia? A, Watt. B, Volt. C, Ohm. D, Joule.",
+   "pergunta_fala": "Qual é a unidade de medida da energia?",
+   "explicacao": "Um joule é a energia para erguer uma maçã um metro."
+  },
+  {
+   "pergunta": "O que mede um termômetro?",
+   "opcoes": [
+    "Temperatura",
+    "Pressão",
+    "Velocidade",
+    "Umidade"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "O que mede um termômetro? A, Temperatura. B, Pressão. C, Velocidade. D, Umidade.",
+   "pergunta_fala": "O que mede um termômetro?",
+   "explicacao": "Existem termômetros de mercúrio, digitais e infravermelhos."
+  },
+  {
+   "pergunta": "Qual partícula do átomo tem carga negativa?",
+   "opcoes": [
+    "Próton",
+    "Elétron",
+    "Nêutron",
+    "Fóton"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual partícula do átomo tem carga negativa? A, Próton. B, Elétron. C, Nêutron. D, Fóton.",
+   "pergunta_fala": "Qual partícula do átomo tem carga negativa?",
+   "explicacao": "Os elétrons giram ao redor do núcleo."
+  },
+  {
+   "pergunta": "Em qual ambiente o som não se propaga?",
+   "opcoes": [
+    "Na água",
+    "No ar",
+    "No vácuo",
+    "No metal"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Em qual ambiente o som não se propaga? A, Na água. B, No ar. C, No vácuo. D, No metal.",
+   "pergunta_fala": "Em qual ambiente o som não se propaga?",
+   "explicacao": "Por isso não há som no espaço."
+  },
+  {
+   "pergunta": "Qual instrumento mede a pressão atmosférica?",
+   "opcoes": [
+    "Termômetro",
+    "Higrômetro",
+    "Anemômetro",
+    "Barômetro"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual instrumento mede a pressão atmosférica? A, Termômetro. B, Higrômetro. C, Anemômetro. D, Barômetro.",
+   "pergunta_fala": "Qual instrumento mede a pressão atmosférica?",
+   "explicacao": "Evangelista Torricelli inventou o barômetro."
+  },
+  {
+   "pergunta": "Qual é a unidade da corrente elétrica?",
+   "opcoes": [
+    "Ampère",
+    "Volt",
+    "Ohm",
+    "Watt"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é a unidade da corrente elétrica? A, Ampère. B, Volt. C, Ohm. D, Watt.",
+   "pergunta_fala": "Qual é a unidade da corrente elétrica?",
+   "explicacao": "A unidade homenageia o cientista francês André-Marie Ampère."
+  }
+ ]
+}

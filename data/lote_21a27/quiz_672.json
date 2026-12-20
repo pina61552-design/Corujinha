@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_672",
+ "tipo": "multipla",
+ "titulo": "Quiz de Corpo Humano: 15 perguntas, quantas você acerta?",
+ "tema": "Corpo Humano",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 420,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Você sabe tudo sobre <b>corpo humano</b>? São quinze perguntas, com quatro opções cada.",
+ "gancho_fala": "Você sabe tudo sobre corpo humano? São quinze perguntas, com quatro opções cada.",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_672.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Corpo Humano: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de corpo humano com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#corpohumano",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior órgão do corpo humano?",
+   "opcoes": [
+    "Fígado",
+    "Pele",
+    "Pulmão",
+    "Intestino"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o maior órgão do corpo humano? A, Fígado. B, Pele. C, Pulmão. D, Intestino.",
+   "pergunta_fala": "Qual é o maior órgão do corpo humano?",
+   "explicacao": "A pele de um adulto cobre cerca de dois metros quadrados."
+  },
+  {
+   "pergunta": "Quantos ossos tem o corpo de um adulto?",
+   "opcoes": [
+    "Cento e seis",
+    "Trezentos e seis",
+    "Duzentos e seis",
+    "Duzentos e cinquenta"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quantos ossos tem o corpo de um adulto? A, Cento e seis. B, Trezentos e seis. C, Duzentos e seis. D, Duzentos e cinquenta.",
+   "pergunta_fala": "Quantos ossos tem o corpo de um adulto?",
+   "explicacao": "Os bebês nascem com mais ossos, que se vão unindo com o crescimento."
+  },
+  {
+   "pergunta": "Qual órgão bombeia o sangue pelo corpo?",
+   "opcoes": [
+    "Pulmão",
+    "Rim",
+    "Estômago",
+    "Coração"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual órgão bombeia o sangue pelo corpo? A, Pulmão. B, Rim. C, Estômago. D, Coração.",
+   "pergunta_fala": "Qual órgão bombeia o sangue pelo corpo?",
+   "explicacao": "O coração bate cerca de cem mil vezes por dia."
+  },
+  {
+   "pergunta": "Qual é o osso mais longo do corpo humano?",
+   "opcoes": [
+    "Fêmur",
+    "Tíbia",
+    "Úmero",
+    "Costela"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o osso mais longo do corpo humano? A, Fêmur. B, Tíbia. C, Úmero. D, Costela.",
+   "pergunta_fala": "Qual é o osso mais longo do corpo humano?",
+   "explicacao": "O fêmur fica na coxa e é também o mais forte."
+  },
+  {
+   "pergunta": "Qual órgão troca o oxigênio do ar com o sangue?",
+   "opcoes": [
+    "Fígado",
+    "Pulmão",
+    "Rim",
+    "Baço"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual órgão troca o oxigênio do ar com o sangue? A, Fígado. B, Pulmão. C, Rim. D, Baço.",
+   "pergunta_fala": "Qual órgão troca o oxigênio do ar com o sangue?",
+   "explicacao": "Os pulmões têm milhões de pequenos sacos de ar."
+  },
+  {
+   "pergunta": "Qual célula do sangue transporta oxigênio?",
+   "opcoes": [
+    "Plaqueta",
+    "Glóbulo branco",
+    "Glóbulo vermelho",
+    "Plasma"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual célula do sangue transporta oxigênio? A, Plaqueta. B, Glóbulo branco. C, Glóbulo vermelho. D, Plasma.",
+   "pergunta_fala": "Qual célula do sangue transporta oxigênio?",
+   "explicacao": "Os glóbulos vermelhos dão ao sangue a sua cor."
+  },
+  {
+   "pergunta": "Qual órgão produz a bile?",
+   "opcoes": [
+    "Pâncreas",
+    "Estômago",
+    "Baço",
+    "Fígado"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual órgão produz a bile? A, Pâncreas. B, Estômago. C, Baço. D, Fígado.",
+   "pergunta_fala": "Qual órgão produz a bile?",
+   "explicacao": "O fígado tem mais de quinhentas funções."
+  },
+  {
+   "pergunta": "Quantos dentes tem um adulto com todos os dentes, incluindo o siso?",
+   "opcoes": [
+    "Trinta e dois",
+    "Vinte e oito",
+    "Trinta",
+    "Trinta e seis"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quantos dentes tem um adulto com todos os dentes, incluindo o siso? A, Trinta e dois. B, Vinte e oito. C, Trinta. D, Trinta e seis.",
+   "pergunta_fala": "Quantos dentes tem um adulto com todos os dentes, incluindo o siso?",
+   "explicacao": "As crianças têm vinte dentes de leite."
+  },
+  {
+   "pergunta": "Qual sentido depende da cóclea, no ouvido?",
+   "opcoes": [
+    "Olfato",
+    "Audição",
+    "Visão",
+    "Paladar"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual sentido depende da cóclea, no ouvido? A, Olfato. B, Audição. C, Visão. D, Paladar.",
+   "pergunta_fala": "Qual sentido depende da cóclea, no ouvido?",
+   "explicacao": "A cóclea tem o formato de um caracol."
+  },
+  {
+   "pergunta": "Qual parte do cérebro controla o equilíbrio e a coordenação?",
+   "opcoes": [
+    "Cérebro",
+    "Bulbo",
+    "Cerebelo",
+    "Hipotálamo"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual parte do cérebro controla o equilíbrio e a coordenação? A, Cérebro. B, Bulbo. C, Cerebelo. D, Hipotálamo.",
+   "pergunta_fala": "Qual parte do cérebro controla o equilíbrio e a coordenação?",
+   "explicacao": "O cerebelo fica na parte de trás da cabeça."
+  },
+  {
+   "pergunta": "Qual vitamina o corpo produz com a luz do sol?",
+   "opcoes": [
+    "Vitamina C",
+    "Vitamina A",
+    "Vitamina K",
+    "Vitamina D"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual vitamina o corpo produz com a luz do sol? A, Vitamina C. B, Vitamina A. C, Vitamina K. D, Vitamina D.",
+   "pergunta_fala": "Qual vitamina o corpo produz com a luz do sol?",
+   "explicacao": "A vitamina D ajuda a fixar o cálcio nos ossos."
+  },
+  {
+   "pergunta": "Quantas câmaras tem o coração humano?",
+   "opcoes": [
+    "Quatro",
+    "Duas",
+    "Três",
+    "Seis"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Quantas câmaras tem o coração humano? A, Quatro. B, Duas. C, Três. D, Seis.",
+   "pergunta_fala": "Quantas câmaras tem o coração humano?",
+   "explicacao": "São dois átrios e dois ventrículos."
+  },
+  {
+   "pergunta": "Qual órgão filtra o sangue e produz a urina?",
+   "opcoes": [
+    "Fígado",
+    "Rins",
+    "Bexiga",
+    "Pulmões"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual órgão filtra o sangue e produz a urina? A, Fígado. B, Rins. C, Bexiga. D, Pulmões.",
+   "pergunta_fala": "Qual órgão filtra o sangue e produz a urina?",
+   "explicacao": "Os rins filtram o sangue dezenas de vezes por dia."
+  },
+  {
+   "pergunta": "Qual é o menor osso do corpo humano?",
+   "opcoes": [
+    "Rótula",
+    "Costela",
+    "Estribo",
+    "Clavícula"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o menor osso do corpo humano? A, Rótula. B, Costela. C, Estribo. D, Clavícula.",
+   "pergunta_fala": "Qual é o menor osso do corpo humano?",
+   "explicacao": "O estribo fica no ouvido e mede cerca de três milímetros."
+  },
+  {
+   "pergunta": "Qual substância dá cor à pele?",
+   "opcoes": [
+    "Queratina",
+    "Hemoglobina",
+    "Colágeno",
+    "Melanina"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual substância dá cor à pele? A, Queratina. B, Hemoglobina. C, Colágeno. D, Melanina.",
+   "pergunta_fala": "Qual substância dá cor à pele?",
+   "explicacao": "A melanina também protege a pele do sol."
+  }
+ ]
+}

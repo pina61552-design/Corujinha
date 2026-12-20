@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_681",
+ "tipo": "multipla",
+ "titulo": "Quiz de Europa: 10 perguntas, quantas você acerta?",
+ "tema": "Europa",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "misterio",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Desafio de <b>europa</b>: dez perguntas, quatro opções e dez segundos em cada.",
+ "gancho_fala": "Desafio de europa: dez perguntas, quatro opções e dez segundos em cada.",
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "No próximo quiz tem um tema novo que vai surpreender você.",
+ "conclusao_texto": "EM BREVE: NOVO QUIZ",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_681.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Europa: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de europa com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#europa",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual rio atravessa a cidade de Paris?",
+   "opcoes": [
+    "Tâmisa",
+    "Reno",
+    "Sena",
+    "Danúbio"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual rio atravessa a cidade de Paris? A, Tâmisa. B, Reno. C, Sena. D, Danúbio.",
+   "pergunta_fala": "Qual rio atravessa a cidade de Paris?",
+   "explicacao": "A Torre Eiffel fica às margens do Sena."
+  },
+  {
+   "pergunta": "Qual país europeu tem o formato de uma bota?",
+   "opcoes": [
+    "Grécia",
+    "Espanha",
+    "Portugal",
+    "Itália"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual país europeu tem o formato de uma bota? A, Grécia. B, Espanha. C, Portugal. D, Itália.",
+   "pergunta_fala": "Qual país europeu tem o formato de uma bota?",
+   "explicacao": "A ilha da Sicília fica na ponta da bota."
+  },
+  {
+   "pergunta": "Qual é o menor país do mundo, dentro da cidade de Roma?",
+   "opcoes": [
+    "Vaticano",
+    "Mônaco",
+    "San Marino",
+    "Liechtenstein"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o menor país do mundo, dentro da cidade de Roma? A, Vaticano. B, Mônaco. C, San Marino. D, Liechtenstein.",
+   "pergunta_fala": "Qual é o menor país do mundo, dentro da cidade de Roma?",
+   "explicacao": "O Vaticano tem menos de meio quilômetro quadrado."
+  },
+  {
+   "pergunta": "Qual país europeu é famoso pelas tulipas e moinhos de vento?",
+   "opcoes": [
+    "Suécia",
+    "Holanda",
+    "Áustria",
+    "Bélgica"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual país europeu é famoso pelas tulipas e moinhos de vento? A, Suécia. B, Holanda. C, Áustria. D, Bélgica.",
+   "pergunta_fala": "Qual país europeu é famoso pelas tulipas e moinhos de vento?",
+   "explicacao": "A Holanda tem grande parte do território abaixo do nível do mar."
+  },
+  {
+   "pergunta": "Qual é a moeda usada em grande parte da União Europeia?",
+   "opcoes": [
+    "Libra",
+    "Franco",
+    "Euro",
+    "Dólar"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é a moeda usada em grande parte da União Europeia? A, Libra. B, Franco. C, Euro. D, Dólar.",
+   "pergunta_fala": "Qual é a moeda usada em grande parte da União Europeia?",
+   "explicacao": "O euro começou a circular em dois mil e dois."
+  },
+  {
+   "pergunta": "Qual cadeia de montanhas separa a França da Espanha?",
+   "opcoes": [
+    "Alpes",
+    "Cárpatos",
+    "Urais",
+    "Pirenéus"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual cadeia de montanhas separa a França da Espanha? A, Alpes. B, Cárpatos. C, Urais. D, Pirenéus.",
+   "pergunta_fala": "Qual cadeia de montanhas separa a França da Espanha?",
+   "explicacao": "Andorra fica nos Pirenéus."
+  },
+  {
+   "pergunta": "Qual cidade europeia é famosa pelos canais e gôndolas?",
+   "opcoes": [
+    "Veneza",
+    "Roma",
+    "Florença",
+    "Milão"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual cidade europeia é famosa pelos canais e gôndolas? A, Veneza. B, Roma. C, Florença. D, Milão.",
+   "pergunta_fala": "Qual cidade europeia é famosa pelos canais e gôndolas?",
+   "explicacao": "Veneza foi construída sobre mais de cem ilhotas."
+  },
+  {
+   "pergunta": "Qual país europeu abriga o Parténon?",
+   "opcoes": [
+    "Itália",
+    "Grécia",
+    "Turquia",
+    "Egito"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual país europeu abriga o Parténon? A, Itália. B, Grécia. C, Turquia. D, Egito.",
+   "pergunta_fala": "Qual país europeu abriga o Parténon?",
+   "explicacao": "O Parténon fica na Acrópole de Atenas."
+  },
+  {
+   "pergunta": "Qual é o rio mais longo da Europa?",
+   "opcoes": [
+    "Danúbio",
+    "Reno",
+    "Volga",
+    "Sena"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o rio mais longo da Europa? A, Danúbio. B, Reno. C, Volga. D, Sena.",
+   "pergunta_fala": "Qual é o rio mais longo da Europa?",
+   "explicacao": "O Volga corre na Rússia."
+  },
+  {
+   "pergunta": "Em qual país europeu fica a cidade de Barcelona?",
+   "opcoes": [
+    "Portugal",
+    "França",
+    "Itália",
+    "Espanha"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Em qual país europeu fica a cidade de Barcelona? A, Portugal. B, França. C, Itália. D, Espanha.",
+   "pergunta_fala": "Em qual país europeu fica a cidade de Barcelona?",
+   "explicacao": "Barcelona é famosa pelas obras de Gaudí."
+  }
+ ]
+}

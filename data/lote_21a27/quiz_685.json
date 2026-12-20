@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_685",
+ "tipo": "multipla",
+ "titulo": "Quiz de Cinema: 10 perguntas, quantas você acerta?",
+ "tema": "Cinema",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas de <b>cinema</b>. Poucas pessoas acertam todas!",
+ "gancho_fala": "Dez perguntas de cinema. Poucas pessoas acertam todas!",
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#041a3a",
+  "b": "#1d6fd1",
+  "c": "#031530",
+  "vidro": "rgba(80,160,255,.20)",
+  "sombra": "rgba(2,12,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_685.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Cinema: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de cinema com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#cinema",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Quem dirigiu o filme Tubarão, de mil novecentos e setenta e cinco?",
+   "opcoes": [
+    "George Lucas",
+    "James Cameron",
+    "Steven Spielberg",
+    "Tim Burton"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Quem dirigiu o filme Tubarão, de mil novecentos e setenta e cinco? A, George Lucas. B, James Cameron. C, Steven Spielberg. D, Tim Burton.",
+   "pergunta_fala": "Quem dirigiu o filme Tubarão, de mil novecentos e setenta e cinco?",
+   "explicacao": "Tubarão é considerado o primeiro grande sucesso de verão do cinema."
+  },
+  {
+   "pergunta": "Em que cidade se entrega a Palma de Ouro?",
+   "opcoes": [
+    "Veneza",
+    "Berlim",
+    "Los Angeles",
+    "Cannes"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Em que cidade se entrega a Palma de Ouro? A, Veneza. B, Berlim. C, Los Angeles. D, Cannes.",
+   "pergunta_fala": "Em que cidade se entrega a Palma de Ouro?",
+   "explicacao": "O festival de Cannes acontece na França."
+  },
+  {
+   "pergunta": "Qual é o nome da estatueta dourada entregue pela Academia de Hollywood?",
+   "opcoes": [
+    "Oscar",
+    "Grammy",
+    "Emmy",
+    "Tony"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o nome da estatueta dourada entregue pela Academia de Hollywood? A, Oscar. B, Grammy. C, Emmy. D, Tony.",
+   "pergunta_fala": "Qual é o nome da estatueta dourada entregue pela Academia de Hollywood?",
+   "explicacao": "O primeiro Oscar foi entregue em mil novecentos e vinte e nove."
+  },
+  {
+   "pergunta": "Quem dirigiu o filme Titanic?",
+   "opcoes": [
+    "Steven Spielberg",
+    "James Cameron",
+    "Christopher Nolan",
+    "Ridley Scott"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem dirigiu o filme Titanic? A, Steven Spielberg. B, James Cameron. C, Christopher Nolan. D, Ridley Scott.",
+   "pergunta_fala": "Quem dirigiu o filme Titanic?",
+   "explicacao": "Titanic foi lançado em mil novecentos e noventa e sete."
+  },
+  {
+   "pergunta": "Qual atriz brasileira foi indicada ao Oscar por Central do Brasil?",
+   "opcoes": [
+    "Sônia Braga",
+    "Regina Casé",
+    "Fernanda Montenegro",
+    "Marieta Severo"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual atriz brasileira foi indicada ao Oscar por Central do Brasil? A, Sônia Braga. B, Regina Casé. C, Fernanda Montenegro. D, Marieta Severo.",
+   "pergunta_fala": "Qual atriz brasileira foi indicada ao Oscar por Central do Brasil?",
+   "explicacao": "Foi a primeira brasileira indicada ao Oscar de Melhor Atriz."
+  },
+  {
+   "pergunta": "Qual país é a casa do cinema de Bollywood?",
+   "opcoes": [
+    "China",
+    "Japão",
+    "Nigéria",
+    "Índia"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual país é a casa do cinema de Bollywood? A, China. B, Japão. C, Nigéria. D, Índia.",
+   "pergunta_fala": "Qual país é a casa do cinema de Bollywood?",
+   "explicacao": "Bollywood produz centenas de filmes por ano."
+  },
+  {
+   "pergunta": "Em qual cidade americana fica o famoso letreiro de Hollywood?",
+   "opcoes": [
+    "Los Angeles",
+    "Nova York",
+    "Las Vegas",
+    "São Francisco"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Em qual cidade americana fica o famoso letreiro de Hollywood? A, Los Angeles. B, Nova York. C, Las Vegas. D, São Francisco.",
+   "pergunta_fala": "Em qual cidade americana fica o famoso letreiro de Hollywood?",
+   "explicacao": "O letreiro foi criado em mil novecentos e vinte e três."
+  },
+  {
+   "pergunta": "Quem criou o personagem Mickey Mouse?",
+   "opcoes": [
+    "Chuck Jones",
+    "Walt Disney",
+    "Tex Avery",
+    "Hanna e Barbera"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem criou o personagem Mickey Mouse? A, Chuck Jones. B, Walt Disney. C, Tex Avery. D, Hanna e Barbera.",
+   "pergunta_fala": "Quem criou o personagem Mickey Mouse?",
+   "explicacao": "Mickey estreou em mil novecentos e vinte e oito."
+  },
+  {
+   "pergunta": "Qual é o nome do vaqueiro de brinquedo do filme Toy Story?",
+   "opcoes": [
+    "Buzz",
+    "Rex",
+    "Woody",
+    "Slinky"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o nome do vaqueiro de brinquedo do filme Toy Story? A, Buzz. B, Rex. C, Woody. D, Slinky.",
+   "pergunta_fala": "Qual é o nome do vaqueiro de brinquedo do filme Toy Story?",
+   "explicacao": "Toy Story foi o primeiro longa-metragem totalmente animado por computador."
+  },
+  {
+   "pergunta": "Como se chama a pessoa que escreve o roteiro de um filme?",
+   "opcoes": [
+    "Montador",
+    "Figurinista",
+    "Produtor",
+    "Roteirista"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Como se chama a pessoa que escreve o roteiro de um filme? A, Montador. B, Figurinista. C, Produtor. D, Roteirista.",
+   "pergunta_fala": "Como se chama a pessoa que escreve o roteiro de um filme?",
+   "explicacao": "Sem roteiro não existe filme."
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_683",
+ "tipo": "multipla",
+ "titulo": "Quiz de Química: 10 perguntas, quantas você acerta?",
+ "tema": "Química",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Teste valendo: dez perguntas de <b>química</b>.",
+ "gancho_fala": "Teste valendo: dez perguntas de química.",
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de química: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_683.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Química: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de química com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#química",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual elemento químico tem o símbolo Au?",
+   "opcoes": [
+    "Ouro",
+    "Prata",
+    "Alumínio",
+    "Argônio"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual elemento químico tem o símbolo Au? A, Ouro. B, Prata. C, Alumínio. D, Argônio.",
+   "pergunta_fala": "Qual elemento químico tem o símbolo Au?",
+   "explicacao": "O símbolo Au vem da palavra latina aurum."
+  },
+  {
+   "pergunta": "Qual gás é essencial para a respiração humana?",
+   "opcoes": [
+    "Hélio",
+    "Oxigênio",
+    "Hidrogênio",
+    "Neônio"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual gás é essencial para a respiração humana? A, Hélio. B, Oxigênio. C, Hidrogênio. D, Neônio.",
+   "pergunta_fala": "Qual gás é essencial para a respiração humana?",
+   "explicacao": "O ar tem cerca de vinte e um por cento de oxigênio."
+  },
+  {
+   "pergunta": "Qual é o elemento mais abundante no universo?",
+   "opcoes": [
+    "Oxigênio",
+    "Carbono",
+    "Hidrogênio",
+    "Hélio"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o elemento mais abundante no universo? A, Oxigênio. B, Carbono. C, Hidrogênio. D, Hélio.",
+   "pergunta_fala": "Qual é o elemento mais abundante no universo?",
+   "explicacao": "As estrelas são formadas principalmente por hidrogênio."
+  },
+  {
+   "pergunta": "Como se chama a passagem do estado líquido para o gasoso?",
+   "opcoes": [
+    "Condensação",
+    "Fusão",
+    "Solidificação",
+    "Evaporação"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Como se chama a passagem do estado líquido para o gasoso? A, Condensação. B, Fusão. C, Solidificação. D, Evaporação.",
+   "pergunta_fala": "Como se chama a passagem do estado líquido para o gasoso?",
+   "explicacao": "A água evapora mesmo antes de ferver."
+  },
+  {
+   "pergunta": "Qual metal é líquido à temperatura ambiente?",
+   "opcoes": [
+    "Mercúrio",
+    "Ferro",
+    "Cobre",
+    "Chumbo"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual metal é líquido à temperatura ambiente? A, Mercúrio. B, Ferro. C, Cobre. D, Chumbo.",
+   "pergunta_fala": "Qual metal é líquido à temperatura ambiente?",
+   "explicacao": "O mercúrio é muito tóxico."
+  },
+  {
+   "pergunta": "Qual é o pH de uma substância neutra, como a água pura?",
+   "opcoes": [
+    "Zero",
+    "Sete",
+    "Catorze",
+    "Cinco"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o pH de uma substância neutra, como a água pura? A, Zero. B, Sete. C, Catorze. D, Cinco.",
+   "pergunta_fala": "Qual é o pH de uma substância neutra, como a água pura?",
+   "explicacao": "Abaixo de sete é ácido e acima de sete é básico."
+  },
+  {
+   "pergunta": "Qual elemento forma a base dos diamantes?",
+   "opcoes": [
+    "Silício",
+    "Ferro",
+    "Carbono",
+    "Enxofre"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual elemento forma a base dos diamantes? A, Silício. B, Ferro. C, Carbono. D, Enxofre.",
+   "pergunta_fala": "Qual elemento forma a base dos diamantes?",
+   "explicacao": "O grafite do lápis também é feito de carbono."
+  },
+  {
+   "pergunta": "Quem criou a tabela periódica moderna?",
+   "opcoes": [
+    "John Dalton",
+    "Antoine Lavoisier",
+    "Niels Bohr",
+    "Dmitri Mendeleiev"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem criou a tabela periódica moderna? A, John Dalton. B, Antoine Lavoisier. C, Niels Bohr. D, Dmitri Mendeleiev.",
+   "pergunta_fala": "Quem criou a tabela periódica moderna?",
+   "explicacao": "Mendeleiev previu elementos que ainda não tinham sido descobertos."
+  },
+  {
+   "pergunta": "Qual gás as plantas liberam na fotossíntese?",
+   "opcoes": [
+    "Oxigênio",
+    "Dióxido de carbono",
+    "Nitrogênio",
+    "Metano"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual gás as plantas liberam na fotossíntese? A, Oxigênio. B, Dióxido de carbono. C, Nitrogênio. D, Metano.",
+   "pergunta_fala": "Qual gás as plantas liberam na fotossíntese?",
+   "explicacao": "As plantas absorvem dióxido de carbono e liberam oxigênio."
+  },
+  {
+   "pergunta": "Qual elemento tem número atômico um?",
+   "opcoes": [
+    "Hélio",
+    "Hidrogênio",
+    "Lítio",
+    "Carbono"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual elemento tem número atômico um? A, Hélio. B, Hidrogênio. C, Lítio. D, Carbono.",
+   "pergunta_fala": "Qual elemento tem número atômico um?",
+   "explicacao": "O hidrogênio é o elemento mais leve."
+  }
+ ]
+}

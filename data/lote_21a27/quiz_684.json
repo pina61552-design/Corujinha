@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_684",
+ "tipo": "multipla",
+ "titulo": "Quiz de Mitologia: 10 perguntas, quantas você acerta?",
+ "tema": "Mitologia",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Dez perguntas de <b>mitologia</b>. Chame alguém para jogar com você!",
+ "gancho_fala": "Dez perguntas de mitologia. Chame alguém para jogar com você!",
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em mitologia.",
+ "conclusao_texto": "ESPECIALISTA EM MITOLOGIA",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_684.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Mitologia: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de mitologia com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#mitologia",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Quem é o deus grego dos mares?",
+   "opcoes": [
+    "Zeus",
+    "Poseidon",
+    "Hades",
+    "Apolo"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quem é o deus grego dos mares? A, Zeus. B, Poseidon. C, Hades. D, Apolo.",
+   "pergunta_fala": "Quem é o deus grego dos mares?",
+   "explicacao": "Poseidon carregava um tridente."
+  },
+  {
+   "pergunta": "Qual deus nórdico empunha um martelo mágico?",
+   "opcoes": [
+    "Odin",
+    "Loki",
+    "Thor",
+    "Baldur"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual deus nórdico empunha um martelo mágico? A, Odin. B, Loki. C, Thor. D, Baldur.",
+   "pergunta_fala": "Qual deus nórdico empunha um martelo mágico?",
+   "explicacao": "Thor é o deus do trovão."
+  },
+  {
+   "pergunta": "Quem é a deusa grega da sabedoria?",
+   "opcoes": [
+    "Afrodite",
+    "Hera",
+    "Ártemis",
+    "Atena"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quem é a deusa grega da sabedoria? A, Afrodite. B, Hera. C, Ártemis. D, Atena.",
+   "pergunta_fala": "Quem é a deusa grega da sabedoria?",
+   "explicacao": "Atena deu nome à cidade de Atenas."
+  },
+  {
+   "pergunta": "Qual monstro de cabelos de serpentes transformava em pedra?",
+   "opcoes": [
+    "Medusa",
+    "Hidra",
+    "Quimera",
+    "Esfinge"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual monstro de cabelos de serpentes transformava em pedra? A, Medusa. B, Hidra. C, Quimera. D, Esfinge.",
+   "pergunta_fala": "Qual monstro de cabelos de serpentes transformava em pedra?",
+   "explicacao": "Perseu derrotou Medusa."
+  },
+  {
+   "pergunta": "Qual é o deus romano equivalente a Zeus?",
+   "opcoes": [
+    "Marte",
+    "Júpiter",
+    "Netuno",
+    "Saturno"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o deus romano equivalente a Zeus? A, Marte. B, Júpiter. C, Netuno. D, Saturno.",
+   "pergunta_fala": "Qual é o deus romano equivalente a Zeus?",
+   "explicacao": "Júpiter era o rei dos deuses romanos."
+  },
+  {
+   "pergunta": "Qual herói grego realizou doze trabalhos?",
+   "opcoes": [
+    "Aquiles",
+    "Ulisses",
+    "Hércules",
+    "Perseu"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual herói grego realizou doze trabalhos? A, Aquiles. B, Ulisses. C, Hércules. D, Perseu.",
+   "pergunta_fala": "Qual herói grego realizou doze trabalhos?",
+   "explicacao": "Hércules era filho de Zeus."
+  },
+  {
+   "pergunta": "Qual deus egípcio com cabeça de chacal está ligado à morte?",
+   "opcoes": [
+    "Rá",
+    "Hórus",
+    "Osíris",
+    "Anúbis"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual deus egípcio com cabeça de chacal está ligado à morte? A, Rá. B, Hórus. C, Osíris. D, Anúbis.",
+   "pergunta_fala": "Qual deus egípcio com cabeça de chacal está ligado à morte?",
+   "explicacao": "Anúbis guiava as almas no mundo dos mortos."
+  },
+  {
+   "pergunta": "Qual criatura é metade homem e metade cavalo?",
+   "opcoes": [
+    "Centauro",
+    "Minotauro",
+    "Sátiro",
+    "Pégaso"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual criatura é metade homem e metade cavalo? A, Centauro. B, Minotauro. C, Sátiro. D, Pégaso.",
+   "pergunta_fala": "Qual criatura é metade homem e metade cavalo?",
+   "explicacao": "Os centauros viviam nas florestas da Grécia."
+  },
+  {
+   "pergunta": "Qual deusa grega representa o amor e a beleza?",
+   "opcoes": [
+    "Atena",
+    "Afrodite",
+    "Deméter",
+    "Héstia"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual deusa grega representa o amor e a beleza? A, Atena. B, Afrodite. C, Deméter. D, Héstia.",
+   "pergunta_fala": "Qual deusa grega representa o amor e a beleza?",
+   "explicacao": "Os romanos a chamavam de Vênus."
+  },
+  {
+   "pergunta": "Em qual montanha viviam os deuses gregos?",
+   "opcoes": [
+    "Everest",
+    "Etna",
+    "Olimpo",
+    "Parnaso"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Em qual montanha viviam os deuses gregos? A, Everest. B, Etna. C, Olimpo. D, Parnaso.",
+   "pergunta_fala": "Em qual montanha viviam os deuses gregos?",
+   "explicacao": "O monte Olimpo é a montanha mais alta da Grécia."
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "video_id": "quiz_686",
+ "tipo": "multipla",
+ "titulo": "Quiz de Língua Portuguesa: 10 perguntas, quantas você acerta?",
+ "tema": "Língua Portuguesa",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 240,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "leve-divertida",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Você sabe tudo sobre <b>língua portuguesa</b>? São dez perguntas.",
+ "gancho_fala": "Você sabe tudo sobre língua portuguesa? São dez perguntas.",
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em língua portuguesa, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "total_perguntas": 10,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "capa": {
+  "texto": "10 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_686.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Língua Portuguesa: 10 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de língua portuguesa com 10 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#línguaportuguesa",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Quantas letras tem o alfabeto da língua portuguesa atual?",
+   "opcoes": [
+    "Vinte e três",
+    "Vinte e oito",
+    "Vinte e cinco",
+    "Vinte e seis"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Quantas letras tem o alfabeto da língua portuguesa atual? A, Vinte e três. B, Vinte e oito. C, Vinte e cinco. D, Vinte e seis.",
+   "pergunta_fala": "Quantas letras tem o alfabeto da língua portuguesa atual?",
+   "explicacao": "K, W e Y foram oficialmente incluídas no alfabeto."
+  },
+  {
+   "pergunta": "Qual é o plural de cidadão?",
+   "opcoes": [
+    "Cidadãos",
+    "Cidadões",
+    "Cidadães",
+    "Cidadans"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o plural de cidadão? A, Cidadãos. B, Cidadões. C, Cidadães. D, Cidadans.",
+   "pergunta_fala": "Qual é o plural de cidadão?",
+   "explicacao": "Palavras como mão e cidadão fazem o plural com ão e s."
+  },
+  {
+   "pergunta": "Qual palavra é sinônimo de feliz?",
+   "opcoes": [
+    "Triste",
+    "Contente",
+    "Zangado",
+    "Cansado"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual palavra é sinônimo de feliz? A, Triste. B, Contente. C, Zangado. D, Cansado.",
+   "pergunta_fala": "Qual palavra é sinônimo de feliz?",
+   "explicacao": "Sinônimos são palavras com significado parecido."
+  },
+  {
+   "pergunta": "Qual é o antônimo de rápido?",
+   "opcoes": [
+    "Veloz",
+    "Ligeiro",
+    "Lento",
+    "Ágil"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual é o antônimo de rápido? A, Veloz. B, Ligeiro. C, Lento. D, Ágil.",
+   "pergunta_fala": "Qual é o antônimo de rápido?",
+   "explicacao": "Antônimos são palavras de sentido contrário."
+  },
+  {
+   "pergunta": "Qual classe de palavras indica ação?",
+   "opcoes": [
+    "Substantivo",
+    "Adjetivo",
+    "Advérbio",
+    "Verbo"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual classe de palavras indica ação? A, Substantivo. B, Adjetivo. C, Advérbio. D, Verbo.",
+   "pergunta_fala": "Qual classe de palavras indica ação?",
+   "explicacao": "Correr, comer e pular são verbos."
+  },
+  {
+   "pergunta": "Qual é o feminino de ator?",
+   "opcoes": [
+    "Atriz",
+    "Atora",
+    "Atrisa",
+    "Atrixa"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual é o feminino de ator? A, Atriz. B, Atora. C, Atrisa. D, Atrixa.",
+   "pergunta_fala": "Qual é o feminino de ator?",
+   "explicacao": "Alguns femininos terminam em iz, como imperador e imperatriz."
+  },
+  {
+   "pergunta": "Quantas sílabas tem a palavra borboleta?",
+   "opcoes": [
+    "Três",
+    "Quatro",
+    "Cinco",
+    "Seis"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Quantas sílabas tem a palavra borboleta? A, Três. B, Quatro. C, Cinco. D, Seis.",
+   "pergunta_fala": "Quantas sílabas tem a palavra borboleta?",
+   "explicacao": "Bor, bo, le, ta."
+  },
+  {
+   "pergunta": "Qual sinal de pontuação termina uma pergunta?",
+   "opcoes": [
+    "Ponto de exclamação",
+    "Vírgula",
+    "Ponto de interrogação",
+    "Ponto final"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual sinal de pontuação termina uma pergunta? A, Ponto de exclamação. B, Vírgula. C, Ponto de interrogação. D, Ponto final.",
+   "pergunta_fala": "Qual sinal de pontuação termina uma pergunta?",
+   "explicacao": "O ponto de interrogação surgiu na Idade Média."
+  },
+  {
+   "pergunta": "Qual é o coletivo de cães?",
+   "opcoes": [
+    "Cardume",
+    "Manada",
+    "Bando",
+    "Matilha"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o coletivo de cães? A, Cardume. B, Manada. C, Bando. D, Matilha.",
+   "pergunta_fala": "Qual é o coletivo de cães?",
+   "explicacao": "Cardume é o coletivo de peixes."
+  },
+  {
+   "pergunta": "Qual palavra está escrita corretamente?",
+   "opcoes": [
+    "Exceção",
+    "Excessão",
+    "Esceção",
+    "Exeção"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual palavra está escrita corretamente? A, Exceção. B, Excessão. C, Esceção. D, Exeção.",
+   "pergunta_fala": "Qual palavra está escrita corretamente?",
+   "explicacao": "Exceção vem do verbo excetuar."
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "video_id": "quiz_676",
+ "tipo": "multipla",
+ "titulo": "Quiz de Oceanos e Mares: 15 perguntas, quantas você acerta?",
+ "tema": "Oceanos e Mares",
+ "modelo": 1,
+ "formato": [
+  "16:9"
+ ],
+ "categoria": "longo",
+ "duracao_alvo_s": 420,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Quinze perguntas de <b>oceanos e mares</b>. Vale chamar um amigo para competir!",
+ "gancho_fala": "Quinze perguntas de oceanos e mares. Vale chamar um amigo para competir!",
+ "conclusao_texto": "Gostou do desafio? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Se você gostou deste quiz, inscreva-se no canal e ative o sininho. Até o próximo desafio!",
+ "fecho": "youtube",
+ "total_perguntas": 15,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "capa": {
+  "texto": "15 PERGUNTAS",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_676.png"
+ },
+ "publicacao": {
+  "titulo_youtube": "Quiz de Oceanos e Mares: 15 perguntas, quantas você acerta?",
+  "descricao": "Teste seu conhecimento de oceanos e mares com 15 perguntas de 4 opções. Você tem 10 segundos em cada uma. Quantas você acertou?",
+  "hashtags": [
+   "#quiz",
+   "#oceanosemares",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior oceano do planeta?",
+   "opcoes": [
+    "Atlântico",
+    "Pacífico",
+    "Índico",
+    "Ártico"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o maior oceano do planeta? A, Atlântico. B, Pacífico. C, Índico. D, Ártico.",
+   "pergunta_fala": "Qual é o maior oceano do planeta?",
+   "explicacao": "O Pacífico cobre cerca de um terço da superfície da Terra."
+  },
+  {
+   "pergunta": "Qual oceano banha a costa do Brasil?",
+   "opcoes": [
+    "Pacífico",
+    "Índico",
+    "Atlântico",
+    "Ártico"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual oceano banha a costa do Brasil? A, Pacífico. B, Índico. C, Atlântico. D, Ártico.",
+   "pergunta_fala": "Qual oceano banha a costa do Brasil?",
+   "explicacao": "O litoral brasileiro tem mais de sete mil quilômetros."
+  },
+  {
+   "pergunta": "Qual é o maior animal marinho do mundo?",
+   "opcoes": [
+    "Tubarão-baleia",
+    "Orca",
+    "Lula-gigante",
+    "Baleia-azul"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o maior animal marinho do mundo? A, Tubarão-baleia. B, Orca. C, Lula-gigante. D, Baleia-azul.",
+   "pergunta_fala": "Qual é o maior animal marinho do mundo?",
+   "explicacao": "A baleia-azul é o maior animal que já existiu."
+  },
+  {
+   "pergunta": "Qual oceano fica ao redor do Polo Norte?",
+   "opcoes": [
+    "Ártico",
+    "Índico",
+    "Pacífico",
+    "Atlântico"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual oceano fica ao redor do Polo Norte? A, Ártico. B, Índico. C, Pacífico. D, Atlântico.",
+   "pergunta_fala": "Qual oceano fica ao redor do Polo Norte?",
+   "explicacao": "O Ártico é o menor e o mais frio dos oceanos."
+  },
+  {
+   "pergunta": "Qual é o ponto mais profundo dos oceanos?",
+   "opcoes": [
+    "Mar Negro",
+    "Fossa das Marianas",
+    "Fossa de Java",
+    "Mar Vermelho"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o ponto mais profundo dos oceanos? A, Mar Negro. B, Fossa das Marianas. C, Fossa de Java. D, Mar Vermelho.",
+   "pergunta_fala": "Qual é o ponto mais profundo dos oceanos?",
+   "explicacao": "A Fossa das Marianas tem cerca de onze quilômetros de profundidade."
+  },
+  {
+   "pergunta": "Qual animal marinho tem oito braços?",
+   "opcoes": [
+    "Lula",
+    "Estrela-do-mar",
+    "Polvo",
+    "Água-viva"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual animal marinho tem oito braços? A, Lula. B, Estrela-do-mar. C, Polvo. D, Água-viva.",
+   "pergunta_fala": "Qual animal marinho tem oito braços?",
+   "explicacao": "O polvo tem três corações."
+  },
+  {
+   "pergunta": "Qual é o maior recife de coral do mundo?",
+   "opcoes": [
+    "Recifes dos Abrolhos",
+    "Recife Vermelho",
+    "Barreira de Belize",
+    "Grande Barreira"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é o maior recife de coral do mundo? A, Recifes dos Abrolhos. B, Recife Vermelho. C, Barreira de Belize. D, Grande Barreira.",
+   "pergunta_fala": "Qual é o maior recife de coral do mundo?",
+   "explicacao": "A Grande Barreira de Corais fica na Austrália."
+  },
+  {
+   "pergunta": "Qual mamífero marinho é muito inteligente e se comunica por sons?",
+   "opcoes": [
+    "Golfinho",
+    "Foca",
+    "Morsa",
+    "Peixe-boi"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual mamífero marinho é muito inteligente e se comunica por sons? A, Golfinho. B, Foca. C, Morsa. D, Peixe-boi.",
+   "pergunta_fala": "Qual mamífero marinho é muito inteligente e se comunica por sons?",
+   "explicacao": "Os golfinhos chamam uns aos outros por assobios."
+  },
+  {
+   "pergunta": "Que fenômeno é causado principalmente pela atração da Lua sobre as águas?",
+   "opcoes": [
+    "Tsunamis",
+    "Marés",
+    "Correntes",
+    "Ondas de calor"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Que fenômeno é causado principalmente pela atração da Lua sobre as águas? A, Tsunamis. B, Marés. C, Correntes. D, Ondas de calor.",
+   "pergunta_fala": "Que fenômeno é causado principalmente pela atração da Lua sobre as águas?",
+   "explicacao": "Existem duas marés altas por dia."
+  },
+  {
+   "pergunta": "Qual mar separa a Europa da África?",
+   "opcoes": [
+    "Báltico",
+    "Vermelho",
+    "Mediterrâneo",
+    "Negro"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual mar separa a Europa da África? A, Báltico. B, Vermelho. C, Mediterrâneo. D, Negro.",
+   "pergunta_fala": "Qual mar separa a Europa da África?",
+   "explicacao": "Mediterrâneo quer dizer no meio das terras."
+  },
+  {
+   "pergunta": "Qual é a parte aproximada da superfície da Terra coberta por água?",
+   "opcoes": [
+    "Cinquenta por cento",
+    "Noventa por cento",
+    "Trinta por cento",
+    "Setenta por cento"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "Qual é a parte aproximada da superfície da Terra coberta por água? A, Cinquenta por cento. B, Noventa por cento. C, Trinta por cento. D, Setenta por cento.",
+   "pergunta_fala": "Qual é a parte aproximada da superfície da Terra coberta por água?",
+   "explicacao": "Por isso a Terra é chamada de planeta azul."
+  },
+  {
+   "pergunta": "Qual peixe sobe os rios contra a corrente para desovar?",
+   "opcoes": [
+    "Salmão",
+    "Atum",
+    "Sardinha",
+    "Bacalhau"
+   ],
+   "correta": "A",
+   "tempo": 10,
+   "narracao": "Qual peixe sobe os rios contra a corrente para desovar? A, Salmão. B, Atum. C, Sardinha. D, Bacalhau.",
+   "pergunta_fala": "Qual peixe sobe os rios contra a corrente para desovar?",
+   "explicacao": "O salmão volta ao rio onde nasceu."
+  },
+  {
+   "pergunta": "Qual é o maior tubarão do mundo?",
+   "opcoes": [
+    "Tubarão-branco",
+    "Tubarão-baleia",
+    "Tubarão-tigre",
+    "Tubarão-martelo"
+   ],
+   "correta": "B",
+   "tempo": 10,
+   "narracao": "Qual é o maior tubarão do mundo? A, Tubarão-branco. B, Tubarão-baleia. C, Tubarão-tigre. D, Tubarão-martelo.",
+   "pergunta_fala": "Qual é o maior tubarão do mundo?",
+   "explicacao": "Ele se alimenta de plâncton e é inofensivo para as pessoas."
+  },
+  {
+   "pergunta": "Qual destes animais não é um peixe?",
+   "opcoes": [
+    "Atum",
+    "Tubarão",
+    "Golfinho",
+    "Cavalo-marinho"
+   ],
+   "correta": "C",
+   "tempo": 10,
+   "narracao": "Qual destes animais não é um peixe? A, Atum. B, Tubarão. C, Golfinho. D, Cavalo-marinho.",
+   "pergunta_fala": "Qual destes animais não é um peixe?",
+   "explicacao": "O golfinho é um mamífero e respira ar."
+  },
+  {
+   "pergunta": "O que é um iceberg?",
+   "opcoes": [
+    "Ilha vulcânica",
+    "Corrente quente",
+    "Peixe polar",
+    "Bloco de gelo"
+   ],
+   "correta": "D",
+   "tempo": 10,
+   "narracao": "O que é um iceberg? A, Ilha vulcânica. B, Corrente quente. C, Peixe polar. D, Bloco de gelo.",
+   "pergunta_fala": "O que é um iceberg?",
+   "explicacao": "Cerca de noventa por cento de um iceberg fica debaixo da água."
+  }
+ ]
+}
