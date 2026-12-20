@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_902",
+ "tipo": "tematico",
+ "titulo": "Aposto que você erra: Quiz de Esportes Olímpicos",
+ "tema": "Esportes Olímpicos",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de esportes olímpicos. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de esportes olímpicos. Prove que estou errado!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Qual esporte usa uma barra com anilhas de ferro?",
+   "opcoes": [
+    "Judô",
+    "Esgrima",
+    "Levantamento de peso"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual esporte usa uma barra com anilhas de ferro? A, Judô. B, Esgrima. C, Levantamento de peso.",
+   "pergunta_fala": "Qual esporte usa uma barra com anilhas de ferro?",
+   "imagem_prompt": "bright empty gym with rubber floor and big windows, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Em qual esporte se usa arco e flecha?",
+   "opcoes": [
+    "Tiro com arco",
+    "Esgrima",
+    "Remo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Em qual esporte se usa arco e flecha? A, Tiro com arco. B, Esgrima. C, Remo.",
+   "pergunta_fala": "Em qual esporte se usa arco e flecha?",
+   "imagem_prompt": "green open field with straight lines of grass under a blue sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "De quantos em quantos anos acontecem os Jogos Olímpicos de Verão?",
+   "opcoes": [
+    "Dois anos",
+    "Quatro anos",
+    "Cinco anos"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "De quantos em quantos anos acontecem os Jogos Olímpicos de Verão? A, Dois anos. B, Quatro anos. C, Cinco anos.",
+   "pergunta_fala": "De quantos em quantos anos acontecem os Jogos Olímpicos de Verão?",
+   "imagem_prompt": "empty athletics stadium at sunrise with a red track, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual cidade sediou as Olimpíadas de dois mil e dezesseis?",
+   "opcoes": [
+    "Londres",
+    "Pequim",
+    "Rio de Janeiro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual cidade sediou as Olimpíadas de dois mil e dezesseis? A, Londres. B, Pequim. C, Rio de Janeiro.",
+   "pergunta_fala": "Qual cidade sediou as Olimpíadas de dois mil e dezesseis?",
+   "imagem_prompt": "sunny city beach at golden hour with a sea breeze, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual esporte tem as modalidades salto, barra e solo?",
+   "opcoes": [
+    "Ginástica artística",
+    "Natação",
+    "Boxe"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual esporte tem as modalidades salto, barra e solo? A, Ginástica artística. B, Natação. C, Boxe.",
+   "pergunta_fala": "Qual esporte tem as modalidades salto, barra e solo?",
+   "imagem_prompt": "indoor sports hall with blue mats and soft spotlights, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Quantos aros tem o símbolo olímpico?",
+   "opcoes": [
+    "Quatro",
+    "Cinco",
+    "Seis"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos aros tem o símbolo olímpico? A, Quatro. B, Cinco. C, Seis.",
+   "pergunta_fala": "Quantos aros tem o símbolo olímpico?",
+   "imagem_prompt": "colorful circles of light bokeh in a dark background, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Esportes Olímpicos",
+  "descricao": "Quiz de Esportes Olímpicos. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#esportesolímpicos"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_902.png"
+ }
+}

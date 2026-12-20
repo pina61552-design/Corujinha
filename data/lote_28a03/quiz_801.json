@@ -1,0 +1,101 @@
+{
+ "video_id": "quiz_801",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo?: Quiz de Aves do Mundo",
+ "tema": "Aves do Mundo",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as quatro perguntas de <b>aves do mundo</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as quatro perguntas de aves do mundo. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a maior ave do mundo?",
+   "opcoes": [
+    "Albatroz",
+    "Condor",
+    "Avestruz"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a maior ave do mundo? A, Albatroz. B, Condor. C, Avestruz.",
+   "pergunta_fala": "Qual é a maior ave do mundo?",
+   "imagem_prompt": "african savanna at sunrise with dry grass and acacia trees, wide open plain, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual ave consegue voar para trás?",
+   "opcoes": [
+    "Beija-flor",
+    "Águia",
+    "Pombo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual ave consegue voar para trás? A, Beija-flor. B, Águia. C, Pombo.",
+   "pergunta_fala": "Qual ave consegue voar para trás?",
+   "imagem_prompt": "tropical garden with bright flowers and soft morning light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual ave é símbolo da paz?",
+   "opcoes": [
+    "Gavião",
+    "Pomba",
+    "Coruja"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual ave é símbolo da paz? A, Gavião. B, Pomba. C, Coruja.",
+   "pergunta_fala": "Qual ave é símbolo da paz?",
+   "imagem_prompt": "clear blue sky with soft white clouds at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual ave não voa e vive na Antártida?",
+   "opcoes": [
+    "Gaivota",
+    "Pelicano",
+    "Pinguim"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual ave não voa e vive na Antártida? A, Gaivota. B, Pelicano. C, Pinguim.",
+   "pergunta_fala": "Qual ave não voa e vive na Antártida?",
+   "imagem_prompt": "snowy ice landscape under a pale blue sky, cold light, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Curiosidade final: quem acerta isso já sabe mais do que muita gente em aves do mundo.",
+ "conclusao_texto": "CURIOSIDADE FINAL",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Aves do Mundo",
+  "descricao": "Quiz de Aves do Mundo. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#avesdomundo"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_801.png"
+ }
+}

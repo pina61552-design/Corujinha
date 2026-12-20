@@ -1,0 +1,146 @@
+{
+ "video_id": "quiz_904",
+ "tipo": "quem-sou-eu",
+ "titulo": "5 segundos. sem erros.: Quiz de Animais da Selva",
+ "tema": "Animais da Selva",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou o maior felino das Américas e tenho manchas em forma de rosetas."
+   ],
+   "resposta": "Onça-pintada",
+   "opcoes": [
+    "Leão",
+    "Onça-pintada",
+    "Tigre"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o maior felino das Américas e tenho manchas em forma de rosetas. A, Leão. B, Onça-pintada. C, Tigre.",
+   "pergunta_fala": "Quem sou eu? Sou o maior felino das Américas e tenho manchas em forma de rosetas.",
+   "imagem_prompt": "dense green jungle with dappled sunlight and ferns, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Tenho tromba, orelhas grandes e sou o maior animal terrestre."
+   ],
+   "resposta": "Elefante",
+   "opcoes": [
+    "Hipopótamo",
+    "Rinoceronte",
+    "Elefante"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Tenho tromba, orelhas grandes e sou o maior animal terrestre. A, Hipopótamo. B, Rinoceronte. C, Elefante.",
+   "pergunta_fala": "Quem sou eu? Tenho tromba, orelhas grandes e sou o maior animal terrestre.",
+   "imagem_prompt": "tall dry grass on an African plain at dawn, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou lento, vivo pendurado nas árvores e como folhas."
+   ],
+   "resposta": "Preguiça",
+   "opcoes": [
+    "Preguiça",
+    "Macaco",
+    "Coala"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou lento, vivo pendurado nas árvores e como folhas. A, Preguiça. B, Macaco. C, Coala.",
+   "pergunta_fala": "Quem sou eu? Sou lento, vivo pendurado nas árvores e como folhas.",
+   "imagem_prompt": "thick tropical tree branches covered in moss with soft green light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou uma ave de bico enorme e colorido da floresta tropical."
+   ],
+   "resposta": "Tucano",
+   "opcoes": [
+    "Arara",
+    "Tucano",
+    "Papagaio"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou uma ave de bico enorme e colorido da floresta tropical. A, Arara. B, Tucano. C, Papagaio.",
+   "pergunta_fala": "Quem sou eu? Sou uma ave de bico enorme e colorido da floresta tropical.",
+   "imagem_prompt": "bright tropical forest canopy with lush leaves and light rays, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou uma cobra gigante que se enrola e sufoca a presa."
+   ],
+   "resposta": "Sucuri",
+   "opcoes": [
+    "Cobra-coral",
+    "Jararaca",
+    "Sucuri"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou uma cobra gigante que se enrola e sufoca a presa. A, Cobra-coral. B, Jararaca. C, Sucuri.",
+   "pergunta_fala": "Quem sou eu? Sou uma cobra gigante que se enrola e sufoca a presa.",
+   "imagem_prompt": "slow muddy river with floating plants and dark water, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou o maior roedor do mundo e vivo perto da água."
+   ],
+   "resposta": "Capivara",
+   "opcoes": [
+    "Capivara",
+    "Castor",
+    "Rato"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o maior roedor do mundo e vivo perto da água. A, Capivara. B, Castor. C, Rato.",
+   "pergunta_fala": "Quem sou eu? Sou o maior roedor do mundo e vivo perto da água.",
+   "imagem_prompt": "calm river bank with tall green grass and warm evening light, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "E se a próxima pergunta fosse ainda mais difícil?",
+ "conclusao_texto": "E SE FOSSE MAIS DIFÍCIL?",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Animais da Selva",
+  "descricao": "Quiz de Animais da Selva. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#animaisdaselva"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_904.png"
+ }
+}

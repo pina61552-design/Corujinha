@@ -1,0 +1,146 @@
+{
+ "video_id": "quiz_834",
+ "tipo": "quem-sou-eu",
+ "titulo": "5 segundos. sem erros.: Quiz de Monumentos Famosos",
+ "tema": "Monumentos Famosos",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou uma torre de ferro em Paris, inaugurada em mil oitocentos e oitenta e nove."
+   ],
+   "resposta": "Torre Eiffel",
+   "opcoes": [
+    "Torre de Pisa",
+    "Torre Eiffel",
+    "Big Ben"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou uma torre de ferro em Paris, inaugurada em mil oitocentos e oitenta e nove. A, Torre de Pisa. B, Torre Eiffel. C, Big Ben.",
+   "pergunta_fala": "Quem sou eu? Sou uma torre de ferro em Paris, inaugurada em mil oitocentos e oitenta e nove.",
+   "imagem_prompt": "romantic city skyline at dusk with warm street lights and a river, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou uma estátua no alto do Corcovado, de braços abertos."
+   ],
+   "resposta": "Cristo Redentor",
+   "opcoes": [
+    "Estátua da Liberdade",
+    "Esfinge",
+    "Cristo Redentor"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou uma estátua no alto do Corcovado, de braços abertos. A, Estátua da Liberdade. B, Esfinge. C, Cristo Redentor.",
+   "pergunta_fala": "Quem sou eu? Sou uma estátua no alto do Corcovado, de braços abertos.",
+   "imagem_prompt": "green tropical mountain over a bay with clouds at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou um muro gigante que serpenteia pela China."
+   ],
+   "resposta": "Grande Muralha",
+   "opcoes": [
+    "Grande Muralha",
+    "Muro de Berlim",
+    "Muro de Adriano"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou um muro gigante que serpenteia pela China. A, Grande Muralha. B, Muro de Berlim. C, Muro de Adriano.",
+   "pergunta_fala": "Quem sou eu? Sou um muro gigante que serpenteia pela China.",
+   "imagem_prompt": "misty green mountain ridges at sunrise in East Asia, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou um anfiteatro romano famoso pelas lutas de gladiadores."
+   ],
+   "resposta": "Coliseu",
+   "opcoes": [
+    "Parténon",
+    "Coliseu",
+    "Panteão"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou um anfiteatro romano famoso pelas lutas de gladiadores. A, Parténon. B, Coliseu. C, Panteão.",
+   "pergunta_fala": "Quem sou eu? Sou um anfiteatro romano famoso pelas lutas de gladiadores.",
+   "imagem_prompt": "ancient arched stone ruins at golden hour with a blue sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou um mausoléu de mármore branco construído por amor, na Índia."
+   ],
+   "resposta": "Taj Mahal",
+   "opcoes": [
+    "Alhambra",
+    "Kremlin",
+    "Taj Mahal"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou um mausoléu de mármore branco construído por amor, na Índia. A, Alhambra. B, Kremlin. C, Taj Mahal.",
+   "pergunta_fala": "Quem sou eu? Sou um mausoléu de mármore branco construído por amor, na Índia.",
+   "imagem_prompt": "white marble building reflecting in calm water at dawn with soft mist, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou a pirâmide mais famosa do Egito, uma das sete maravilhas antigas."
+   ],
+   "resposta": "Pirâmide de Gizé",
+   "opcoes": [
+    "Pirâmide de Gizé",
+    "Machu Picchu",
+    "Chichén Itzá"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a pirâmide mais famosa do Egito, uma das sete maravilhas antigas. A, Pirâmide de Gizé. B, Machu Picchu. C, Chichén Itzá.",
+   "pergunta_fala": "Quem sou eu? Sou a pirâmide mais famosa do Egito, uma das sete maravilhas antigas.",
+   "imagem_prompt": "golden desert dunes at sunrise with long shadows, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Monumentos Famosos",
+  "descricao": "Quiz de Monumentos Famosos. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#monumentosfamosos"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_834.png"
+ }
+}

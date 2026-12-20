@@ -1,0 +1,128 @@
+{
+ "quiz_801": {
+  "plataforma": "perfil",
+  "conteudo": "P1",
+  "modelo": 1,
+  "tema": "Aves do Mundo",
+  "imagens": 4
+ },
+ "quiz_802": {
+  "plataforma": "perfil",
+  "conteudo": "P2",
+  "modelo": 2,
+  "tema": "Sono e Sonhos: Verdade ou Mentira",
+  "imagens": 4
+ },
+ "quiz_803": {
+  "plataforma": "perfil",
+  "conteudo": "P3",
+  "modelo": 3,
+  "tema": "Geografia do Brasil",
+  "imagens": 4
+ },
+ "quiz_804": {
+  "plataforma": "perfil",
+  "conteudo": "P4",
+  "modelo": 13,
+  "tema": "Instrumentos Musicais",
+  "imagens": 4
+ },
+ "quiz_831": {
+  "plataforma": "pagina",
+  "conteudo": "S1",
+  "modelo": 1,
+  "tema": "Montanhas do Mundo",
+  "imagens": 6
+ },
+ "quiz_851": {
+  "plataforma": "youtube",
+  "conteudo": "S1",
+  "modelo": 1,
+  "tema": "Montanhas do Mundo",
+  "imagens": 6
+ },
+ "quiz_832": {
+  "plataforma": "pagina",
+  "conteudo": "S2",
+  "modelo": 4,
+  "tema": "Descobertas e Invenções",
+  "imagens": 6
+ },
+ "quiz_852": {
+  "plataforma": "youtube",
+  "conteudo": "S2",
+  "modelo": 4,
+  "tema": "Descobertas e Invenções",
+  "imagens": 6
+ },
+ "quiz_833": {
+  "plataforma": "pagina",
+  "conteudo": "S3",
+  "modelo": 2,
+  "tema": "Saúde: Mitos e Verdades",
+  "imagens": 6
+ },
+ "quiz_853": {
+  "plataforma": "youtube",
+  "conteudo": "S3",
+  "modelo": 2,
+  "tema": "Saúde: Mitos e Verdades",
+  "imagens": 6
+ },
+ "quiz_834": {
+  "plataforma": "pagina",
+  "conteudo": "S4",
+  "modelo": 13,
+  "tema": "Monumentos Famosos",
+  "imagens": 6
+ },
+ "quiz_854": {
+  "plataforma": "youtube",
+  "conteudo": "S4",
+  "modelo": 13,
+  "tema": "Monumentos Famosos",
+  "imagens": 6
+ },
+ "quiz_901": {
+  "plataforma": "tiktok",
+  "conteudo": "T1",
+  "modelo": 1,
+  "tema": "Países da América do Sul",
+  "imagens": 6
+ },
+ "quiz_902": {
+  "plataforma": "tiktok",
+  "conteudo": "T2",
+  "modelo": 4,
+  "tema": "Esportes Olímpicos",
+  "imagens": 6
+ },
+ "quiz_903": {
+  "plataforma": "tiktok",
+  "conteudo": "T3",
+  "modelo": 2,
+  "tema": "Planetas: Verdade ou Mentira",
+  "imagens": 6
+ },
+ "quiz_904": {
+  "plataforma": "tiktok",
+  "conteudo": "T4",
+  "modelo": 13,
+  "tema": "Animais da Selva",
+  "imagens": 6
+ },
+ "quiz_905": {
+  "plataforma": "tiktok",
+  "conteudo": "T5",
+  "modelo": 1,
+  "tema": "Doces e Sobremesas do Mundo",
+  "imagens": 6
+ },
+ "quiz_906": {
+  "plataforma": "tiktok",
+  "conteudo": "T6",
+  "modelo": 4,
+  "tema": "Cientistas Famosos",
+  "imagens": 6
+ }
+}

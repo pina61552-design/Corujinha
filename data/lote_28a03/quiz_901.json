@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_901",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo?: Quiz de Países da América do Sul",
+ "tema": "Países da América do Sul",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>países da américa do sul</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de países da américa do sul. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior país da América do Sul?",
+   "opcoes": [
+    "Argentina",
+    "Brasil",
+    "Peru"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o maior país da América do Sul? A, Argentina. B, Brasil. C, Peru.",
+   "pergunta_fala": "Qual é o maior país da América do Sul?",
+   "imagem_prompt": "aerial view of green rainforest canopy with a winding river, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual país sul-americano tem Machu Picchu?",
+   "opcoes": [
+    "Chile",
+    "Bolívia",
+    "Peru"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual país sul-americano tem Machu Picchu? A, Chile. B, Bolívia. C, Peru.",
+   "pergunta_fala": "Qual país sul-americano tem Machu Picchu?",
+   "imagem_prompt": "green terraced mountain slopes in morning mist, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é a capital da Colômbia?",
+   "opcoes": [
+    "Bogotá",
+    "Lima",
+    "Quito"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a capital da Colômbia? A, Bogotá. B, Lima. C, Quito.",
+   "pergunta_fala": "Qual é a capital da Colômbia?",
+   "imagem_prompt": "colorful mountain town street with flower pots in warm light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual país sul-americano tem o formato fino e comprido?",
+   "opcoes": [
+    "Uruguai",
+    "Chile",
+    "Paraguai"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual país sul-americano tem o formato fino e comprido? A, Uruguai. B, Chile. C, Paraguai.",
+   "pergunta_fala": "Qual país sul-americano tem o formato fino e comprido?",
+   "imagem_prompt": "long rugged coastline of cliffs meeting the ocean, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Em qual país fica o Salar de Uyuni?",
+   "opcoes": [
+    "Peru",
+    "Equador",
+    "Bolívia"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Em qual país fica o Salar de Uyuni? A, Peru. B, Equador. C, Bolívia.",
+   "pergunta_fala": "Em qual país fica o Salar de Uyuni?",
+   "imagem_prompt": "vast white salt flat reflecting the sky at sunset, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual rio banha Assunção, capital do Paraguai?",
+   "opcoes": [
+    "Rio Paraguai",
+    "Rio Amazonas",
+    "Rio Orinoco"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual rio banha Assunção, capital do Paraguai? A, Rio Paraguai. B, Rio Amazonas. C, Rio Orinoco.",
+   "pergunta_fala": "Qual rio banha Assunção, capital do Paraguai?",
+   "imagem_prompt": "wide calm river with green banks at sunset, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em países da américa do sul.",
+ "conclusao_texto": "ESPECIALISTA EM PAÍSES DA AMÉRICA DO SUL",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Países da América do Sul",
+  "descricao": "Quiz de Países da América do Sul. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#paísesdaaméricadosul"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_901.png"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_831",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo?: Quiz de Montanhas do Mundo",
+ "tema": "Montanhas do Mundo",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>montanhas do mundo</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de montanhas do mundo. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a montanha mais alta do mundo?",
+   "opcoes": [
+    "K2",
+    "Monte Everest",
+    "Mont Blanc"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a montanha mais alta do mundo? A, K2. B, Monte Everest. C, Mont Blanc.",
+   "pergunta_fala": "Qual é a montanha mais alta do mundo?",
+   "imagem_prompt": "snow covered peaks above the clouds at sunrise, pink light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Em qual cordilheira fica o Aconcágua?",
+   "opcoes": [
+    "Alpes",
+    "Himalaia",
+    "Andes"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Em qual cordilheira fica o Aconcágua? A, Alpes. B, Himalaia. C, Andes.",
+   "pergunta_fala": "Em qual cordilheira fica o Aconcágua?",
+   "imagem_prompt": "rugged high mountains with a dry valley under a deep blue sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual país tem o Monte Fuji?",
+   "opcoes": [
+    "Japão",
+    "China",
+    "Coreia do Sul"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual país tem o Monte Fuji? A, Japão. B, China. C, Coreia do Sul.",
+   "pergunta_fala": "Qual país tem o Monte Fuji?",
+   "imagem_prompt": "calm lake reflecting a snowy mountain at dawn, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual cadeia de montanhas separa a Europa da Ásia?",
+   "opcoes": [
+    "Alpes",
+    "Urais",
+    "Pirenéus"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual cadeia de montanhas separa a Europa da Ásia? A, Alpes. B, Urais. C, Pirenéus.",
+   "pergunta_fala": "Qual cadeia de montanhas separa a Europa da Ásia?",
+   "imagem_prompt": "low forested mountain ridge in autumn colors under a gray sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é o ponto mais alto da África?",
+   "opcoes": [
+    "Monte Quênia",
+    "Atlas",
+    "Kilimanjaro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o ponto mais alto da África? A, Monte Quênia. B, Atlas. C, Kilimanjaro.",
+   "pergunta_fala": "Qual é o ponto mais alto da África?",
+   "imagem_prompt": "african savanna at golden hour with a lone tree and a big sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é a maior cordilheira do mundo em extensão?",
+   "opcoes": [
+    "Andes",
+    "Himalaia",
+    "Alpes"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a maior cordilheira do mundo em extensão? A, Andes. B, Himalaia. C, Alpes.",
+   "pergunta_fala": "Qual é a maior cordilheira do mundo em extensão?",
+   "imagem_prompt": "long chain of mountains seen from an airplane window above the clouds, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Montanhas do Mundo",
+  "descricao": "Quiz de Montanhas do Mundo. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#montanhasdomundo"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_831.png"
+ }
+}

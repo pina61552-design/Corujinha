@@ -1,0 +1,104 @@
+{
+ "video_id": "quiz_903",
+ "tipo": "verdadeiro-falso",
+ "titulo": "Passa da 1ª?: Quiz de Planetas: Verdade ou Mentira",
+ "tema": "Planetas: Verdade ou Mentira",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Quem passa da primeira pergunta de <b>planetas: verdade ou mentira</b> sem errar? Vamos ver!",
+ "gancho_fala": "Quem passa da primeira pergunta de planetas: verdade ou mentira sem errar? Vamos ver!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "afirmacao": "Vênus é o planeta mais quente do sistema solar.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Vênus é o planeta mais quente do sistema solar.",
+   "pergunta_fala": "Verdadeiro ou falso? Vênus é o planeta mais quente do sistema solar.",
+   "explicacao": "O efeito estufa deixa Vênus mais quente que Mercúrio.",
+   "imagem_prompt": "glowing orange sunset clouds over a hot desert, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Marte é vermelho por causa do ferro na poeira.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Marte é vermelho por causa do ferro na poeira.",
+   "pergunta_fala": "Verdadeiro ou falso? Marte é vermelho por causa do ferro na poeira.",
+   "explicacao": "O óxido de ferro dá a cor avermelhada.",
+   "imagem_prompt": "red rocky desert canyon under a pale pink sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Júpiter é menor que a Terra.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Júpiter é menor que a Terra.",
+   "pergunta_fala": "Verdadeiro ou falso? Júpiter é menor que a Terra.",
+   "explicacao": "Júpiter é o maior planeta do sistema solar.",
+   "imagem_prompt": "a tiny pebble next to a huge boulder on the ground, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Saturno é o único planeta com anéis.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Saturno é o único planeta com anéis.",
+   "pergunta_fala": "Verdadeiro ou falso? Saturno é o único planeta com anéis.",
+   "explicacao": "Júpiter, Urano e Netuno também têm anéis, mais finos.",
+   "imagem_prompt": "concentric circular ripples spreading on calm water, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Um ano em Mercúrio dura menos de três meses terrestres.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Um ano em Mercúrio dura menos de três meses terrestres.",
+   "pergunta_fala": "Verdadeiro ou falso? Um ano em Mercúrio dura menos de três meses terrestres.",
+   "explicacao": "Mercúrio dá a volta ao Sol em oitenta e oito dias.",
+   "imagem_prompt": "sundial in a garden casting a long shadow at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "A Lua tem atmosfera igual à da Terra.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A Lua tem atmosfera igual à da Terra.",
+   "pergunta_fala": "Verdadeiro ou falso? A Lua tem atmosfera igual à da Terra.",
+   "explicacao": "A Lua quase não tem atmosfera.",
+   "imagem_prompt": "gray rocky quiet landscape under a black starry sky, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em planetas: verdade ou mentira, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "publicacao": {
+  "titulo_youtube": "Passa da 1ª?: Quiz de Planetas: Verdade ou Mentira",
+  "descricao": "Quiz de Planetas: Verdade ou Mentira. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#planetasverdadeoumentira"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PASSA DA 1ª?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_903.png"
+ }
+}

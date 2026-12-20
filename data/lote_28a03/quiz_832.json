@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_832",
+ "tipo": "tematico",
+ "titulo": "Aposto que você erra: Quiz de Descobertas e Invenções",
+ "tema": "Descobertas e Invenções",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de descobertas e invenções. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de descobertas e invenções. Prove que estou errado!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Quem inventou a lâmpada elétrica comercial?",
+   "opcoes": [
+    "Nikola Tesla",
+    "Alexander Bell",
+    "Thomas Edison"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem inventou a lâmpada elétrica comercial? A, Nikola Tesla. B, Alexander Bell. C, Thomas Edison.",
+   "pergunta_fala": "Quem inventou a lâmpada elétrica comercial?",
+   "imagem_prompt": "old workshop table with glass bulbs and wires in warm light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual invenção Gutenberg criou no século quinze?",
+   "opcoes": [
+    "Prensa tipográfica",
+    "Telescópio",
+    "Bússola"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual invenção Gutenberg criou no século quinze? A, Prensa tipográfica. B, Telescópio. C, Bússola.",
+   "pergunta_fala": "Qual invenção Gutenberg criou no século quinze?",
+   "imagem_prompt": "antique wooden workshop with old books and ink bottles by candle light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Quem descobriu a penicilina?",
+   "opcoes": [
+    "Louis Pasteur",
+    "Alexander Fleming",
+    "Marie Curie"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem descobriu a penicilina? A, Louis Pasteur. B, Alexander Fleming. C, Marie Curie.",
+   "pergunta_fala": "Quem descobriu a penicilina?",
+   "imagem_prompt": "tidy laboratory bench with glass petri dishes and soft window light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual brasileiro é famoso por voar com o 14-Bis?",
+   "opcoes": [
+    "Dom Pedro Segundo",
+    "Oswaldo Cruz",
+    "Santos Dumont"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual brasileiro é famoso por voar com o 14-Bis? A, Dom Pedro Segundo. B, Oswaldo Cruz. C, Santos Dumont.",
+   "pergunta_fala": "Qual brasileiro é famoso por voar com o 14-Bis?",
+   "imagem_prompt": "open green field with a clear sky and wisps of cloud at dawn, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual invenção permite ver estrelas distantes?",
+   "opcoes": [
+    "Telescópio",
+    "Microscópio",
+    "Periscópio"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual invenção permite ver estrelas distantes? A, Telescópio. B, Microscópio. C, Periscópio.",
+   "pergunta_fala": "Qual invenção permite ver estrelas distantes?",
+   "imagem_prompt": "night sky full of stars over silhouettes of hills, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Quem teria descoberto a gravidade ao ver uma maçã cair?",
+   "opcoes": [
+    "Galileu",
+    "Isaac Newton",
+    "Einstein"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem teria descoberto a gravidade ao ver uma maçã cair? A, Galileu. B, Isaac Newton. C, Einstein.",
+   "pergunta_fala": "Quem teria descoberto a gravidade ao ver uma maçã cair?",
+   "imagem_prompt": "apple tree branch with ripe red apples in a quiet garden, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de descobertas e invenções: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Descobertas e Invenções",
+  "descricao": "Quiz de Descobertas e Invenções. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#descobertaseinvenções"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_832.png"
+ }
+}

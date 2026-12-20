@@ -1,0 +1,113 @@
+{
+ "video_id": "quiz_804",
+ "tipo": "quem-sou-eu",
+ "titulo": "5 segundos. sem erros.: Quiz de Instrumentos Musicais",
+ "tema": "Instrumentos Musicais",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pistas": [
+    "Tenho oitenta e oito teclas, pretas e brancas."
+   ],
+   "resposta": "Piano",
+   "opcoes": [
+    "Órgão",
+    "Acordeão",
+    "Piano"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Tenho oitenta e oito teclas, pretas e brancas. A, Órgão. B, Acordeão. C, Piano.",
+   "pergunta_fala": "Quem sou eu? Tenho oitenta e oito teclas, pretas e brancas.",
+   "imagem_prompt": "elegant empty concert hall with warm stage lights, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Tenho seis cordas e uma caixa de madeira, e acompanho muitas canções."
+   ],
+   "resposta": "Violão",
+   "opcoes": [
+    "Violão",
+    "Cavaquinho",
+    "Bandolim"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Tenho seis cordas e uma caixa de madeira, e acompanho muitas canções. A, Violão. B, Cavaquinho. C, Bandolim.",
+   "pergunta_fala": "Quem sou eu? Tenho seis cordas e uma caixa de madeira, e acompanho muitas canções.",
+   "imagem_prompt": "campfire evening on a beach with a warm glow, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou de metal, tenho pistões e um som brilhante no jazz."
+   ],
+   "resposta": "Trompete",
+   "opcoes": [
+    "Flauta",
+    "Trompete",
+    "Violino"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou de metal, tenho pistões e um som brilhante no jazz. A, Flauta. B, Trompete. C, Violino.",
+   "pergunta_fala": "Quem sou eu? Sou de metal, tenho pistões e um som brilhante no jazz.",
+   "imagem_prompt": "smoky jazz club with warm amber lights and an empty stage, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou um tambor pequeno com guizos e marco o ritmo do samba."
+   ],
+   "resposta": "Pandeiro",
+   "opcoes": [
+    "Surdo",
+    "Berimbau",
+    "Pandeiro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou um tambor pequeno com guizos e marco o ritmo do samba. A, Surdo. B, Berimbau. C, Pandeiro.",
+   "pergunta_fala": "Quem sou eu? Sou um tambor pequeno com guizos e marco o ritmo do samba.",
+   "imagem_prompt": "colorful street carnival decorations at night with confetti and lights, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Resumindo: hoje de instrumentos musicais você viu respostas que costumam surpreender.",
+ "conclusao_texto": "RESUMINDO",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Instrumentos Musicais",
+  "descricao": "Quiz de Instrumentos Musicais. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#instrumentosmusicais"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_804.png"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "video_id": "quiz_803",
+ "tipo": "niveis",
+ "titulo": "Pegadinha na 1ª: Quiz de Geografia do Brasil",
+ "tema": "Geografia do Brasil",
+ "modelo": 3,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>geografia do brasil</b> engana muita gente. Será que você cai nela?",
+ "gancho_fala": "A primeira pergunta de geografia do brasil engana muita gente. Será que você cai nela?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Brasília",
+    "Salvador"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível um. Qual é a capital do Brasil? A, Rio de Janeiro. B, Brasília. C, Salvador.",
+   "pergunta_fala": "Nível um. Qual é a capital do Brasil?",
+   "nivel": 1,
+   "nome_nivel": "Fácil",
+   "imagem_prompt": "wide modern avenue with big open sky at sunset, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é o maior rio do Brasil em volume de água?",
+   "opcoes": [
+    "São Francisco",
+    "Paraná",
+    "Amazonas"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível dois. Qual é o maior rio do Brasil em volume de água? A, São Francisco. B, Paraná. C, Amazonas.",
+   "pergunta_fala": "Nível dois. Qual é o maior rio do Brasil em volume de água?",
+   "nivel": 2,
+   "nome_nivel": "Médio",
+   "imagem_prompt": "dense green tropical forest from above with morning mist, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual estado brasileiro é o maior em área?",
+   "opcoes": [
+    "Amazonas",
+    "Pará",
+    "Mato Grosso"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível três. Qual estado brasileiro é o maior em área? A, Amazonas. B, Pará. C, Mato Grosso.",
+   "pergunta_fala": "Nível três. Qual estado brasileiro é o maior em área?",
+   "nivel": 3,
+   "nome_nivel": "Difícil",
+   "imagem_prompt": "aerial view of vast green wilderness with winding rivers, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é o ponto mais alto do Brasil?",
+   "opcoes": [
+    "Pico da Bandeira",
+    "Pico da Neblina",
+    "Monte Roraima"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível quatro. Qual é o ponto mais alto do Brasil? A, Pico da Bandeira. B, Pico da Neblina. C, Monte Roraima.",
+   "pergunta_fala": "Nível quatro. Qual é o ponto mais alto do Brasil?",
+   "nivel": 4,
+   "nome_nivel": "Impossível",
+   "imagem_prompt": "misty mountain peak in the clouds at dawn, rocky slopes, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "O próximo quiz vai ser ainda mais difícil. Prepare-se!",
+ "conclusao_texto": "O PRÓXIMO É MAIS DIFÍCIL",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Geografia do Brasil",
+  "descricao": "Quiz de Geografia do Brasil. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#geografiadobrasil"
+  ]
+ },
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_803.png"
+ }
+}

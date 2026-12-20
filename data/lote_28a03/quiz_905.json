@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_905",
+ "tipo": "multipla",
+ "titulo": "Será que erra?: Quiz de Doces e Sobremesas do Mundo",
+ "tema": "Doces e Sobremesas do Mundo",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>doces e sobremesas do mundo</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em doces e sobremesas do mundo. Vamos ver se você é mesmo?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "De qual país vem o tiramisu?",
+   "opcoes": [
+    "França",
+    "Espanha",
+    "Itália"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "De qual país vem o tiramisu? A, França. B, Espanha. C, Itália.",
+   "pergunta_fala": "De qual país vem o tiramisu?",
+   "imagem_prompt": "rustic table with coffee cups and cocoa powder in warm light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual doce brasileiro leva leite condensado e chocolate?",
+   "opcoes": [
+    "Brigadeiro",
+    "Quindim",
+    "Cocada"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual doce brasileiro leva leite condensado e chocolate? A, Brigadeiro. B, Quindim. C, Cocada.",
+   "pergunta_fala": "Qual doce brasileiro leva leite condensado e chocolate?",
+   "imagem_prompt": "kitchen table with a pot and a wooden spoon in warm light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual doce português é famoso pelo creme e canela?",
+   "opcoes": [
+    "Quindim",
+    "Pastel de nata",
+    "Brigadeiro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual doce português é famoso pelo creme e canela? A, Quindim. B, Pastel de nata. C, Brigadeiro.",
+   "pergunta_fala": "Qual doce português é famoso pelo creme e canela?",
+   "imagem_prompt": "old bakery counter with warm wooden shelves and golden light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual país é famoso pelos macarons coloridos?",
+   "opcoes": [
+    "Itália",
+    "Alemanha",
+    "França"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual país é famoso pelos macarons coloridos? A, Itália. B, Alemanha. C, França.",
+   "pergunta_fala": "Qual país é famoso pelos macarons coloridos?",
+   "imagem_prompt": "pastel-colored soft background of delicate petals, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual ingrediente é a base do chocolate?",
+   "opcoes": [
+    "Cacau",
+    "Café",
+    "Baunilha"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual ingrediente é a base do chocolate? A, Cacau. B, Café. C, Baunilha.",
+   "pergunta_fala": "Qual ingrediente é a base do chocolate?",
+   "imagem_prompt": "tropical plantation with large green leaves and filtered sunlight, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual doce japonês é feito de arroz e tem recheio doce?",
+   "opcoes": [
+    "Dorayaki",
+    "Mochi",
+    "Taiyaki"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual doce japonês é feito de arroz e tem recheio doce? A, Dorayaki. B, Mochi. C, Taiyaki.",
+   "pergunta_fala": "Qual doce japonês é feito de arroz e tem recheio doce?",
+   "imagem_prompt": "calm garden with a wooden bench and green leaves in soft light, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "Volte amanhã: o Corujinha já preparou outro desafio.",
+ "conclusao_texto": "AMANHÃ, OUTRO DESAFIO",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Doces e Sobremesas do Mundo",
+  "descricao": "Quiz de Doces e Sobremesas do Mundo. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#docesesobremesasdomundo"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_905.png"
+ }
+}

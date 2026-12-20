@@ -8,7 +8,7 @@ TOKEN = os.environ.get('IG_TOKEN', '').strip()
 DRY = os.environ.get('DRY_RUN') == '1'
 API = 'https://graph.instagram.com/v21.0'
 ESTADO = 'agenda/ig_estado.json'
-PADRAO_AGENDAS = os.environ.get('AGENDAS', 'agenda/agenda_ig_tt_21a27*.json')
+PADRAO_AGENDAS = os.environ.get('AGENDAS', 'agenda/agenda_ig_tt_*.json')
 MAX_POR_EXECUCAO = int(os.environ.get('MAX_POR_EXECUCAO', '2'))
 ATRASO_MAX_H = 72
 REPO_PUBLICO = 'pina61552-design/corujinha-videos'

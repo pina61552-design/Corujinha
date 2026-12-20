@@ -1,0 +1,104 @@
+{
+ "video_id": "quiz_833",
+ "tipo": "verdadeiro-falso",
+ "titulo": "Pegadinha escondida: Quiz de Saúde: Mitos e Verdades",
+ "tema": "Saúde: Mitos e Verdades",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Tem uma <b>pegadinha</b> escondida logo na primeira pergunta de <b>saúde: mitos e verdades</b>. Consegue achar?",
+ "gancho_fala": "Tem uma pegadinha escondida logo na primeira pergunta de saúde: mitos e verdades. Consegue achar?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "afirmacao": "Beber água ajuda o corpo a funcionar bem.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Beber água ajuda o corpo a funcionar bem.",
+   "pergunta_fala": "Verdadeiro ou falso? Beber água ajuda o corpo a funcionar bem.",
+   "explicacao": "A água participa de quase todas as funções do corpo.",
+   "imagem_prompt": "glass of clear water with fresh lemon slices on a wooden table, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Ficar com o cabelo molhado dá gripe.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Ficar com o cabelo molhado dá gripe.",
+   "pergunta_fala": "Verdadeiro ou falso? Ficar com o cabelo molhado dá gripe.",
+   "explicacao": "A gripe é causada por vírus, não por cabelo molhado.",
+   "imagem_prompt": "person drying hair with a towel near a bright window, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Lavar as mãos reduz o risco de doenças.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Lavar as mãos reduz o risco de doenças.",
+   "pergunta_fala": "Verdadeiro ou falso? Lavar as mãos reduz o risco de doenças.",
+   "explicacao": "É uma das formas mais simples de prevenção.",
+   "imagem_prompt": "hands under running water with soap bubbles in a bright bathroom, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Cenoura melhora muito a visão no escuro.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Cenoura melhora muito a visão no escuro.",
+   "pergunta_fala": "Verdadeiro ou falso? Cenoura melhora muito a visão no escuro.",
+   "explicacao": "Ela tem vitamina A, mas não dá visão noturna.",
+   "imagem_prompt": "fresh orange carrots on a rustic table in a farm kitchen, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O sol ajuda o corpo a produzir vitamina D.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O sol ajuda o corpo a produzir vitamina D.",
+   "pergunta_fala": "Verdadeiro ou falso? O sol ajuda o corpo a produzir vitamina D.",
+   "explicacao": "A pele produz vitamina D com a luz solar.",
+   "imagem_prompt": "sunrise over a calm field with golden light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Estalar os dedos causa artrite.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Estalar os dedos causa artrite.",
+   "pergunta_fala": "Verdadeiro ou falso? Estalar os dedos causa artrite.",
+   "explicacao": "Estudos não mostram ligação entre estalar os dedos e artrite.",
+   "imagem_prompt": "two hands resting on a wooden table in soft light, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em saúde: mitos e verdades.",
+ "conclusao_texto": "ESPECIALISTA EM SAÚDE: MITOS E VERDADES",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha escondida: Quiz de Saúde: Mitos e Verdades",
+  "descricao": "Quiz de Saúde: Mitos e Verdades. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#saúdemitoseverdades"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA ESCONDIDA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_833.png"
+ }
+}

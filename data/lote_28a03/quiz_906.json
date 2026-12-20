@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_906",
+ "tipo": "tematico",
+ "titulo": "Você acerta tudo?: Quiz de Cientistas Famosos",
+ "tema": "Cientistas Famosos",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>cientistas famosos</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de cientistas famosos. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Qual cientista ganhou dois Prêmios Nobel, Física e Química?",
+   "opcoes": [
+    "Marie Curie",
+    "Albert Einstein",
+    "Louis Pasteur"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual cientista ganhou dois Prêmios Nobel, Física e Química? A, Marie Curie. B, Albert Einstein. C, Louis Pasteur.",
+   "pergunta_fala": "Qual cientista ganhou dois Prêmios Nobel, Física e Química?",
+   "imagem_prompt": "old laboratory with glass flasks glowing softly, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Quem propôs a teoria da evolução por seleção natural?",
+   "opcoes": [
+    "Isaac Newton",
+    "Charles Darwin",
+    "Gregor Mendel"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem propôs a teoria da evolução por seleção natural? A, Isaac Newton. B, Charles Darwin. C, Gregor Mendel.",
+   "pergunta_fala": "Quem propôs a teoria da evolução por seleção natural?",
+   "imagem_prompt": "tropical island coast with unique plants and a quiet beach, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Quem é considerado o pai da genética?",
+   "opcoes": [
+    "Charles Darwin",
+    "Louis Pasteur",
+    "Gregor Mendel"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem é considerado o pai da genética? A, Charles Darwin. B, Louis Pasteur. C, Gregor Mendel.",
+   "pergunta_fala": "Quem é considerado o pai da genética?",
+   "imagem_prompt": "garden rows of flowering plants in sunlight, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual cientista criou a vacina contra a raiva?",
+   "opcoes": [
+    "Louis Pasteur",
+    "Edward Jenner",
+    "Alexander Fleming"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual cientista criou a vacina contra a raiva? A, Louis Pasteur. B, Edward Jenner. C, Alexander Fleming.",
+   "pergunta_fala": "Qual cientista criou a vacina contra a raiva?",
+   "imagem_prompt": "vintage laboratory with a brass microscope and glass bottles, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Quem apontou o telescópio para Júpiter e viu quatro luas?",
+   "opcoes": [
+    "Johannes Kepler",
+    "Galileu Galilei",
+    "Nicolau Copérnico"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem apontou o telescópio para Júpiter e viu quatro luas? A, Johannes Kepler. B, Galileu Galilei. C, Nicolau Copérnico.",
+   "pergunta_fala": "Quem apontou o telescópio para Júpiter e viu quatro luas?",
+   "imagem_prompt": "night sky with a bright planet and many stars over old rooftops, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual cientista brasileiro combateu a febre amarela no Rio?",
+   "opcoes": [
+    "Carlos Chagas",
+    "Vital Brazil",
+    "Oswaldo Cruz"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual cientista brasileiro combateu a febre amarela no Rio? A, Carlos Chagas. B, Vital Brazil. C, Oswaldo Cruz.",
+   "pergunta_fala": "Qual cientista brasileiro combateu a febre amarela no Rio?",
+   "imagem_prompt": "old white colonial building with tall trees at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Até as corujas erram, só que elas fazem isso de noite.",
+ "conclusao_texto": "ATÉ AS CORUJAS ERRAM",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Cientistas Famosos",
+  "descricao": "Quiz de Cientistas Famosos. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#cientistasfamosos"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_906.png"
+ }
+}
