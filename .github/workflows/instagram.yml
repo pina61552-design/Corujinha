@@ -1,0 +1,30 @@
+name: Publicar Instagram
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run: { description: 'Teste sem publicar (1 = sim)', required: false, default: '0' }
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar os Reels que ja chegaram a hora
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          GH_SECRETS_TOKEN: ${{ secrets.PUBLICAR_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ -z "$IG_TOKEN" ] && [ "$DRY_RUN" != "1" ]; then echo "IG_TOKEN ainda nao configurado"; exit 0; fi
+          python3 scripts/publicar_instagram.py
+      - name: Guardar o que foi publicado
+        run: |
+          git config user.name corujinha; git config user.email c@x.io
+          git add agenda/ig_estado.json 2>/dev/null && (git diff --cached --quiet || (git commit -qm "Instagram: Reels publicados" && git pull -q --rebase && git push -q)) || true
