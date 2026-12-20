@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_639",
+ "tipo": "multipla",
+ "titulo": "5 segundos. sem erros.: Quiz de Matemática e Lógica",
+ "tema": "Matemática e Lógica",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Quanto é doze vezes doze?",
+   "opcoes": [
+    "124",
+    "148",
+    "144"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quanto é doze vezes doze? A, 124. B, 148. C, 144.",
+   "pergunta_fala": "Quanto é doze vezes doze?"
+  },
+  {
+   "pergunta": "Qual é a raiz quadrada de 81?",
+   "opcoes": [
+    "9",
+    "8",
+    "7"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a raiz quadrada de 81? A, 9. B, 8. C, 7.",
+   "pergunta_fala": "Qual é a raiz quadrada de 81?"
+  },
+  {
+   "pergunta": "Quantos graus tem um ângulo reto?",
+   "opcoes": [
+    "45",
+    "90",
+    "180"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos graus tem um ângulo reto? A, 45. B, 90. C, 180.",
+   "pergunta_fala": "Quantos graus tem um ângulo reto?"
+  },
+  {
+   "pergunta": "Qual número é primo?",
+   "opcoes": [
+    "Nove",
+    "Quinze",
+    "Sete"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual número é primo? A, Nove. B, Quinze. C, Sete.",
+   "pergunta_fala": "Qual número é primo?"
+  },
+  {
+   "pergunta": "Quanto é 25 por cento de 200?",
+   "opcoes": [
+    "50",
+    "25",
+    "75"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quanto é 25 por cento de 200? A, 50. B, 25. C, 75.",
+   "pergunta_fala": "Quanto é 25 por cento de 200?"
+  },
+  {
+   "pergunta": "Quantos lados tem um octógono?",
+   "opcoes": [
+    "Seis",
+    "Oito",
+    "Dez"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos lados tem um octógono? A, Seis. B, Oito. C, Dez.",
+   "pergunta_fala": "Quantos lados tem um octógono?"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "Volte amanhã: o Corujinha já preparou outro desafio.",
+ "conclusao_texto": "AMANHÃ, OUTRO DESAFIO",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Matemática e Lógica",
+  "descricao": "Quiz de Matemática e Lógica. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#matemáticaelógica"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_639.png"
+ }
+}

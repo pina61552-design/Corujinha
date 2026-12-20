@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_635",
+ "tipo": "multipla",
+ "titulo": "Será que erra?: Quiz de Vulcões e Terremotos",
+ "tema": "Vulcões e Terremotos",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>vulcões e terremotos</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em vulcões e terremotos. Vamos ver se você é mesmo?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Como se chama a abertura por onde a lava sai do vulcão?",
+   "opcoes": [
+    "Geleira",
+    "Cratera",
+    "Falha"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Como se chama a abertura por onde a lava sai do vulcão? A, Geleira. B, Cratera. C, Falha.",
+   "pergunta_fala": "Como se chama a abertura por onde a lava sai do vulcão?",
+   "imagem_prompt": "dark volcanic rock landscape with steam at dawn, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual aparelho mede a intensidade dos terremotos?",
+   "opcoes": [
+    "Termômetro",
+    "Barômetro",
+    "Sismógrafo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual aparelho mede a intensidade dos terremotos? A, Termômetro. B, Barômetro. C, Sismógrafo.",
+   "pergunta_fala": "Qual aparelho mede a intensidade dos terremotos?",
+   "imagem_prompt": "a quiet desert field under a gray sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual região do Pacífico concentra muitos vulcões?",
+   "opcoes": [
+    "Círculo de Fogo",
+    "Triângulo",
+    "Anel de Gelo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual região do Pacífico concentra muitos vulcões? A, Círculo de Fogo. B, Triângulo. C, Anel de Gelo.",
+   "pergunta_fala": "Qual região do Pacífico concentra muitos vulcões?",
+   "imagem_prompt": "dark black sand beach at sunset, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Como se chama a rocha derretida dentro da Terra?",
+   "opcoes": [
+    "Basalto",
+    "Magma",
+    "Granito"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Como se chama a rocha derretida dentro da Terra? A, Basalto. B, Magma. C, Granito.",
+   "pergunta_fala": "Como se chama a rocha derretida dentro da Terra?",
+   "imagem_prompt": "glowing orange light inside a dark cave, abstract, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual vulcão destruiu Pompeia?",
+   "opcoes": [
+    "Etna",
+    "Krakatoa",
+    "Vesúvio"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual vulcão destruiu Pompeia? A, Etna. B, Krakatoa. C, Vesúvio.",
+   "pergunta_fala": "Qual vulcão destruiu Pompeia?",
+   "imagem_prompt": "ancient ruined stone street under a clear sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é o maior vulcão ativo da Itália, na Sicília?",
+   "opcoes": [
+    "Etna",
+    "Vesúvio",
+    "Estrômboli"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior vulcão ativo da Itália, na Sicília? A, Etna. B, Vesúvio. C, Estrômboli.",
+   "pergunta_fala": "Qual é o maior vulcão ativo da Itália, na Sicília?",
+   "imagem_prompt": "mediterranean island coast at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em vulcões e terremotos.",
+ "conclusao_texto": "ESPECIALISTA EM VULCÕES E TERREMOTOS",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Vulcões e Terremotos",
+  "descricao": "Quiz de Vulcões e Terremotos. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#vulcõeseterremotos"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_635.png"
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "video_id": "quiz_710",
+ "tipo": "quem-sou-eu",
+ "titulo": "Será que erra?: Quiz de Profissões Curiosas",
+ "tema": "Profissões Curiosas",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>profissões curiosas</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em profissões curiosas. Vamos ver se você é mesmo?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pistas": [
+    "Cuido de dentes e uso um espelhinho no consultório."
+   ],
+   "resposta": "Dentista",
+   "opcoes": [
+    "Dentista",
+    "Médico",
+    "Enfermeiro"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Cuido de dentes e uso um espelhinho no consultório. A, Dentista. B, Médico. C, Enfermeiro.",
+   "pergunta_fala": "Quem sou eu? Cuido de dentes e uso um espelhinho no consultório."
+  },
+  {
+   "pistas": [
+    "Conduzo aviões e levo passageiros pelo céu."
+   ],
+   "resposta": "Piloto",
+   "opcoes": [
+    "Mecânico",
+    "Piloto",
+    "Maestro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Conduzo aviões e levo passageiros pelo céu. A, Mecânico. B, Piloto. C, Maestro.",
+   "pergunta_fala": "Quem sou eu? Conduzo aviões e levo passageiros pelo céu."
+  },
+  {
+   "pistas": [
+    "Apago incêndios e salvo pessoas."
+   ],
+   "resposta": "Bombeiro",
+   "opcoes": [
+    "Policial",
+    "Pedreiro",
+    "Bombeiro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Apago incêndios e salvo pessoas. A, Policial. B, Pedreiro. C, Bombeiro.",
+   "pergunta_fala": "Quem sou eu? Apago incêndios e salvo pessoas."
+  },
+  {
+   "pistas": [
+    "Dou aulas e corrijo provas."
+   ],
+   "resposta": "Professor",
+   "opcoes": [
+    "Professor",
+    "Juiz",
+    "Garçom"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Dou aulas e corrijo provas. A, Professor. B, Juiz. C, Garçom.",
+   "pergunta_fala": "Quem sou eu? Dou aulas e corrijo provas."
+  },
+  {
+   "pistas": [
+    "Construo casas e leio plantas."
+   ],
+   "resposta": "Engenheiro",
+   "opcoes": [
+    "Padeiro",
+    "Engenheiro",
+    "Cantor"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Construo casas e leio plantas. A, Padeiro. B, Engenheiro. C, Cantor.",
+   "pergunta_fala": "Quem sou eu? Construo casas e leio plantas."
+  },
+  {
+   "pistas": [
+    "Faço pães e bolos de madrugada."
+   ],
+   "resposta": "Padeiro",
+   "opcoes": [
+    "Pintor",
+    "Jardineiro",
+    "Padeiro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Faço pães e bolos de madrugada. A, Pintor. B, Jardineiro. C, Padeiro.",
+   "pergunta_fala": "Quem sou eu? Faço pães e bolos de madrugada."
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Mandou bem! O Corujinha está orgulhoso de você.",
+ "conclusao_texto": "MANDOU BEM!",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Profissões Curiosas",
+  "descricao": "Quiz de Profissões Curiosas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#profissõescuriosas"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_710.png"
+ }
+}

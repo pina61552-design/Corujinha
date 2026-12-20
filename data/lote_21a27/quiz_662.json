@@ -1,0 +1,140 @@
+{
+ "video_id": "quiz_662",
+ "tipo": "quem-sou-eu",
+ "titulo": "5 segundos. sem erros.: Quiz de Cidades Brasileiras",
+ "tema": "Cidades Brasileiras",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou a capital do Brasil, projetada por Niemeyer e Lúcio Costa."
+   ],
+   "resposta": "Brasília",
+   "opcoes": [
+    "Goiânia",
+    "Belo Horizonte",
+    "Brasília"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a capital do Brasil, projetada por Niemeyer e Lúcio Costa. A, Goiânia. B, Belo Horizonte. C, Brasília.",
+   "pergunta_fala": "Quem sou eu? Sou a capital do Brasil, projetada por Niemeyer e Lúcio Costa."
+  },
+  {
+   "pistas": [
+    "Sou a cidade do Pelourinho e do Elevador Lacerda."
+   ],
+   "resposta": "Salvador",
+   "opcoes": [
+    "Salvador",
+    "Recife",
+    "Fortaleza"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a cidade do Pelourinho e do Elevador Lacerda. A, Salvador. B, Recife. C, Fortaleza.",
+   "pergunta_fala": "Quem sou eu? Sou a cidade do Pelourinho e do Elevador Lacerda."
+  },
+  {
+   "pistas": [
+    "Sou a cidade da Avenida Paulista."
+   ],
+   "resposta": "São Paulo",
+   "opcoes": [
+    "Campinas",
+    "São Paulo",
+    "Santos"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a cidade da Avenida Paulista. A, Campinas. B, São Paulo. C, Santos.",
+   "pergunta_fala": "Quem sou eu? Sou a cidade da Avenida Paulista."
+  },
+  {
+   "pistas": [
+    "Sou a capital do Amazonas, perto do encontro das águas."
+   ],
+   "resposta": "Manaus",
+   "opcoes": [
+    "Belém",
+    "Porto Velho",
+    "Manaus"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a capital do Amazonas, perto do encontro das águas. A, Belém. B, Porto Velho. C, Manaus.",
+   "pergunta_fala": "Quem sou eu? Sou a capital do Amazonas, perto do encontro das águas."
+  },
+  {
+   "pistas": [
+    "Sou a cidade do Cristo Redentor e do Pão de Açúcar."
+   ],
+   "resposta": "Rio de Janeiro",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Niterói",
+    "Vitória"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a cidade do Cristo Redentor e do Pão de Açúcar. A, Rio de Janeiro. B, Niterói. C, Vitória.",
+   "pergunta_fala": "Quem sou eu? Sou a cidade do Cristo Redentor e do Pão de Açúcar."
+  },
+  {
+   "pistas": [
+    "Sou a capital do Paraná, famosa pelo Jardim Botânico."
+   ],
+   "resposta": "Curitiba",
+   "opcoes": [
+    "Londrina",
+    "Curitiba",
+    "Maringá"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou a capital do Paraná, famosa pelo Jardim Botânico. A, Londrina. B, Curitiba. C, Maringá.",
+   "pergunta_fala": "Quem sou eu? Sou a capital do Paraná, famosa pelo Jardim Botânico."
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Cidades Brasileiras #Shorts",
+  "descricao": "Quiz de Cidades Brasileiras. Será que você acerta tudo? Novo quiz todos os dias no canal Teste Seu Conhecimento.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_662.png"
+ }
+}

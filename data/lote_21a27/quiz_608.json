@@ -1,0 +1,113 @@
+{
+ "video_id": "quiz_608",
+ "tipo": "quem-sou-eu",
+ "titulo": "Cuidado com a 1ª: Quiz de Países da Ásia",
+ "tema": "Países da Ásia",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Cuidado com a primeira pergunta de <b>países da ásia</b>. Ela engana até quem sabe muito!",
+ "gancho_fala": "Cuidado com a primeira pergunta de países da ásia. Ela engana até quem sabe muito!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou o país mais populoso da Ásia, com a Muralha famosa."
+   ],
+   "resposta": "China",
+   "opcoes": [
+    "Índia",
+    "Japão",
+    "China"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o país mais populoso da Ásia, com a Muralha famosa. A, Índia. B, Japão. C, China.",
+   "pergunta_fala": "Quem sou eu? Sou o país mais populoso da Ásia, com a Muralha famosa.",
+   "imagem_prompt": "ancient stone wall winding over green mountains at dawn, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou o país do Taj Mahal e do críquete."
+   ],
+   "resposta": "Índia",
+   "opcoes": [
+    "Índia",
+    "Paquistão",
+    "Nepal"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o país do Taj Mahal e do críquete. A, Índia. B, Paquistão. C, Nepal.",
+   "pergunta_fala": "Quem sou eu? Sou o país do Taj Mahal e do críquete.",
+   "imagem_prompt": "warm light over a calm white marble courtyard, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou o país do monte Fuji e dos cerejais."
+   ],
+   "resposta": "Japão",
+   "opcoes": [
+    "Coreia do Sul",
+    "Japão",
+    "Tailândia"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o país do monte Fuji e dos cerejais. A, Coreia do Sul. B, Japão. C, Tailândia.",
+   "pergunta_fala": "Quem sou eu? Sou o país do monte Fuji e dos cerejais.",
+   "imagem_prompt": "pink blossoms along a quiet river in spring, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sou um país-ilha e cidade, com muitos arranha-céus."
+   ],
+   "resposta": "Singapura",
+   "opcoes": [
+    "Malásia",
+    "Filipinas",
+    "Singapura"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou um país-ilha e cidade, com muitos arranha-céus. A, Malásia. B, Filipinas. C, Singapura.",
+   "pergunta_fala": "Quem sou eu? Sou um país-ilha e cidade, com muitos arranha-céus.",
+   "imagem_prompt": "modern harbour skyline at blue hour, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "No próximo quiz tem um tema novo que vai surpreender você.",
+ "conclusao_texto": "EM BREVE: NOVO QUIZ",
+ "publicacao": {
+  "titulo_youtube": "Cuidado com a 1ª: Quiz de Países da Ásia",
+  "descricao": "Quiz de Países da Ásia. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#paísesdaásia"
+  ]
+ },
+ "capa": {
+  "texto": "CUIDADO COM A 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_608.png"
+ }
+}

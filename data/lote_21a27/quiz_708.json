@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_708",
+ "tipo": "tematico",
+ "titulo": "Atenção na 1ª: Quiz de Pintores Famosos",
+ "tema": "Pintores Famosos",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Atenção na primeira pergunta de <b>pintores famosos</b>. Muita gente erra logo aí!",
+ "gancho_fala": "Atenção na primeira pergunta de pintores famosos. Muita gente erra logo aí!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Quem pintou a Mona Lisa?",
+   "opcoes": [
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Rafael"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem pintou a Mona Lisa? A, Michelangelo. B, Leonardo da Vinci. C, Rafael.",
+   "pergunta_fala": "Quem pintou a Mona Lisa?"
+  },
+  {
+   "pergunta": "Quem pintou O Grito?",
+   "opcoes": [
+    "Van Gogh",
+    "Monet",
+    "Edvard Munch"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem pintou O Grito? A, Van Gogh. B, Monet. C, Edvard Munch.",
+   "pergunta_fala": "Quem pintou O Grito?"
+  },
+  {
+   "pergunta": "Qual pintor brasileiro pintou Abaporu?",
+   "opcoes": [
+    "Tarsila do Amaral",
+    "Portinari",
+    "Di Cavalcanti"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual pintor brasileiro pintou Abaporu? A, Tarsila do Amaral. B, Portinari. C, Di Cavalcanti.",
+   "pergunta_fala": "Qual pintor brasileiro pintou Abaporu?"
+  },
+  {
+   "pergunta": "Quem pintou a Capela Sistina?",
+   "opcoes": [
+    "Leonardo",
+    "Michelangelo",
+    "Botticelli"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem pintou a Capela Sistina? A, Leonardo. B, Michelangelo. C, Botticelli.",
+   "pergunta_fala": "Quem pintou a Capela Sistina?"
+  },
+  {
+   "pergunta": "Quem foi o criador do Cubismo, ao lado de Braque?",
+   "opcoes": [
+    "Dalí",
+    "Miró",
+    "Picasso"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem foi o criador do Cubismo, ao lado de Braque? A, Dalí. B, Miró. C, Picasso.",
+   "pergunta_fala": "Quem foi o criador do Cubismo, ao lado de Braque?"
+  },
+  {
+   "pergunta": "Quem pintou Os Girassóis?",
+   "opcoes": [
+    "Van Gogh",
+    "Renoir",
+    "Cézanne"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem pintou Os Girassóis? A, Van Gogh. B, Renoir. C, Cézanne.",
+   "pergunta_fala": "Quem pintou Os Girassóis?"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Até as corujas erram, só que elas fazem isso de noite.",
+ "conclusao_texto": "ATÉ AS CORUJAS ERRAM",
+ "publicacao": {
+  "titulo_youtube": "Atenção na 1ª: Quiz de Pintores Famosos",
+  "descricao": "Quiz de Pintores Famosos. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#pintoresfamosos"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "ATENÇÃO NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_708.png"
+ }
+}

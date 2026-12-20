@@ -1,0 +1,140 @@
+{
+ "video_id": "quiz_714",
+ "tipo": "quem-sou-eu",
+ "titulo": "5 segundos. sem erros.: Quiz de Frutas Tropicais",
+ "tema": "Frutas Tropicais",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sou amarela por dentro, tenho muitas sementes e uso em suco azedinho."
+   ],
+   "resposta": "Maracujá",
+   "opcoes": [
+    "Goiaba",
+    "Maracujá",
+    "Manga"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou amarela por dentro, tenho muitas sementes e uso em suco azedinho. A, Goiaba. B, Maracujá. C, Manga.",
+   "pergunta_fala": "Quem sou eu? Sou amarela por dentro, tenho muitas sementes e uso em suco azedinho."
+  },
+  {
+   "pistas": [
+    "Sou verde por fora, rosa por dentro e cheia de sementes pretas."
+   ],
+   "resposta": "Melancia",
+   "opcoes": [
+    "Melão",
+    "Mamão",
+    "Melancia"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou verde por fora, rosa por dentro e cheia de sementes pretas. A, Melão. B, Mamão. C, Melancia.",
+   "pergunta_fala": "Quem sou eu? Sou verde por fora, rosa por dentro e cheia de sementes pretas."
+  },
+  {
+   "pistas": [
+    "Sou espinhosa por fora e doce e amarela por dentro."
+   ],
+   "resposta": "Abacaxi",
+   "opcoes": [
+    "Abacaxi",
+    "Jaca",
+    "Caju"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou espinhosa por fora e doce e amarela por dentro. A, Abacaxi. B, Jaca. C, Caju.",
+   "pergunta_fala": "Quem sou eu? Sou espinhosa por fora e doce e amarela por dentro."
+  },
+  {
+   "pistas": [
+    "Sou roxa e pequena e dou nome a uma tigela famosa."
+   ],
+   "resposta": "Açaí",
+   "opcoes": [
+    "Jabuticaba",
+    "Açaí",
+    "Amora"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou roxa e pequena e dou nome a uma tigela famosa. A, Jabuticaba. B, Açaí. C, Amora.",
+   "pergunta_fala": "Quem sou eu? Sou roxa e pequena e dou nome a uma tigela famosa."
+  },
+  {
+   "pistas": [
+    "Tenho a castanha do lado de fora do fruto."
+   ],
+   "resposta": "Caju",
+   "opcoes": [
+    "Pitanga",
+    "Acerola",
+    "Caju"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Tenho a castanha do lado de fora do fruto. A, Pitanga. B, Acerola. C, Caju.",
+   "pergunta_fala": "Quem sou eu? Tenho a castanha do lado de fora do fruto."
+  },
+  {
+   "pistas": [
+    "Sou grande, verde e com gomos doces, e cheiro forte."
+   ],
+   "resposta": "Jaca",
+   "opcoes": [
+    "Jaca",
+    "Graviola",
+    "Cacau"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou grande, verde e com gomos doces, e cheiro forte. A, Jaca. B, Graviola. C, Cacau.",
+   "pergunta_fala": "Quem sou eu? Sou grande, verde e com gomos doces, e cheiro forte."
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "No próximo quiz tem um tema novo que vai surpreender você.",
+ "conclusao_texto": "EM BREVE: NOVO QUIZ",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Frutas Tropicais",
+  "descricao": "Quiz de Frutas Tropicais. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#frutastropicais"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_714.png"
+ }
+}

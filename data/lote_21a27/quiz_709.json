@@ -1,0 +1,103 @@
+{
+ "video_id": "quiz_709",
+ "tipo": "verdadeiro-falso",
+ "titulo": "5 segundos. sem erros.: Quiz de Animais: Verdade ou Mentira",
+ "tema": "Animais: Verdade ou Mentira",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "afirmacao": "O golfinho respira ar pelos pulmões.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O golfinho respira ar pelos pulmões.",
+   "pergunta_fala": "Verdadeiro ou falso? O golfinho respira ar pelos pulmões.",
+   "explicacao": "Ele sobe à superfície para respirar.",
+   "imagem_prompt": "blue ocean surface at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O leão é o rei da selva, mas vive em savanas.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O leão é o rei da selva, mas vive em savanas.",
+   "pergunta_fala": "Verdadeiro ou falso? O leão é o rei da selva, mas vive em savanas.",
+   "explicacao": "Leões vivem em campos abertos.",
+   "imagem_prompt": "dry savanna grass with golden light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "As baleias são peixes.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? As baleias são peixes.",
+   "pergunta_fala": "Verdadeiro ou falso? As baleias são peixes.",
+   "explicacao": "São mamíferos e amamentam os filhotes.",
+   "imagem_prompt": "wide open sea with rolling waves, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Os pinguins vivem apenas no Polo Norte.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Os pinguins vivem apenas no Polo Norte.",
+   "pergunta_fala": "Verdadeiro ou falso? Os pinguins vivem apenas no Polo Norte.",
+   "explicacao": "Vivem sobretudo no hemisfério sul.",
+   "imagem_prompt": "icy white landscape under a soft sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O elefante é o maior animal terrestre.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O elefante é o maior animal terrestre.",
+   "pergunta_fala": "Verdadeiro ou falso? O elefante é o maior animal terrestre.",
+   "explicacao": "O elefante-africano chega a seis toneladas.",
+   "imagem_prompt": "dusty plain at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "As abelhas morrem após picar qualquer pessoa.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? As abelhas morrem após picar qualquer pessoa.",
+   "pergunta_fala": "Verdadeiro ou falso? As abelhas morrem após picar qualquer pessoa.",
+   "explicacao": "Só a abelha de mel perde o ferrão ao picar mamíferos."
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Curiosidade final: quem acerta isso já sabe mais do que muita gente em animais: verdade ou mentira.",
+ "conclusao_texto": "CURIOSIDADE FINAL",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Animais: Verdade ou Mentira",
+  "descricao": "Quiz de Animais: Verdade ou Mentira. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#animaisverdadeoumentira"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_709.png"
+ }
+}

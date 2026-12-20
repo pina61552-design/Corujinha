@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_665",
+ "tipo": "multipla",
+ "titulo": "Aposto que você erra: Quiz de Festas e Tradições",
+ "tema": "Festas e Tradições",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de festas e tradições. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de festas e tradições. Prove que estou errado!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Em qual mês acontece o Carnaval brasileiro?",
+   "opcoes": [
+    "Julho",
+    "Dezembro",
+    "Fevereiro"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Em qual mês acontece o Carnaval brasileiro? A, Julho. B, Dezembro. C, Fevereiro.",
+   "pergunta_fala": "Em qual mês acontece o Carnaval brasileiro?",
+   "imagem_prompt": "colorful confetti and streamers on a plain background, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual festa junina tem fogueira e dança de quadrilha?",
+   "opcoes": [
+    "São João",
+    "Natal",
+    "Páscoa"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual festa junina tem fogueira e dança de quadrilha? A, São João. B, Natal. C, Páscoa.",
+   "pergunta_fala": "Qual festa junina tem fogueira e dança de quadrilha?",
+   "imagem_prompt": "warm bonfire sparks in the night, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Em que país nasceu a tradição do Halloween?",
+   "opcoes": [
+    "Estados Unidos",
+    "Irlanda",
+    "México"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em que país nasceu a tradição do Halloween? A, Estados Unidos. B, Irlanda. C, México.",
+   "pergunta_fala": "Em que país nasceu a tradição do Halloween?",
+   "imagem_prompt": "glowing orange pumpkins on a wooden porch, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual festa celebra o Ano-Novo chinês com dragões?",
+   "opcoes": [
+    "Oktoberfest",
+    "Holi",
+    "Festival da Primavera"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual festa celebra o Ano-Novo chinês com dragões? A, Oktoberfest. B, Holi. C, Festival da Primavera.",
+   "pergunta_fala": "Qual festa celebra o Ano-Novo chinês com dragões?",
+   "imagem_prompt": "red paper lanterns hanging in rows, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual cidade brasileira tem a famosa festa do Círio?",
+   "opcoes": [
+    "Belém",
+    "Recife",
+    "Salvador"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual cidade brasileira tem a famosa festa do Círio? A, Belém. B, Recife. C, Salvador.",
+   "pergunta_fala": "Qual cidade brasileira tem a famosa festa do Círio?",
+   "imagem_prompt": "a tropical river city at dusk, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é a data do Natal?",
+   "opcoes": [
+    "24 de novembro",
+    "25 de dezembro",
+    "1 de janeiro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a data do Natal? A, 24 de novembro. B, 25 de dezembro. C, 1 de janeiro.",
+   "pergunta_fala": "Qual é a data do Natal?",
+   "imagem_prompt": "a decorated fir tree with warm lights, no people, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Festas e Tradições #Shorts",
+  "descricao": "Quiz de Festas e Tradições. Será que você acerta tudo? Novo quiz todos os dias no canal Teste Seu Conhecimento.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_665.png"
+ }
+}

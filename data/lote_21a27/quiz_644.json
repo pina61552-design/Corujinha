@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_644",
+ "tipo": "tematico",
+ "titulo": "5 segundos. sem erros.: Quiz de Copa do Mundo",
+ "tema": "Copa do Mundo",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Qual país venceu a primeira Copa do Mundo, em 1930?",
+   "opcoes": [
+    "Brasil",
+    "Uruguai",
+    "Argentina"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual país venceu a primeira Copa do Mundo, em 1930? A, Brasil. B, Uruguai. C, Argentina.",
+   "pergunta_fala": "Qual país venceu a primeira Copa do Mundo, em 1930?"
+  },
+  {
+   "pergunta": "Qual país sediou a Copa de 2022?",
+   "opcoes": [
+    "Rússia",
+    "Brasil",
+    "Catar"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual país sediou a Copa de 2022? A, Rússia. B, Brasil. C, Catar.",
+   "pergunta_fala": "Qual país sediou a Copa de 2022?"
+  },
+  {
+   "pergunta": "Quem é o maior artilheiro da história das Copas?",
+   "opcoes": [
+    "Klose",
+    "Pelé",
+    "Ronaldo"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem é o maior artilheiro da história das Copas? A, Klose. B, Pelé. C, Ronaldo.",
+   "pergunta_fala": "Quem é o maior artilheiro da história das Copas?"
+  },
+  {
+   "pergunta": "Qual país venceu a Copa de 2018?",
+   "opcoes": [
+    "Croácia",
+    "França",
+    "Alemanha"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual país venceu a Copa de 2018? A, Croácia. B, França. C, Alemanha.",
+   "pergunta_fala": "Qual país venceu a Copa de 2018?"
+  },
+  {
+   "pergunta": "Qual seleção foi campeã em 1970 com Pelé?",
+   "opcoes": [
+    "Itália",
+    "Alemanha",
+    "Brasil"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual seleção foi campeã em 1970 com Pelé? A, Itália. B, Alemanha. C, Brasil.",
+   "pergunta_fala": "Qual seleção foi campeã em 1970 com Pelé?"
+  },
+  {
+   "pergunta": "Qual país venceu a Copa de 2022?",
+   "opcoes": [
+    "Argentina",
+    "França",
+    "Brasil"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual país venceu a Copa de 2022? A, Argentina. B, França. C, Brasil.",
+   "pergunta_fala": "Qual país venceu a Copa de 2022?"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Resumindo: hoje de copa do mundo você viu respostas que costumam surpreender.",
+ "conclusao_texto": "RESUMINDO",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Copa do Mundo",
+  "descricao": "Quiz de Copa do Mundo. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#copadomundo"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_644.png"
+ }
+}

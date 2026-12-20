@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_721",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo?: Quiz de Quiz Geral de Domingo",
+ "tema": "Quiz Geral de Domingo",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>quiz geral de domingo</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de quiz geral de domingo. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior planeta do Sistema Solar?",
+   "opcoes": [
+    "Saturno",
+    "Netuno",
+    "Júpiter"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o maior planeta do Sistema Solar? A, Saturno. B, Netuno. C, Júpiter.",
+   "pergunta_fala": "Qual é o maior planeta do Sistema Solar?"
+  },
+  {
+   "pergunta": "Qual é o maior país do mundo em área?",
+   "opcoes": [
+    "Rússia",
+    "Canadá",
+    "China"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior país do mundo em área? A, Rússia. B, Canadá. C, China.",
+   "pergunta_fala": "Qual é o maior país do mundo em área?"
+  },
+  {
+   "pergunta": "Quantos continentes existem no modelo mais usado?",
+   "opcoes": [
+    "Cinco",
+    "Sete",
+    "Seis"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos continentes existem no modelo mais usado? A, Cinco. B, Sete. C, Seis.",
+   "pergunta_fala": "Quantos continentes existem no modelo mais usado?"
+  },
+  {
+   "pergunta": "Qual é o oceano mais profundo?",
+   "opcoes": [
+    "Índico",
+    "Atlântico",
+    "Pacífico"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o oceano mais profundo? A, Índico. B, Atlântico. C, Pacífico.",
+   "pergunta_fala": "Qual é o oceano mais profundo?"
+  },
+  {
+   "pergunta": "Qual é o animal mais veloz do mar?",
+   "opcoes": [
+    "Peixe-vela",
+    "Golfinho",
+    "Atum"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o animal mais veloz do mar? A, Peixe-vela. B, Golfinho. C, Atum.",
+   "pergunta_fala": "Qual é o animal mais veloz do mar?"
+  },
+  {
+   "pergunta": "Quem pintou A Última Ceia?",
+   "opcoes": [
+    "Rafael",
+    "Leonardo da Vinci",
+    "Michelangelo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem pintou A Última Ceia? A, Rafael. B, Leonardo da Vinci. C, Michelangelo.",
+   "pergunta_fala": "Quem pintou A Última Ceia?"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "Volte amanhã: o Corujinha já preparou outro desafio.",
+ "conclusao_texto": "AMANHÃ, OUTRO DESAFIO",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Quiz Geral de Domingo",
+  "descricao": "Quiz de Quiz Geral de Domingo. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#quizgeraldedomingo"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_721.png"
+ }
+}

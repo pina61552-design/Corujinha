@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_720",
+ "tipo": "tematico",
+ "titulo": "Será que erra?: Quiz de Napoleão e a França",
+ "tema": "Napoleão e a França",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>napoleão e a frança</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em napoleão e a frança. Vamos ver se você é mesmo?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Qual cidade é a capital da França?",
+   "opcoes": [
+    "Lyon",
+    "Paris",
+    "Marselha"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual cidade é a capital da França? A, Lyon. B, Paris. C, Marselha.",
+   "pergunta_fala": "Qual cidade é a capital da França?"
+  },
+  {
+   "pergunta": "Qual monumento de ferro é símbolo de Paris?",
+   "opcoes": [
+    "Arco",
+    "Notre-Dame",
+    "Torre Eiffel"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual monumento de ferro é símbolo de Paris? A, Arco. B, Notre-Dame. C, Torre Eiffel.",
+   "pergunta_fala": "Qual monumento de ferro é símbolo de Paris?"
+  },
+  {
+   "pergunta": "Qual rio passa por Paris?",
+   "opcoes": [
+    "Sena",
+    "Loire",
+    "Reno"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual rio passa por Paris? A, Sena. B, Loire. C, Reno.",
+   "pergunta_fala": "Qual rio passa por Paris?"
+  },
+  {
+   "pergunta": "Quem se coroou imperador dos franceses em 1804?",
+   "opcoes": [
+    "Luís Catorze",
+    "Napoleão",
+    "Robespierre"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem se coroou imperador dos franceses em 1804? A, Luís Catorze. B, Napoleão. C, Robespierre.",
+   "pergunta_fala": "Quem se coroou imperador dos franceses em 1804?"
+  },
+  {
+   "pergunta": "Qual batalha de 1815 encerrou o reinado de Napoleão?",
+   "opcoes": [
+    "Trafalgar",
+    "Austerlitz",
+    "Waterloo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual batalha de 1815 encerrou o reinado de Napoleão? A, Trafalgar. B, Austerlitz. C, Waterloo.",
+   "pergunta_fala": "Qual batalha de 1815 encerrou o reinado de Napoleão?"
+  },
+  {
+   "pergunta": "Qual museu de Paris abriga a Mona Lisa?",
+   "opcoes": [
+    "Louvre",
+    "Orsay",
+    "Pompidou"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual museu de Paris abriga a Mona Lisa? A, Louvre. B, Orsay. C, Pompidou.",
+   "pergunta_fala": "Qual museu de Paris abriga a Mona Lisa?"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "E se a próxima pergunta fosse ainda mais difícil?",
+ "conclusao_texto": "E SE FOSSE MAIS DIFÍCIL?",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Napoleão e a França",
+  "descricao": "Quiz de Napoleão e a França. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#napoleãoeafrança"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_720.png"
+ }
+}

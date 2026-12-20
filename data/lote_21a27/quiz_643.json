@@ -1,0 +1,128 @@
+{
+ "video_id": "quiz_643",
+ "tipo": "multipla",
+ "titulo": "Pegadinha na 1ª: Quiz de Idiomas do Mundo",
+ "tema": "Idiomas do Mundo",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>idiomas do mundo</b> engana muita gente. Será que você cai nela?",
+ "gancho_fala": "A primeira pergunta de idiomas do mundo engana muita gente. Será que você cai nela?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o idioma mais falado no Brasil?",
+   "opcoes": [
+    "Português",
+    "Espanhol",
+    "Inglês"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o idioma mais falado no Brasil? A, Português. B, Espanhol. C, Inglês.",
+   "pergunta_fala": "Qual é o idioma mais falado no Brasil?",
+   "imagem_prompt": "busy street scene with shop signs blurred, no readable text, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual idioma se fala na Argentina?",
+   "opcoes": [
+    "Português",
+    "Espanhol",
+    "Italiano"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual idioma se fala na Argentina? A, Português. B, Espanhol. C, Italiano.",
+   "pergunta_fala": "Qual idioma se fala na Argentina?",
+   "imagem_prompt": "tango dance floor in warm light, no people, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual idioma é mais falado no mundo, em número de falantes nativos?",
+   "opcoes": [
+    "Inglês",
+    "Espanhol",
+    "Mandarim"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual idioma é mais falado no mundo, em número de falantes nativos? A, Inglês. B, Espanhol. C, Mandarim.",
+   "pergunta_fala": "Qual idioma é mais falado no mundo, em número de falantes nativos?",
+   "imagem_prompt": "a calm teahouse interior with warm light, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual idioma tem a palavra ciao como saudação?",
+   "opcoes": [
+    "Italiano",
+    "Francês",
+    "Alemão"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual idioma tem a palavra ciao como saudação? A, Italiano. B, Francês. C, Alemão.",
+   "pergunta_fala": "Qual idioma tem a palavra ciao como saudação?",
+   "imagem_prompt": "old european street with cafe tables at dusk, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Em que país se fala alemão como idioma principal?",
+   "opcoes": [
+    "Holanda",
+    "Alemanha",
+    "Polônia"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Em que país se fala alemão como idioma principal? A, Holanda. B, Alemanha. C, Polônia.",
+   "pergunta_fala": "Em que país se fala alemão como idioma principal?",
+   "imagem_prompt": "green hills and half-timbered houses, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual idioma se fala no Japão?",
+   "opcoes": [
+    "Coreano",
+    "Chinês",
+    "Japonês"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual idioma se fala no Japão? A, Coreano. B, Chinês. C, Japonês.",
+   "pergunta_fala": "Qual idioma se fala no Japão?",
+   "imagem_prompt": "a quiet street with paper lanterns at night, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "O próximo quiz vai ser ainda mais difícil. Prepare-se!",
+ "conclusao_texto": "O PRÓXIMO É MAIS DIFÍCIL",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Idiomas do Mundo",
+  "descricao": "Quiz de Idiomas do Mundo. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#idiomasdomundo"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_643.png"
+ }
+}

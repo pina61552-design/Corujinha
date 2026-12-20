@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_719",
+ "tipo": "multipla",
+ "titulo": "5 segundos. sem erros.: Quiz de Física Simples",
+ "tema": "Física Simples",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Qual unidade mede a força?",
+   "opcoes": [
+    "Newton",
+    "Joule",
+    "Watt"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual unidade mede a força? A, Newton. B, Joule. C, Watt.",
+   "pergunta_fala": "Qual unidade mede a força?"
+  },
+  {
+   "pergunta": "Quem formulou a lei da gravitação universal?",
+   "opcoes": [
+    "Galileu",
+    "Newton",
+    "Einstein"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem formulou a lei da gravitação universal? A, Galileu. B, Newton. C, Einstein.",
+   "pergunta_fala": "Quem formulou a lei da gravitação universal?"
+  },
+  {
+   "pergunta": "O que viaja mais rápido?",
+   "opcoes": [
+    "Som",
+    "Vento",
+    "Luz"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "O que viaja mais rápido? A, Som. B, Vento. C, Luz.",
+   "pergunta_fala": "O que viaja mais rápido?"
+  },
+  {
+   "pergunta": "Qual objeto ímã atrai com mais facilidade?",
+   "opcoes": [
+    "Ferro",
+    "Madeira",
+    "Plástico"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual objeto ímã atrai com mais facilidade? A, Ferro. B, Madeira. C, Plástico.",
+   "pergunta_fala": "Qual objeto ímã atrai com mais facilidade?"
+  },
+  {
+   "pergunta": "Qual é a unidade da energia elétrica nas contas de luz?",
+   "opcoes": [
+    "Newton",
+    "Quilowatt-hora",
+    "Pascal"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a unidade da energia elétrica nas contas de luz? A, Newton. B, Quilowatt-hora. C, Pascal.",
+   "pergunta_fala": "Qual é a unidade da energia elétrica nas contas de luz?"
+  },
+  {
+   "pergunta": "O que acontece com a água a zero grau Celsius?",
+   "opcoes": [
+    "Ferve",
+    "Evapora",
+    "Congela"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "O que acontece com a água a zero grau Celsius? A, Ferve. B, Evapora. C, Congela.",
+   "pergunta_fala": "O que acontece com a água a zero grau Celsius?"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em física simples, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Física Simples",
+  "descricao": "Quiz de Física Simples. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#físicasimples"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_719.png"
+ }
+}

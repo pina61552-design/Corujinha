@@ -1,0 +1,140 @@
+{
+ "video_id": "quiz_718",
+ "tipo": "quem-sou-eu",
+ "titulo": "Pegadinha na 1ª: Quiz de Ferramentas",
+ "tema": "Ferramentas",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "A primeira pergunta de <b>ferramentas</b> engana muita gente. Será que você cai nela?",
+ "gancho_fala": "A primeira pergunta de ferramentas engana muita gente. Será que você cai nela?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sirvo para pregar pregos e tenho cabeça pesada."
+   ],
+   "resposta": "Martelo",
+   "opcoes": [
+    "Serrote",
+    "Alicate",
+    "Martelo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sirvo para pregar pregos e tenho cabeça pesada. A, Serrote. B, Alicate. C, Martelo.",
+   "pergunta_fala": "Quem sou eu? Sirvo para pregar pregos e tenho cabeça pesada."
+  },
+  {
+   "pistas": [
+    "Sirvo para apertar parafusos."
+   ],
+   "resposta": "Chave de fenda",
+   "opcoes": [
+    "Chave de fenda",
+    "Serra",
+    "Pá"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sirvo para apertar parafusos. A, Chave de fenda. B, Serra. C, Pá.",
+   "pergunta_fala": "Quem sou eu? Sirvo para apertar parafusos."
+  },
+  {
+   "pistas": [
+    "Sirvo para cortar madeira e tenho dentes."
+   ],
+   "resposta": "Serra",
+   "opcoes": [
+    "Martelo",
+    "Serra",
+    "Trena"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sirvo para cortar madeira e tenho dentes. A, Martelo. B, Serra. C, Trena.",
+   "pergunta_fala": "Quem sou eu? Sirvo para cortar madeira e tenho dentes."
+  },
+  {
+   "pistas": [
+    "Sirvo para medir distâncias e enrolo em uma caixinha."
+   ],
+   "resposta": "Trena",
+   "opcoes": [
+    "Lixa",
+    "Broca",
+    "Trena"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sirvo para medir distâncias e enrolo em uma caixinha. A, Lixa. B, Broca. C, Trena.",
+   "pergunta_fala": "Quem sou eu? Sirvo para medir distâncias e enrolo em uma caixinha."
+  },
+  {
+   "pistas": [
+    "Sirvo para cavar a terra no jardim."
+   ],
+   "resposta": "Enxada",
+   "opcoes": [
+    "Enxada",
+    "Chave inglesa",
+    "Esquadro"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sirvo para cavar a terra no jardim. A, Enxada. B, Chave inglesa. C, Esquadro.",
+   "pergunta_fala": "Quem sou eu? Sirvo para cavar a terra no jardim."
+  },
+  {
+   "pistas": [
+    "Sirvo para furar paredes e giro rápido."
+   ],
+   "resposta": "Furadeira",
+   "opcoes": [
+    "Plaina",
+    "Furadeira",
+    "Torno"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sirvo para furar paredes e giro rápido. A, Plaina. B, Furadeira. C, Torno.",
+   "pergunta_fala": "Quem sou eu? Sirvo para furar paredes e giro rápido."
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "Pegadinha na 1ª: Quiz de Ferramentas",
+  "descricao": "Quiz de Ferramentas. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#ferramentas"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "PEGADINHA NA 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_718.png"
+ }
+}

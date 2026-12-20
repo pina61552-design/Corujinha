@@ -59,9 +59,9 @@ def montar(vid, ch, pl, k):
     v['capa'] = {'texto': gc, 'cor': '#facc15', 'imagem': 'assets/capas/%s.png' % vid}
     return v
 lista = []
-for i in range(4): lista.append((601 + i, 'P%d' % (i + 1), 'perfil', 40 + i))
-for i in range(4): lista.append((631 + i, 'S%d' % (i + 1), 'pagina', 60 + i)); lista.append((651 + i, 'S%d' % (i + 1), 'youtube', 72 + i))
-for i in range(6): lista.append((701 + i, 'T%d' % (i + 1), 'tiktok', 90 + i))
+for i in range(14): lista.append((601 + i, 'P%d' % (i + 1), 'perfil', 40 + i))
+for i in range(15): lista.append((631 + i, 'S%d' % (i + 1), 'pagina', 60 + i)); lista.append((651 + i, 'S%d' % (i + 1), 'youtube', 72 + i))
+for i in range(21): lista.append((701 + i, 'T%d' % (i + 1), 'tiktok', 90 + i))
 ind = {}
 for n, ch, pl, k in lista:
     vid = 'quiz_%03d' % n; v = montar(vid, ch, pl, k)

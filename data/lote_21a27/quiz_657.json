@@ -1,0 +1,104 @@
+{
+ "video_id": "quiz_657",
+ "tipo": "verdadeiro-falso",
+ "titulo": "5 segundos. sem erros.: Quiz de Espaço: Verdade ou Mentira",
+ "tema": "Espaço: Verdade ou Mentira",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "afirmacao": "O Sol é uma estrela.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O Sol é uma estrela.",
+   "pergunta_fala": "Verdadeiro ou falso? O Sol é uma estrela.",
+   "explicacao": "É a estrela mais próxima da Terra.",
+   "imagem_prompt": "bright sun in a clear sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "A Lua tem luz própria.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A Lua tem luz própria.",
+   "pergunta_fala": "Verdadeiro ou falso? A Lua tem luz própria.",
+   "explicacao": "Ela só reflete a luz do Sol.",
+   "imagem_prompt": "moon in a dark blue night sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Júpiter é o maior planeta do Sistema Solar.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Júpiter é o maior planeta do Sistema Solar.",
+   "pergunta_fala": "Verdadeiro ou falso? Júpiter é o maior planeta do Sistema Solar.",
+   "explicacao": "Cabem mais de mil Terras dentro dele.",
+   "imagem_prompt": "deep space with swirling nebula colors, space art, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "No espaço, o som se propaga normalmente.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? No espaço, o som se propaga normalmente.",
+   "pergunta_fala": "Verdadeiro ou falso? No espaço, o som se propaga normalmente.",
+   "explicacao": "Sem ar, o som não se propaga.",
+   "imagem_prompt": "an empty dark star field, space art, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "A Terra é perfeitamente redonda.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A Terra é perfeitamente redonda.",
+   "pergunta_fala": "Verdadeiro ou falso? A Terra é perfeitamente redonda.",
+   "explicacao": "É levemente achatada nos polos.",
+   "imagem_prompt": "planet Earth seen from orbit, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Vênus é o planeta mais quente.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Vênus é o planeta mais quente.",
+   "pergunta_fala": "Verdadeiro ou falso? Vênus é o planeta mais quente.",
+   "explicacao": "Seu efeito estufa é fortíssimo.",
+   "imagem_prompt": "hazy golden sky over a barren rocky plain, space art, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Espaço: Verdade ou Mentira #Shorts",
+  "descricao": "Quiz de Espaço: Verdade ou Mentira. Será que você acerta tudo? Novo quiz todos os dias no canal Teste Seu Conhecimento.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_657.png"
+ }
+}

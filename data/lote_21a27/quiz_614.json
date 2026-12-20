@@ -1,0 +1,109 @@
+{
+ "video_id": "quiz_614",
+ "tipo": "niveis",
+ "titulo": "5 segundos. sem erros.: Quiz de Brasil Colonial",
+ "tema": "Brasil Colonial",
+ "modelo": 3,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Qual produto foi a primeira grande riqueza do Brasil colonial?",
+   "opcoes": [
+    "Café",
+    "Borracha",
+    "Pau-brasil"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível um. Qual produto foi a primeira grande riqueza do Brasil colonial? A, Café. B, Borracha. C, Pau-brasil.",
+   "pergunta_fala": "Nível um. Qual produto foi a primeira grande riqueza do Brasil colonial?",
+   "nivel": 1,
+   "nome_nivel": "Fácil",
+   "imagem_prompt": "old coastal port at sunrise, wooden docks, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Quem foi o líder do Quilombo dos Palmares?",
+   "opcoes": [
+    "Zumbi",
+    "Tiradentes",
+    "Dom Pedro"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível dois. Quem foi o líder do Quilombo dos Palmares? A, Zumbi. B, Tiradentes. C, Dom Pedro.",
+   "pergunta_fala": "Nível dois. Quem foi o líder do Quilombo dos Palmares?",
+   "nivel": 2,
+   "nome_nivel": "Médio",
+   "imagem_prompt": "green hills hidden by morning mist, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual cidade foi a primeira capital do Brasil?",
+   "opcoes": [
+    "Rio de Janeiro",
+    "Salvador",
+    "Olinda"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível três. Qual cidade foi a primeira capital do Brasil? A, Rio de Janeiro. B, Salvador. C, Olinda.",
+   "pergunta_fala": "Nível três. Qual cidade foi a primeira capital do Brasil?",
+   "nivel": 3,
+   "nome_nivel": "Difícil",
+   "imagem_prompt": "colonial hilltop town with colorful houses, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual movimento de 1789 queria a independência de Minas Gerais?",
+   "opcoes": [
+    "Balaiada",
+    "Farroupilha",
+    "Inconfidência Mineira"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível quatro. Qual movimento de 1789 queria a independência de Minas Gerais? A, Balaiada. B, Farroupilha. C, Inconfidência Mineira.",
+   "pergunta_fala": "Nível quatro. Qual movimento de 1789 queria a independência de Minas Gerais?",
+   "nivel": 4,
+   "nome_nivel": "Impossível",
+   "imagem_prompt": "old stone street in a mountain town at dusk, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "E se a próxima pergunta fosse ainda mais difícil?",
+ "conclusao_texto": "E SE FOSSE MAIS DIFÍCIL?",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Brasil Colonial",
+  "descricao": "Quiz de Brasil Colonial. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#brasilcolonial"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_614.png"
+ }
+}

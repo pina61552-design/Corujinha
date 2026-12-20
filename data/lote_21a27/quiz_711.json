@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_711",
+ "tipo": "multipla",
+ "titulo": "Você acerta tudo?: Quiz de Química do Dia a Dia",
+ "tema": "Química do Dia a Dia",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>química do dia a dia</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de química do dia a dia. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o símbolo químico da água?",
+   "opcoes": [
+    "CO dois",
+    "H dois O",
+    "O dois"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é o símbolo químico da água? A, CO dois. B, H dois O. C, O dois.",
+   "pergunta_fala": "Qual é o símbolo químico da água?"
+  },
+  {
+   "pergunta": "Qual gás respiramos para viver?",
+   "opcoes": [
+    "Hélio",
+    "Argônio",
+    "Oxigênio"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual gás respiramos para viver? A, Hélio. B, Argônio. C, Oxigênio.",
+   "pergunta_fala": "Qual gás respiramos para viver?"
+  },
+  {
+   "pergunta": "Qual elemento tem símbolo Au?",
+   "opcoes": [
+    "Ouro",
+    "Prata",
+    "Alumínio"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual elemento tem símbolo Au? A, Ouro. B, Prata. C, Alumínio.",
+   "pergunta_fala": "Qual elemento tem símbolo Au?"
+  },
+  {
+   "pergunta": "Qual elemento é o sal de cozinha com o cloro?",
+   "opcoes": [
+    "Potássio",
+    "Sódio",
+    "Cálcio"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual elemento é o sal de cozinha com o cloro? A, Potássio. B, Sódio. C, Cálcio.",
+   "pergunta_fala": "Qual elemento é o sal de cozinha com o cloro?"
+  },
+  {
+   "pergunta": "O que o fermento faz no pão?",
+   "opcoes": [
+    "Dá cor",
+    "Dá sabor",
+    "Faz crescer"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "O que o fermento faz no pão? A, Dá cor. B, Dá sabor. C, Faz crescer.",
+   "pergunta_fala": "O que o fermento faz no pão?"
+  },
+  {
+   "pergunta": "Qual substância apaga o fogo e vem em extintores?",
+   "opcoes": [
+    "Gás carbônico",
+    "Álcool",
+    "Gasolina"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual substância apaga o fogo e vem em extintores? A, Gás carbônico. B, Álcool. C, Gasolina.",
+   "pergunta_fala": "Qual substância apaga o fogo e vem em extintores?"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "O próximo quiz vai ser ainda mais difícil. Prepare-se!",
+ "conclusao_texto": "O PRÓXIMO É MAIS DIFÍCIL",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Química do Dia a Dia",
+  "descricao": "Quiz de Química do Dia a Dia. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#químicadodiaadia"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_711.png"
+ }
+}

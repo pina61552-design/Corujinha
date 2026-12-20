@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_707",
+ "tipo": "multipla",
+ "titulo": "Aposto que você erra: Quiz de Capitais do Mundo",
+ "tema": "Capitais do Mundo",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de capitais do mundo. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de capitais do mundo. Prove que estou errado!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a capital da Austrália?",
+   "opcoes": [
+    "Camberra",
+    "Sydney",
+    "Melbourne"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a capital da Austrália? A, Camberra. B, Sydney. C, Melbourne.",
+   "pergunta_fala": "Qual é a capital da Austrália?"
+  },
+  {
+   "pergunta": "Qual é a capital do Canadá?",
+   "opcoes": [
+    "Toronto",
+    "Ottawa",
+    "Vancouver"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Canadá? A, Toronto. B, Ottawa. C, Vancouver.",
+   "pergunta_fala": "Qual é a capital do Canadá?"
+  },
+  {
+   "pergunta": "Qual é a capital da Turquia?",
+   "opcoes": [
+    "Istambul",
+    "Izmir",
+    "Ancara"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a capital da Turquia? A, Istambul. B, Izmir. C, Ancara.",
+   "pergunta_fala": "Qual é a capital da Turquia?"
+  },
+  {
+   "pergunta": "Qual é a capital do Marrocos?",
+   "opcoes": [
+    "Rabat",
+    "Casablanca",
+    "Marrakech"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Marrocos? A, Rabat. B, Casablanca. C, Marrakech.",
+   "pergunta_fala": "Qual é a capital do Marrocos?"
+  },
+  {
+   "pergunta": "Qual é a capital da Suíça?",
+   "opcoes": [
+    "Zurique",
+    "Berna",
+    "Genebra"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a capital da Suíça? A, Zurique. B, Berna. C, Genebra.",
+   "pergunta_fala": "Qual é a capital da Suíça?"
+  },
+  {
+   "pergunta": "Qual é a capital do Egito?",
+   "opcoes": [
+    "Alexandria",
+    "Luxor",
+    "Cairo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é a capital do Egito? A, Alexandria. B, Luxor. C, Cairo.",
+   "pergunta_fala": "Qual é a capital do Egito?"
+  }
+ ],
+ "final_tipo": "6_teaser",
+ "conclusao_fala": "Volte amanhã: o Corujinha já preparou outro desafio.",
+ "conclusao_texto": "AMANHÃ, OUTRO DESAFIO",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Capitais do Mundo",
+  "descricao": "Quiz de Capitais do Mundo. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#capitaisdomundo"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_707.png"
+ }
+}

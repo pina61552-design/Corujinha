@@ -1,0 +1,140 @@
+{
+ "video_id": "quiz_658",
+ "tipo": "quem-sou-eu",
+ "titulo": "Será que erra?: Quiz de Animais Marinhos",
+ "tema": "Animais Marinhos",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>animais marinhos</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em animais marinhos. Vamos ver se você é mesmo?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pistas": [
+    "Tenho oito braços e solto tinta para fugir."
+   ],
+   "resposta": "Polvo",
+   "opcoes": [
+    "Lula",
+    "Polvo",
+    "Siri"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Tenho oito braços e solto tinta para fugir. A, Lula. B, Polvo. C, Siri.",
+   "pergunta_fala": "Quem sou eu? Tenho oito braços e solto tinta para fugir."
+  },
+  {
+   "pistas": [
+    "Sou o maior animal do planeta e vivo no oceano."
+   ],
+   "resposta": "Baleia-azul",
+   "opcoes": [
+    "Tubarão-baleia",
+    "Orca",
+    "Baleia-azul"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou o maior animal do planeta e vivo no oceano. A, Tubarão-baleia. B, Orca. C, Baleia-azul.",
+   "pergunta_fala": "Quem sou eu? Sou o maior animal do planeta e vivo no oceano."
+  },
+  {
+   "pistas": [
+    "Sou laranja com listras brancas e vivo numa anêmona."
+   ],
+   "resposta": "Peixe-palhaço",
+   "opcoes": [
+    "Peixe-palhaço",
+    "Peixe-anjo",
+    "Baiacu"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sou laranja com listras brancas e vivo numa anêmona. A, Peixe-palhaço. B, Peixe-anjo. C, Baiacu.",
+   "pergunta_fala": "Quem sou eu? Sou laranja com listras brancas e vivo numa anêmona."
+  },
+  {
+   "pistas": [
+    "Tenho cauda enrolada e o macho carrega os filhotes."
+   ],
+   "resposta": "Cavalo-marinho",
+   "opcoes": [
+    "Peixe-agulha",
+    "Cavalo-marinho",
+    "Enguia"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Tenho cauda enrolada e o macho carrega os filhotes. A, Peixe-agulha. B, Cavalo-marinho. C, Enguia.",
+   "pergunta_fala": "Quem sou eu? Tenho cauda enrolada e o macho carrega os filhotes."
+  },
+  {
+   "pistas": [
+    "Tenho um chifre longo no focinho e vivo no Ártico."
+   ],
+   "resposta": "Narval",
+   "opcoes": [
+    "Beluga",
+    "Foca",
+    "Narval"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Tenho um chifre longo no focinho e vivo no Ártico. A, Beluga. B, Foca. C, Narval.",
+   "pergunta_fala": "Quem sou eu? Tenho um chifre longo no focinho e vivo no Ártico."
+  },
+  {
+   "pistas": [
+    "Tenho cinco braços e pareço uma estrela."
+   ],
+   "resposta": "Estrela-do-mar",
+   "opcoes": [
+    "Estrela-do-mar",
+    "Ouriço",
+    "Água-viva"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Tenho cinco braços e pareço uma estrela. A, Estrela-do-mar. B, Ouriço. C, Água-viva.",
+   "pergunta_fala": "Quem sou eu? Tenho cinco braços e pareço uma estrela."
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Animais Marinhos #Shorts",
+  "descricao": "Quiz de Animais Marinhos. Será que você acerta tudo? Novo quiz todos os dias no canal Teste Seu Conhecimento.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_658.png"
+ }
+}

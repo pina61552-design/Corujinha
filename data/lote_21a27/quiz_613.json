@@ -1,0 +1,113 @@
+{
+ "video_id": "quiz_613",
+ "tipo": "quem-sou-eu",
+ "titulo": "Passa da 1ª?: Quiz de Objetos do Dia a Dia",
+ "tema": "Objetos do Dia a Dia",
+ "modelo": 13,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Quem passa da primeira pergunta de <b>objetos do dia a dia</b> sem errar? Vamos ver!",
+ "gancho_fala": "Quem passa da primeira pergunta de objetos do dia a dia sem errar? Vamos ver!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pistas": [
+    "Sirvo para ver as horas e uso ponteiros."
+   ],
+   "resposta": "Relógio",
+   "opcoes": [
+    "Bússola",
+    "Relógio",
+    "Calendário"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sirvo para ver as horas e uso ponteiros. A, Bússola. B, Relógio. C, Calendário.",
+   "pergunta_fala": "Quem sou eu? Sirvo para ver as horas e uso ponteiros.",
+   "imagem_prompt": "a wall with warm morning light, empty, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sirvo para abrir portas e tenho dentes de metal."
+   ],
+   "resposta": "Chave",
+   "opcoes": [
+    "Moeda",
+    "Botão",
+    "Chave"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sirvo para abrir portas e tenho dentes de metal. A, Moeda. B, Botão. C, Chave.",
+   "pergunta_fala": "Quem sou eu? Sirvo para abrir portas e tenho dentes de metal.",
+   "imagem_prompt": "a wooden door with a brass lock, close-up, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sirvo para guardar frio e conservar alimentos."
+   ],
+   "resposta": "Geladeira",
+   "opcoes": [
+    "Geladeira",
+    "Fogão",
+    "Micro-ondas"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sirvo para guardar frio e conservar alimentos. A, Geladeira. B, Fogão. C, Micro-ondas.",
+   "pergunta_fala": "Quem sou eu? Sirvo para guardar frio e conservar alimentos.",
+   "imagem_prompt": "a bright tidy kitchen interior, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pistas": [
+    "Sirvo para cobrir a cabeça da chuva e fecho quando seco."
+   ],
+   "resposta": "Guarda-chuva",
+   "opcoes": [
+    "Boné",
+    "Guarda-chuva",
+    "Capa"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem sou eu? Sirvo para cobrir a cabeça da chuva e fecho quando seco. A, Boné. B, Guarda-chuva. C, Capa.",
+   "pergunta_fala": "Quem sou eu? Sirvo para cobrir a cabeça da chuva e fecho quando seco.",
+   "imagem_prompt": "rain drops on a window, soft light, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Para guardar: em objetos do dia a dia, nem sempre a primeira ideia é a certa.",
+ "conclusao_texto": "PARA GUARDAR",
+ "publicacao": {
+  "titulo_youtube": "Passa da 1ª?: Quiz de Objetos do Dia a Dia",
+  "descricao": "Quiz de Objetos do Dia a Dia. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#objetosdodiaadia"
+  ]
+ },
+ "capa": {
+  "texto": "PASSA DA 1ª?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_613.png"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "video_id": "quiz_605",
+ "tipo": "multipla",
+ "titulo": "Será que erra?: Quiz de Rios e Lagos",
+ "tema": "Rios e Lagos",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>rios e lagos</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em rios e lagos. Vamos ver se você é mesmo?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o maior rio do Brasil em volume de água?",
+   "opcoes": [
+    "São Francisco",
+    "Paraná",
+    "Amazonas"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o maior rio do Brasil em volume de água? A, São Francisco. B, Paraná. C, Amazonas.",
+   "pergunta_fala": "Qual é o maior rio do Brasil em volume de água?",
+   "imagem_prompt": "wide brown river through green rainforest seen from above, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é o maior lago da América do Sul?",
+   "opcoes": [
+    "Titicaca",
+    "Maracaibo",
+    "Poopó"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o maior lago da América do Sul? A, Titicaca. B, Maracaibo. C, Poopó.",
+   "pergunta_fala": "Qual é o maior lago da América do Sul?",
+   "imagem_prompt": "calm mountain lake at high altitude under blue sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual rio passa por Londres?",
+   "opcoes": [
+    "Sena",
+    "Tâmisa",
+    "Tejo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual rio passa por Londres? A, Sena. B, Tâmisa. C, Tejo.",
+   "pergunta_fala": "Qual rio passa por Londres?",
+   "imagem_prompt": "calm river reflecting evening city lights, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é o maior lago de água doce do mundo em área?",
+   "opcoes": [
+    "Vitória",
+    "Baikal",
+    "Superior"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o maior lago de água doce do mundo em área? A, Vitória. B, Baikal. C, Superior.",
+   "pergunta_fala": "Qual é o maior lago de água doce do mundo em área?",
+   "imagem_prompt": "huge freshwater lake with a pebble shore at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "O próximo quiz vai ser ainda mais difícil. Prepare-se!",
+ "conclusao_texto": "O PRÓXIMO É MAIS DIFÍCIL",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Rios e Lagos",
+  "descricao": "Quiz de Rios e Lagos. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#rioselagos"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_605.png"
+ }
+}

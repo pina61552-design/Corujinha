@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_715",
+ "tipo": "multipla",
+ "titulo": "Será que erra?: Quiz de Regiões do Brasil",
+ "tema": "Regiões do Brasil",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>regiões do brasil</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em regiões do brasil. Vamos ver se você é mesmo?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "pergunta": "Quantas regiões tem o Brasil?",
+   "opcoes": [
+    "Quatro",
+    "Seis",
+    "Cinco"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quantas regiões tem o Brasil? A, Quatro. B, Seis. C, Cinco.",
+   "pergunta_fala": "Quantas regiões tem o Brasil?"
+  },
+  {
+   "pergunta": "Qual região tem a maior floresta do país?",
+   "opcoes": [
+    "Norte",
+    "Sul",
+    "Nordeste"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual região tem a maior floresta do país? A, Norte. B, Sul. C, Nordeste.",
+   "pergunta_fala": "Qual região tem a maior floresta do país?"
+  },
+  {
+   "pergunta": "Qual região tem o estado do Ceará?",
+   "opcoes": [
+    "Norte",
+    "Nordeste",
+    "Sudeste"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual região tem o estado do Ceará? A, Norte. B, Nordeste. C, Sudeste.",
+   "pergunta_fala": "Qual região tem o estado do Ceará?"
+  },
+  {
+   "pergunta": "Qual região tem o estado do Rio Grande do Sul?",
+   "opcoes": [
+    "Sudeste",
+    "Nordeste",
+    "Sul"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual região tem o estado do Rio Grande do Sul? A, Sudeste. B, Nordeste. C, Sul.",
+   "pergunta_fala": "Qual região tem o estado do Rio Grande do Sul?"
+  },
+  {
+   "pergunta": "Qual região tem Goiás e Mato Grosso?",
+   "opcoes": [
+    "Centro-Oeste",
+    "Norte",
+    "Sul"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual região tem Goiás e Mato Grosso? A, Centro-Oeste. B, Norte. C, Sul.",
+   "pergunta_fala": "Qual região tem Goiás e Mato Grosso?"
+  },
+  {
+   "pergunta": "Qual região é a mais populosa do Brasil?",
+   "opcoes": [
+    "Sul",
+    "Sudeste",
+    "Nordeste"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual região é a mais populosa do Brasil? A, Sul. B, Sudeste. C, Nordeste.",
+   "pergunta_fala": "Qual região é a mais populosa do Brasil?"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Regiões do Brasil",
+  "descricao": "Quiz de Regiões do Brasil. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#regiõesdobrasil"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_715.png"
+ }
+}

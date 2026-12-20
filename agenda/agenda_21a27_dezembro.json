@@ -7,24 +7,10 @@
   "estado": "criado"
  },
  {
-  "quando_utc": "2026-12-21T20:30:00Z",
-  "plataforma": "perfil",
-  "tipo": "1 min, 4 perguntas",
-  "json": "data/lote_21a27/quiz_602.json",
-  "estado": "criado"
- },
- {
   "quando_utc": "2026-12-21T15:00:00Z",
   "plataforma": "youtube",
   "tipo": "1 min, 6 perguntas",
   "json": "data/lote_21a27/quiz_651.json",
-  "estado": "criado"
- },
- {
-  "quando_utc": "2026-12-21T21:30:00Z",
-  "plataforma": "youtube",
-  "tipo": "1 min, 6 perguntas",
-  "json": "data/lote_21a27/quiz_652.json",
   "estado": "criado"
  },
  {
@@ -36,9 +22,23 @@
  },
  {
   "quando_utc": "2026-12-21T20:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_602.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T20:30:00Z",
   "plataforma": "pagina",
   "tipo": "1 min, 6 perguntas",
   "json": "data/lote_21a27/quiz_632.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-21T21:30:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_652.json",
   "estado": "criado"
  },
  {
@@ -49,24 +49,10 @@
   "estado": "criado"
  },
  {
-  "quando_utc": "2026-12-22T20:30:00Z",
-  "plataforma": "perfil",
-  "tipo": "1 min, 4 perguntas",
-  "json": "data/lote_21a27/quiz_604.json",
-  "estado": "criado"
- },
- {
   "quando_utc": "2026-12-22T15:00:00Z",
   "plataforma": "youtube",
   "tipo": "1 min, 6 perguntas",
   "json": "data/lote_21a27/quiz_653.json",
-  "estado": "criado"
- },
- {
-  "quando_utc": "2026-12-22T21:30:00Z",
-  "plataforma": "youtube",
-  "tipo": "1 min, 6 perguntas",
-  "json": "data/lote_21a27/quiz_654.json",
   "estado": "criado"
  },
  {
@@ -78,9 +64,247 @@
  },
  {
   "quando_utc": "2026-12-22T20:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_604.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T20:30:00Z",
   "plataforma": "pagina",
   "tipo": "1 min, 6 perguntas",
   "json": "data/lote_21a27/quiz_634.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-22T21:30:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_654.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-23T14:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_605.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-23T15:00:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_655.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-23T15:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_635.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-23T20:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_606.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-23T20:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_636.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-23T21:30:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_656.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-24T14:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_607.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-24T15:00:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_657.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-24T15:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_637.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-24T20:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_608.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-24T20:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_638.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-24T21:30:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_658.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-25T14:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_609.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-25T15:00:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_659.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-25T15:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_639.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-25T20:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_610.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-25T20:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_640.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-25T21:30:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_660.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-26T14:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_611.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-26T15:00:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_661.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-26T15:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_641.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-26T20:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_612.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-26T20:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_642.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-26T21:30:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_662.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-27T14:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_613.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-27T15:00:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_663.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-27T15:30:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_643.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-27T18:30:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_664.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-27T19:00:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_644.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-27T20:30:00Z",
+  "plataforma": "perfil",
+  "tipo": "1 min, 4 perguntas",
+  "json": "data/lote_21a27/quiz_614.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-27T21:30:00Z",
+  "plataforma": "youtube",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_665.json",
+  "estado": "criado"
+ },
+ {
+  "quando_utc": "2026-12-27T22:00:00Z",
+  "plataforma": "pagina",
+  "tipo": "1 min, 6 perguntas",
+  "json": "data/lote_21a27/quiz_645.json",
   "estado": "criado"
  }
 ]

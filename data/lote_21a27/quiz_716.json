@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_716",
+ "tipo": "tematico",
+ "titulo": "Você acerta tudo?: Quiz de Língua e Palavras",
+ "tema": "Língua e Palavras",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as seis perguntas de <b>língua e palavras</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as seis perguntas de língua e palavras. Será que você consegue?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Qual é o plural de animal?",
+   "opcoes": [
+    "Animais",
+    "Animals",
+    "Animales"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o plural de animal? A, Animais. B, Animals. C, Animales.",
+   "pergunta_fala": "Qual é o plural de animal?"
+  },
+  {
+   "pergunta": "Qual palavra é um sinônimo de feliz?",
+   "opcoes": [
+    "Triste",
+    "Alegre",
+    "Zangado"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual palavra é um sinônimo de feliz? A, Triste. B, Alegre. C, Zangado.",
+   "pergunta_fala": "Qual palavra é um sinônimo de feliz?"
+  },
+  {
+   "pergunta": "Qual é o antônimo de grande?",
+   "opcoes": [
+    "Largo",
+    "Alto",
+    "Pequeno"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual é o antônimo de grande? A, Largo. B, Alto. C, Pequeno.",
+   "pergunta_fala": "Qual é o antônimo de grande?"
+  },
+  {
+   "pergunta": "Quantas letras tem o alfabeto atual da língua portuguesa?",
+   "opcoes": [
+    "Vinte e seis",
+    "Vinte e três",
+    "Trinta"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quantas letras tem o alfabeto atual da língua portuguesa? A, Vinte e seis. B, Vinte e três. C, Trinta.",
+   "pergunta_fala": "Quantas letras tem o alfabeto atual da língua portuguesa?"
+  },
+  {
+   "pergunta": "Qual é a classe de palavra de correr?",
+   "opcoes": [
+    "Substantivo",
+    "Verbo",
+    "Adjetivo"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a classe de palavra de correr? A, Substantivo. B, Verbo. C, Adjetivo.",
+   "pergunta_fala": "Qual é a classe de palavra de correr?"
+  },
+  {
+   "pergunta": "Qual palavra está certa?",
+   "opcoes": [
+    "Esceção",
+    "Eceção",
+    "Exceção"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual palavra está certa? A, Esceção. B, Eceção. C, Exceção.",
+   "pergunta_fala": "Qual palavra está certa?"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de língua e palavras: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Língua e Palavras",
+  "descricao": "Quiz de Língua e Palavras. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#línguaepalavras"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_716.png"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "video_id": "quiz_717",
+ "tipo": "verdadeiro-falso",
+ "titulo": "Aposto que você erra: Quiz de Natureza: Verdade ou Mentira",
+ "tema": "Natureza: Verdade ou Mentira",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de natureza: verdade ou mentira. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de natureza: verdade ou mentira. Prove que estou errado!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "afirmacao": "A água do mar é salgada porque recebe sais dos rios e rochas.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A água do mar é salgada porque recebe sais dos rios e rochas.",
+   "pergunta_fala": "Verdadeiro ou falso? A água do mar é salgada porque recebe sais dos rios e rochas.",
+   "explicacao": "Os sais se acumulam ao longo de milhões de anos.",
+   "imagem_prompt": "rolling ocean waves at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O maior animal da Terra é o elefante.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O maior animal da Terra é o elefante.",
+   "pergunta_fala": "Verdadeiro ou falso? O maior animal da Terra é o elefante.",
+   "explicacao": "É a baleia-azul.",
+   "imagem_prompt": "deep blue open water, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "As árvores produzem oxigênio.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? As árvores produzem oxigênio.",
+   "pergunta_fala": "Verdadeiro ou falso? As árvores produzem oxigênio.",
+   "explicacao": "Elas liberam oxigênio na fotossíntese.",
+   "imagem_prompt": "green forest canopy with sun rays, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Os rios sempre correm de sul para norte.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Os rios sempre correm de sul para norte.",
+   "pergunta_fala": "Verdadeiro ou falso? Os rios sempre correm de sul para norte.",
+   "explicacao": "Correm sempre de cima para baixo, em direção ao mar.",
+   "imagem_prompt": "a river winding through green hills, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Os cactos armazenam água no caule.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Os cactos armazenam água no caule.",
+   "pergunta_fala": "Verdadeiro ou falso? Os cactos armazenam água no caule.",
+   "explicacao": "É assim que sobrevivem em locais secos.",
+   "imagem_prompt": "desert plain with sparse plants, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O fogo é um tipo de planta.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O fogo é um tipo de planta.",
+   "pergunta_fala": "Verdadeiro ou falso? O fogo é um tipo de planta.",
+   "explicacao": "É uma reação química, a combustão.",
+   "imagem_prompt": "a campfire glowing at dusk, no people, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em natureza: verdade ou mentira.",
+ "conclusao_texto": "ESPECIALISTA EM NATUREZA: VERDADE OU MENTIRA",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Natureza: Verdade ou Mentira",
+  "descricao": "Quiz de Natureza: Verdade ou Mentira. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#naturezaverdadeoumentira"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_717.png"
+ }
+}

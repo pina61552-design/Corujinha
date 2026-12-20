@@ -1,0 +1,85 @@
+{
+ "video_id": "quiz_611",
+ "tipo": "verdadeiro-falso",
+ "titulo": "Você acerta tudo?: Quiz de Geografia: Verdade ou Mentira",
+ "tema": "Geografia: Verdade ou Mentira",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as quatro perguntas de <b>geografia: verdade ou mentira</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as quatro perguntas de geografia: verdade ou mentira. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a1a05",
+  "b": "#e0701a",
+  "c": "#2a1203",
+  "vidro": "rgba(255,170,90,.20)",
+  "sombra": "rgba(50,20,2,.6)"
+ },
+ "cor_tema": "#FACC15",
+ "conteudo": [
+  {
+   "afirmacao": "O Brasil é o maior país da América do Sul.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O Brasil é o maior país da América do Sul.",
+   "pergunta_fala": "Verdadeiro ou falso? O Brasil é o maior país da América do Sul.",
+   "explicacao": "Ocupa quase metade do continente.",
+   "imagem_prompt": "a map-like aerial view of green land and rivers, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O monte Everest fica na África.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O monte Everest fica na África.",
+   "pergunta_fala": "Verdadeiro ou falso? O monte Everest fica na África.",
+   "explicacao": "Fica na Ásia, na cordilheira do Himalaia.",
+   "imagem_prompt": "snowy mountain peak above the clouds, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O Sol nasce no leste.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O Sol nasce no leste.",
+   "pergunta_fala": "Verdadeiro ou falso? O Sol nasce no leste.",
+   "explicacao": "A Terra gira de oeste para leste.",
+   "imagem_prompt": "sunrise over a calm horizon, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "A Austrália fica no hemisfério norte.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A Austrália fica no hemisfério norte.",
+   "pergunta_fala": "Verdadeiro ou falso? A Austrália fica no hemisfério norte.",
+   "explicacao": "Fica no hemisfério sul.",
+   "imagem_prompt": "red desert coast meeting the ocean, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "2_elogio",
+ "conclusao_fala": "Quem chegou até aqui já merece o título de especialista em geografia: verdade ou mentira.",
+ "conclusao_texto": "ESPECIALISTA EM GEOGRAFIA: VERDADE OU MENTIRA",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Geografia: Verdade ou Mentira",
+  "descricao": "Quiz de Geografia: Verdade ou Mentira. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#geografiaverdadeoumentira"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_611.png"
+ }
+}

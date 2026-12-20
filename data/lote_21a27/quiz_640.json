@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_640",
+ "tipo": "tematico",
+ "titulo": "Será que erra?: Quiz de Mundo dos Insetos",
+ "tema": "Mundo dos Insetos",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>mundo dos insetos</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em mundo dos insetos. Vamos ver se você é mesmo?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Qual inseto produz mel?",
+   "opcoes": [
+    "Abelha",
+    "Vespa",
+    "Formiga"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual inseto produz mel? A, Abelha. B, Vespa. C, Formiga.",
+   "pergunta_fala": "Qual inseto produz mel?"
+  },
+  {
+   "pergunta": "Quantas patas tem um inseto?",
+   "opcoes": [
+    "Oito",
+    "Seis",
+    "Quatro"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantas patas tem um inseto? A, Oito. B, Seis. C, Quatro.",
+   "pergunta_fala": "Quantas patas tem um inseto?"
+  },
+  {
+   "pergunta": "Qual inseto se transforma em borboleta?",
+   "opcoes": [
+    "Aranha",
+    "Minhoca",
+    "Lagarta"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual inseto se transforma em borboleta? A, Aranha. B, Minhoca. C, Lagarta.",
+   "pergunta_fala": "Qual inseto se transforma em borboleta?"
+  },
+  {
+   "pergunta": "Qual inseto brilha no escuro?",
+   "opcoes": [
+    "Vaga-lume",
+    "Grilo",
+    "Besouro"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual inseto brilha no escuro? A, Vaga-lume. B, Grilo. C, Besouro.",
+   "pergunta_fala": "Qual inseto brilha no escuro?"
+  },
+  {
+   "pergunta": "Qual inseto vive em colônias com rainha e constrói formigueiros?",
+   "opcoes": [
+    "Mosca",
+    "Formiga",
+    "Barata"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual inseto vive em colônias com rainha e constrói formigueiros? A, Mosca. B, Formiga. C, Barata.",
+   "pergunta_fala": "Qual inseto vive em colônias com rainha e constrói formigueiros?"
+  },
+  {
+   "pergunta": "Qual inseto canta esfregando as asas?",
+   "opcoes": [
+    "Libélula",
+    "Joaninha",
+    "Grilo"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual inseto canta esfregando as asas? A, Libélula. B, Joaninha. C, Grilo.",
+   "pergunta_fala": "Qual inseto canta esfregando as asas?"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Até as corujas erram, só que elas fazem isso de noite.",
+ "conclusao_texto": "ATÉ AS CORUJAS ERRAM",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Mundo dos Insetos",
+  "descricao": "Quiz de Mundo dos Insetos. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#mundodosinsetos"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_640.png"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "video_id": "quiz_606",
+ "tipo": "verdadeiro-falso",
+ "titulo": "Você acerta tudo?: Quiz de Animais Curiosos",
+ "tema": "Animais Curiosos",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 1,
+ "gancho_texto": "Poucas pessoas acertam as quatro perguntas de <b>animais curiosos</b>. Será que você consegue?",
+ "gancho_fala": "Poucas pessoas acertam as quatro perguntas de animais curiosos. Será que você consegue?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "afirmacao": "A girafa tem o mesmo número de ossos no pescoço que o ser humano.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A girafa tem o mesmo número de ossos no pescoço que o ser humano.",
+   "pergunta_fala": "Verdadeiro ou falso? A girafa tem o mesmo número de ossos no pescoço que o ser humano.",
+   "explicacao": "Ambos têm sete vértebras no pescoço.",
+   "imagem_prompt": "tall savanna grass at sunset, no animals, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O polvo tem três corações.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O polvo tem três corações.",
+   "pergunta_fala": "Verdadeiro ou falso? O polvo tem três corações.",
+   "explicacao": "Dois bombeiam sangue às brânquias e um ao corpo.",
+   "imagem_prompt": "coral reef underwater scene, no animals, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O avestruz enterra a cabeça na areia quando tem medo.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O avestruz enterra a cabeça na areia quando tem medo.",
+   "pergunta_fala": "Verdadeiro ou falso? O avestruz enterra a cabeça na areia quando tem medo.",
+   "explicacao": "É um mito: ele deita a cabeça no chão.",
+   "imagem_prompt": "dry sandy plain under a bright sky, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "As formigas dormem oito horas por dia.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? As formigas dormem oito horas por dia.",
+   "pergunta_fala": "Verdadeiro ou falso? As formigas dormem oito horas por dia.",
+   "explicacao": "Elas fazem cochilos curtos ao longo do dia.",
+   "imagem_prompt": "forest floor with leaves and soft light, macro photograph, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Resumindo: hoje de animais curiosos você viu respostas que costumam surpreender.",
+ "conclusao_texto": "RESUMINDO",
+ "publicacao": {
+  "titulo_youtube": "Você acerta tudo?: Quiz de Animais Curiosos",
+  "descricao": "Quiz de Animais Curiosos. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#animaiscuriosos"
+  ]
+ },
+ "capa": {
+  "texto": "VOCÊ ACERTA TUDO?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_606.png"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "video_id": "quiz_712",
+ "tipo": "tematico",
+ "titulo": "Aposto que você erra: Quiz de Mitologia Grega",
+ "tema": "Mitologia Grega",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de mitologia grega. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de mitologia grega. Prove que estou errado!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#0a1a3a",
+  "b": "#2b6be2",
+  "c": "#06122a",
+  "vidro": "rgba(110,160,255,.20)",
+  "sombra": "rgba(5,15,50,.6)"
+ },
+ "cor_tema": "#A855F7",
+ "conteudo": [
+  {
+   "pergunta": "Quem era o deus grego dos mares?",
+   "opcoes": [
+    "Hades",
+    "Zeus",
+    "Poseidon"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Quem era o deus grego dos mares? A, Hades. B, Zeus. C, Poseidon.",
+   "pergunta_fala": "Quem era o deus grego dos mares?"
+  },
+  {
+   "pergunta": "Quem era o rei dos deuses gregos?",
+   "opcoes": [
+    "Zeus",
+    "Apolo",
+    "Ares"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Quem era o rei dos deuses gregos? A, Zeus. B, Apolo. C, Ares.",
+   "pergunta_fala": "Quem era o rei dos deuses gregos?"
+  },
+  {
+   "pergunta": "Qual herói matou a Medusa?",
+   "opcoes": [
+    "Hércules",
+    "Perseu",
+    "Teseu"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual herói matou a Medusa? A, Hércules. B, Perseu. C, Teseu.",
+   "pergunta_fala": "Qual herói matou a Medusa?"
+  },
+  {
+   "pergunta": "Qual deusa grega era da sabedoria?",
+   "opcoes": [
+    "Afrodite",
+    "Hera",
+    "Atena"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual deusa grega era da sabedoria? A, Afrodite. B, Hera. C, Atena.",
+   "pergunta_fala": "Qual deusa grega era da sabedoria?"
+  },
+  {
+   "pergunta": "Qual monstro tinha corpo de touro e cabeça de homem? Na verdade, cabeça de touro.",
+   "opcoes": [
+    "Minotauro",
+    "Centauro",
+    "Hidra"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual monstro tinha corpo de touro e cabeça de homem? Na verdade, cabeça de touro. A, Minotauro. B, Centauro. C, Hidra.",
+   "pergunta_fala": "Qual monstro tinha corpo de touro e cabeça de homem? Na verdade, cabeça de touro."
+  },
+  {
+   "pergunta": "Quem roubou o fogo dos deuses para os humanos?",
+   "opcoes": [
+    "Hermes",
+    "Prometeu",
+    "Dionísio"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quem roubou o fogo dos deuses para os humanos? A, Hermes. B, Prometeu. C, Dionísio.",
+   "pergunta_fala": "Quem roubou o fogo dos deuses para os humanos?"
+  }
+ ],
+ "final_tipo": "4_resumo",
+ "conclusao_fala": "Resumindo: hoje de mitologia grega você viu respostas que costumam surpreender.",
+ "conclusao_texto": "RESUMINDO",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Mitologia Grega",
+  "descricao": "Quiz de Mitologia Grega. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#mitologiagrega"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_712.png"
+ }
+}

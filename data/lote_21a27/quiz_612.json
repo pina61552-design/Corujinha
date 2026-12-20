@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_612",
+ "tipo": "tematico",
+ "titulo": "Aposto que você erra: Quiz de Futebol Mundial",
+ "tema": "Futebol Mundial",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de futebol mundial. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de futebol mundial. Prove que estou errado!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#062a14",
+  "b": "#1faa59",
+  "c": "#04200f",
+  "vidro": "rgba(90,230,150,.20)",
+  "sombra": "rgba(2,40,18,.6)"
+ },
+ "cor_tema": "#10B981",
+ "conteudo": [
+  {
+   "pergunta": "Qual país tem mais Copas do Mundo masculinas?",
+   "opcoes": [
+    "Brasil",
+    "Alemanha",
+    "Itália"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual país tem mais Copas do Mundo masculinas? A, Brasil. B, Alemanha. C, Itália.",
+   "pergunta_fala": "Qual país tem mais Copas do Mundo masculinas?"
+  },
+  {
+   "pergunta": "Quantos jogadores um time tem em campo?",
+   "opcoes": [
+    "Dez",
+    "Onze",
+    "Doze"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Quantos jogadores um time tem em campo? A, Dez. B, Onze. C, Doze.",
+   "pergunta_fala": "Quantos jogadores um time tem em campo?"
+  },
+  {
+   "pergunta": "Qual cor é o cartão de expulsão?",
+   "opcoes": [
+    "Amarelo",
+    "Azul",
+    "Vermelho"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual cor é o cartão de expulsão? A, Amarelo. B, Azul. C, Vermelho.",
+   "pergunta_fala": "Qual cor é o cartão de expulsão?"
+  },
+  {
+   "pergunta": "Qual país sediou a Copa de 2014?",
+   "opcoes": [
+    "Brasil",
+    "África do Sul",
+    "Rússia"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual país sediou a Copa de 2014? A, Brasil. B, África do Sul. C, Rússia.",
+   "pergunta_fala": "Qual país sediou a Copa de 2014?"
+  }
+ ],
+ "final_tipo": "3_desafio",
+ "conclusao_fala": "Amanhã tem outro desafio, e ele promete dar trabalho.",
+ "conclusao_texto": "AMANHÃ TEM MAIS",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Futebol Mundial",
+  "descricao": "Quiz de Futebol Mundial. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#futebolmundial"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_612.png"
+ }
+}

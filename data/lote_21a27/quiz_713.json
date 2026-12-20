@@ -1,0 +1,104 @@
+{
+ "video_id": "quiz_713",
+ "tipo": "verdadeiro-falso",
+ "titulo": "Sem pensar duas vezes: Quiz de História: Verdade ou Mentira",
+ "tema": "História: Verdade ou Mentira",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Será que você acerta a primeira pergunta de <b>história: verdade ou mentira</b> sem pensar duas vezes?",
+ "gancho_fala": "Será que você acerta a primeira pergunta de história: verdade ou mentira sem pensar duas vezes?",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "afirmacao": "O Brasil foi descoberto em 1500.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O Brasil foi descoberto em 1500.",
+   "pergunta_fala": "Verdadeiro ou falso? O Brasil foi descoberto em 1500.",
+   "explicacao": "Pedro Álvares Cabral chegou em abril de 1500.",
+   "imagem_prompt": "old wooden ship on the sea at sunrise, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "A Revolução Francesa começou em 1789.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A Revolução Francesa começou em 1789.",
+   "pergunta_fala": "Verdadeiro ou falso? A Revolução Francesa começou em 1789.",
+   "explicacao": "A Queda da Bastilha foi em quatorze de julho.",
+   "imagem_prompt": "old stone fortress under dramatic clouds, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Napoleão era muito baixinho.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Napoleão era muito baixinho.",
+   "pergunta_fala": "Verdadeiro ou falso? Napoleão era muito baixinho.",
+   "explicacao": "Ele tinha altura comum para a época.",
+   "imagem_prompt": "a stone palace courtyard at dawn, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "As pirâmides foram construídas por escravos.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? As pirâmides foram construídas por escravos.",
+   "pergunta_fala": "Verdadeiro ou falso? As pirâmides foram construídas por escravos.",
+   "explicacao": "Estudos apontam trabalhadores pagos e organizados.",
+   "imagem_prompt": "desert sand and ancient stone blocks, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "A Segunda Guerra terminou em 1945.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A Segunda Guerra terminou em 1945.",
+   "pergunta_fala": "Verdadeiro ou falso? A Segunda Guerra terminou em 1945.",
+   "explicacao": "Foi o ano da rendição da Alemanha e do Japão.",
+   "imagem_prompt": "an empty old city street at dawn, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "A Muralha da China foi feita em um único reinado.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A Muralha da China foi feita em um único reinado.",
+   "pergunta_fala": "Verdadeiro ou falso? A Muralha da China foi feita em um único reinado.",
+   "explicacao": "Foi construída e reforçada durante séculos.",
+   "imagem_prompt": "a long stone wall on green mountains, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "Será que você acertaria tudo sem pensar duas vezes?",
+ "conclusao_texto": "SERÁ QUE SIM?",
+ "publicacao": {
+  "titulo_youtube": "Sem pensar duas vezes: Quiz de História: Verdade ou Mentira",
+  "descricao": "Quiz de História: Verdade ou Mentira. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#históriaverdadeoumentira"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "SEM PENSAR DUAS VEZES",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_713.png"
+ }
+}

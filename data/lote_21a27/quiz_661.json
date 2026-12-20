@@ -1,0 +1,104 @@
+{
+ "video_id": "quiz_661",
+ "tipo": "verdadeiro-falso",
+ "titulo": "Cuidado com a 1ª: Quiz de Alimentos: Mitos e Verdades",
+ "tema": "Alimentos: Mitos e Verdades",
+ "modelo": 2,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 100,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 3,
+ "gancho_texto": "Cuidado com a primeira pergunta de <b>alimentos: mitos e verdades</b>. Ela engana até quem sabe muito!",
+ "gancho_fala": "Cuidado com a primeira pergunta de alimentos: mitos e verdades. Ela engana até quem sabe muito!",
+ "total_perguntas": 6,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "afirmacao": "Cenoura melhora muito a visão.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Cenoura melhora muito a visão.",
+   "pergunta_fala": "Verdadeiro ou falso? Cenoura melhora muito a visão.",
+   "explicacao": "Ajuda a manter a visão saudável, mas não a melhora.",
+   "imagem_prompt": "a wooden table with fresh vegetables, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Mel é mais calórico que o açúcar refinado.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Mel é mais calórico que o açúcar refinado.",
+   "pergunta_fala": "Verdadeiro ou falso? Mel é mais calórico que o açúcar refinado.",
+   "explicacao": "Têm calorias parecidas, só que o mel é mais denso.",
+   "imagem_prompt": "golden light on a wooden spoon, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "O tomate é botanicamente uma fruta.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? O tomate é botanicamente uma fruta.",
+   "pergunta_fala": "Verdadeiro ou falso? O tomate é botanicamente uma fruta.",
+   "explicacao": "Ele nasce da flor e guarda sementes.",
+   "imagem_prompt": "tomato plants in a sunny garden, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "A água do coco é rica em potássio.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? A água do coco é rica em potássio.",
+   "pergunta_fala": "Verdadeiro ou falso? A água do coco é rica em potássio.",
+   "explicacao": "É um bom repositor após o exercício.",
+   "imagem_prompt": "tropical beach with palm trees, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Chocolate amargo vem do cacau.",
+   "correta": "V",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Chocolate amargo vem do cacau.",
+   "pergunta_fala": "Verdadeiro ou falso? Chocolate amargo vem do cacau.",
+   "explicacao": "Quanto mais cacau, mais amargo.",
+   "imagem_prompt": "dark rustic table with cocoa beans, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "afirmacao": "Comer à noite faz sempre engordar.",
+   "correta": "F",
+   "tempo": 5,
+   "narracao": "Verdadeiro ou falso? Comer à noite faz sempre engordar.",
+   "pergunta_fala": "Verdadeiro ou falso? Comer à noite faz sempre engordar.",
+   "explicacao": "O que importa é o total de calorias do dia.",
+   "imagem_prompt": "a quiet night kitchen with warm light, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "fecho": "youtube",
+ "conclusao_texto": "Gostou? <b>Inscreva-se</b> no canal!",
+ "conclusao_fala": "Gostou do desafio? Inscreva-se no canal e ative o sininho!",
+ "publicacao": {
+  "titulo_youtube": "Cuidado com a 1ª: Quiz de Alimentos: Mitos e Verdades #Shorts",
+  "descricao": "Quiz de Alimentos: Mitos e Verdades. Será que você acerta tudo? Novo quiz todos os dias no canal Teste Seu Conhecimento.",
+  "hashtags": [
+   "#quiz",
+   "#shorts",
+   "#culturageral",
+   "#desafio"
+  ]
+ },
+ "duracao_livre": true,
+ "capa": {
+  "texto": "CUIDADO COM A 1ª",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_661.png"
+ }
+}

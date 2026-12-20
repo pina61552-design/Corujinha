@@ -1,0 +1,109 @@
+{
+ "video_id": "quiz_609",
+ "tipo": "niveis",
+ "titulo": "5 segundos. sem erros.: Quiz de Idade Média",
+ "tema": "Idade Média",
+ "modelo": 3,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "tensao",
+ "musica_db": -18,
+ "gancho": 4,
+ "gancho_texto": "Você tem só <b>5 segundos</b> por pergunta. Um erro e o desafio acaba!",
+ "gancho_fala": "Você tem só 5 segundos por pergunta. Um erro e o desafio acaba!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#032a3a",
+  "b": "#0f8a96",
+  "c": "#04303f",
+  "vidro": "rgba(40,200,210,.20)",
+  "sombra": "rgba(2,30,40,.6)"
+ },
+ "cor_tema": "#F97316",
+ "conteudo": [
+  {
+   "pergunta": "Como se chamava o homem armado a cavalo na Idade Média?",
+   "opcoes": [
+    "Cavaleiro",
+    "Gladiador",
+    "Samurai"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível um. Como se chamava o homem armado a cavalo na Idade Média? A, Cavaleiro. B, Gladiador. C, Samurai.",
+   "pergunta_fala": "Nível um. Como se chamava o homem armado a cavalo na Idade Média?",
+   "nivel": 1,
+   "nome_nivel": "Fácil",
+   "imagem_prompt": "a stone castle on a green hill under dramatic clouds, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual doença matou milhões na Europa no século catorze?",
+   "opcoes": [
+    "Varíola",
+    "Peste Negra",
+    "Febre amarela"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Nível dois. Qual doença matou milhões na Europa no século catorze? A, Varíola. B, Peste Negra. C, Febre amarela.",
+   "pergunta_fala": "Nível dois. Qual doença matou milhões na Europa no século catorze?",
+   "nivel": 2,
+   "nome_nivel": "Médio",
+   "imagem_prompt": "empty medieval cobblestone street in fog, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual foi a cidade tomada pelos otomanos em 1453?",
+   "opcoes": [
+    "Roma",
+    "Atenas",
+    "Constantinopla"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Nível três. Qual foi a cidade tomada pelos otomanos em 1453? A, Roma. B, Atenas. C, Constantinopla.",
+   "pergunta_fala": "Nível três. Qual foi a cidade tomada pelos otomanos em 1453?",
+   "nivel": 3,
+   "nome_nivel": "Difícil",
+   "imagem_prompt": "ancient city walls beside a calm sea at sunset, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Quem liderou os franceses contra os ingleses e foi queimada em 1431?",
+   "opcoes": [
+    "Joana d'Arc",
+    "Maria Antonieta",
+    "Catarina"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Nível quatro. Quem liderou os franceses contra os ingleses e foi queimada em 1431? A, Joana d'Arc. B, Maria Antonieta. C, Catarina.",
+   "pergunta_fala": "Nível quatro. Quem liderou os franceses contra os ingleses e foi queimada em 1431?",
+   "nivel": 4,
+   "nome_nivel": "Impossível",
+   "imagem_prompt": "a stone cathedral square at dawn, no people, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "7_piada",
+ "conclusao_fala": "Se errou alguma, fica tranquilo: o Corujinha não conta a ninguém.",
+ "conclusao_texto": "O CORUJINHA NÃO CONTA",
+ "publicacao": {
+  "titulo_youtube": "5 segundos. sem erros.: Quiz de Idade Média",
+  "descricao": "Quiz de Idade Média. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#idademédia"
+  ]
+ },
+ "capa": {
+  "texto": "5 SEGUNDOS. SEM ERROS.",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_609.png"
+ }
+}

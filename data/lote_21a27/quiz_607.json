@@ -1,0 +1,97 @@
+{
+ "video_id": "quiz_607",
+ "tipo": "tematico",
+ "titulo": "Aposto que você erra: Quiz de Ciência do Dia a Dia",
+ "tema": "Ciência do Dia a Dia",
+ "modelo": 4,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 2,
+ "gancho_texto": "Aposto que você erra <b>pelo menos uma</b> de ciência do dia a dia. Prove que estou errado!",
+ "gancho_fala": "Aposto que você erra pelo menos uma de ciência do dia a dia. Prove que estou errado!",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#3a0a14",
+  "b": "#d6284a",
+  "c": "#2a050c",
+  "vidro": "rgba(255,110,140,.20)",
+  "sombra": "rgba(50,5,15,.6)"
+ },
+ "cor_tema": "#EC4899",
+ "conteudo": [
+  {
+   "pergunta": "Por que o céu é azul durante o dia?",
+   "opcoes": [
+    "Reflexo do mar",
+    "Dispersão da luz",
+    "Poluição"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Por que o céu é azul durante o dia? A, Reflexo do mar. B, Dispersão da luz. C, Poluição.",
+   "pergunta_fala": "Por que o céu é azul durante o dia?"
+  },
+  {
+   "pergunta": "Qual gás as plantas absorvem para fazer fotossíntese?",
+   "opcoes": [
+    "Oxigênio",
+    "Nitrogênio",
+    "Gás carbônico"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual gás as plantas absorvem para fazer fotossíntese? A, Oxigênio. B, Nitrogênio. C, Gás carbônico.",
+   "pergunta_fala": "Qual gás as plantas absorvem para fazer fotossíntese?"
+  },
+  {
+   "pergunta": "Qual é o estado da água em forma de gelo?",
+   "opcoes": [
+    "Sólido",
+    "Líquido",
+    "Gasoso"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual é o estado da água em forma de gelo? A, Sólido. B, Líquido. C, Gasoso.",
+   "pergunta_fala": "Qual é o estado da água em forma de gelo?"
+  },
+  {
+   "pergunta": "Qual força nos mantém no chão?",
+   "opcoes": [
+    "Magnetismo",
+    "Gravidade",
+    "Atrito"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual força nos mantém no chão? A, Magnetismo. B, Gravidade. C, Atrito.",
+   "pergunta_fala": "Qual força nos mantém no chão?"
+  }
+ ],
+ "final_tipo": "5_reflexao",
+ "conclusao_fala": "Será que você acertaria tudo sem pensar duas vezes?",
+ "conclusao_texto": "SERÁ QUE SIM?",
+ "publicacao": {
+  "titulo_youtube": "Aposto que você erra: Quiz de Ciência do Dia a Dia",
+  "descricao": "Quiz de Ciência do Dia a Dia. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#ciênciadodiaadia"
+  ]
+ },
+ "capa": {
+  "texto": "APOSTO QUE VOCÊ ERRA",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_607.png"
+ }
+}

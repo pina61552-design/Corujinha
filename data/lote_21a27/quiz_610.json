@@ -1,0 +1,101 @@
+{
+ "video_id": "quiz_610",
+ "tipo": "multipla",
+ "titulo": "Será que erra?: Quiz de Plantas e Árvores",
+ "tema": "Plantas e Árvores",
+ "modelo": 1,
+ "formato": [
+  "9:16"
+ ],
+ "categoria": "short",
+ "duracao_alvo_s": 60,
+ "lingua": "pt-AO",
+ "lingua_ecra": "pt-BR",
+ "voz": "Edge pt-BR-AntonioNeural",
+ "musica": "curiosidade-leve",
+ "musica_db": -18,
+ "gancho": 5,
+ "gancho_texto": "Todo mundo se acha bom em <b>plantas e árvores</b>. Vamos ver se você é mesmo?",
+ "gancho_fala": "Todo mundo se acha bom em plantas e árvores. Vamos ver se você é mesmo?",
+ "total_perguntas": 4,
+ "paleta": {
+  "a": "#2a0a3a",
+  "b": "#8a2be2",
+  "c": "#1d0630",
+  "vidro": "rgba(190,120,255,.20)",
+  "sombra": "rgba(30,5,50,.6)"
+ },
+ "cor_tema": "#22D3EE",
+ "conteudo": [
+  {
+   "pergunta": "Qual é a árvore símbolo do Brasil?",
+   "opcoes": [
+    "Ipê",
+    "Pau-brasil",
+    "Jacarandá"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a árvore símbolo do Brasil? A, Ipê. B, Pau-brasil. C, Jacarandá.",
+   "pergunta_fala": "Qual é a árvore símbolo do Brasil?",
+   "imagem_prompt": "green tropical forest canopy with sunlight, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual parte da planta absorve a água do solo?",
+   "opcoes": [
+    "Folha",
+    "Flor",
+    "Raiz"
+   ],
+   "correta": "C",
+   "tempo": 5,
+   "narracao": "Qual parte da planta absorve a água do solo? A, Folha. B, Flor. C, Raiz.",
+   "pergunta_fala": "Qual parte da planta absorve a água do solo?",
+   "imagem_prompt": "soil and small roots in the earth, macro photograph, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual planta é a base do chocolate?",
+   "opcoes": [
+    "Cacau",
+    "Café",
+    "Baunilha"
+   ],
+   "correta": "A",
+   "tempo": 5,
+   "narracao": "Qual planta é a base do chocolate? A, Cacau. B, Café. C, Baunilha.",
+   "pergunta_fala": "Qual planta é a base do chocolate?",
+   "imagem_prompt": "tropical plantation with large green leaves, realistic photograph, high detail, no text, no letters, no logos"
+  },
+  {
+   "pergunta": "Qual é a maior flor do mundo?",
+   "opcoes": [
+    "Girassol",
+    "Rafflésia",
+    "Lótus"
+   ],
+   "correta": "B",
+   "tempo": 5,
+   "narracao": "Qual é a maior flor do mundo? A, Girassol. B, Rafflésia. C, Lótus.",
+   "pergunta_fala": "Qual é a maior flor do mundo?",
+   "imagem_prompt": "dense rainforest floor with soft light, realistic photograph, high detail, no text, no letters, no logos"
+  }
+ ],
+ "final_tipo": "1_curiosidade",
+ "conclusao_fala": "Uma última curiosidade de plantas e árvores: sempre tem algo novo para descobrir.",
+ "conclusao_texto": "SEMPRE HÁ MAIS PARA DESCOBRIR",
+ "publicacao": {
+  "titulo_youtube": "Será que erra?: Quiz de Plantas e Árvores",
+  "descricao": "Quiz de Plantas e Árvores. Será que você acerta tudo?",
+  "hashtags": [
+   "#quiz",
+   "#culturageral",
+   "#desafio",
+   "#plantaseárvores"
+  ]
+ },
+ "capa": {
+  "texto": "SERÁ QUE ERRA?",
+  "cor": "#facc15",
+  "imagem": "assets/capas/quiz_610.png"
+ }
+}
