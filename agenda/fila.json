@@ -2620,7 +2620,8 @@
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_635.json",
   "destinos": "facebook_pagina",
-  "plataforma": "pagina"
+  "plataforma": "pagina",
+  "feito": "2026-12-23T20:52:24.988474+00:00"
  },
  {
   "quando_utc": "2026-12-23T18:00:00Z",
@@ -2636,7 +2637,8 @@
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_636.json",
   "destinos": "facebook_pagina",
-  "plataforma": "pagina"
+  "plataforma": "pagina",
+  "feito": "2026-12-23T20:52:24.988474+00:00"
  },
  {
   "quando_utc": "2026-12-23T21:30:00Z",
