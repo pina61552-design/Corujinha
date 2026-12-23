@@ -2611,7 +2611,9 @@
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_655.json",
   "destinos": "youtube",
-  "plataforma": "youtube"
+  "plataforma": "youtube",
+  "feito": "2026-12-23T06:55:00+00:00",
+  "nota": "tratado fora do Zapier (limite de tarefas)"
  },
  {
   "quando_utc": "2026-12-23T15:30:00Z",
@@ -2625,7 +2627,9 @@
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_673.json",
   "destinos": "youtube",
-  "plataforma": "youtube"
+  "plataforma": "youtube",
+  "feito": "2026-12-23T06:55:00+00:00",
+  "nota": "tratado fora do Zapier (limite de tarefas)"
  },
  {
   "quando_utc": "2026-12-23T20:30:00Z",
@@ -2639,7 +2643,9 @@
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_656.json",
   "destinos": "youtube",
-  "plataforma": "youtube"
+  "plataforma": "youtube",
+  "feito": "2026-12-23T06:55:00+00:00",
+  "nota": "tratado fora do Zapier (limite de tarefas)"
  },
  {
   "quando_utc": "2026-12-23T22:30:00Z",
