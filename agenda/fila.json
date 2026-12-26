@@ -2782,21 +2782,24 @@
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_642.json",
   "destinos": "facebook_pagina",
-  "plataforma": "pagina"
+  "plataforma": "pagina",
+  "feito": "2026-12-26T22:41:22.114323+00:00"
  },
  {
   "quando_utc": "2026-12-26T21:30:00Z",
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_662.json",
   "destinos": "youtube",
-  "plataforma": "youtube"
+  "plataforma": "youtube",
+  "feito": "2026-12-26T22:41:22.114323+00:00"
  },
  {
   "quando_utc": "2026-12-26T22:30:00Z",
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_686.json",
   "destinos": "facebook_pagina",
-  "plataforma": "pagina"
+  "plataforma": "pagina",
+  "feito": "2026-12-26T22:41:22.114323+00:00"
  },
  {
   "quando_utc": "2026-12-27T15:00:00Z",
