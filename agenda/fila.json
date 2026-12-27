@@ -2806,14 +2806,16 @@
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_663.json",
   "destinos": "youtube",
-  "plataforma": "youtube"
+  "plataforma": "youtube",
+  "feito": "2026-12-27T16:28:22.099730+00:00"
  },
  {
   "quando_utc": "2026-12-27T15:30:00Z",
   "acao": "publicar",
   "json": "data/lote_21a27/quiz_643.json",
   "destinos": "facebook_pagina",
-  "plataforma": "pagina"
+  "plataforma": "pagina",
+  "feito": "2026-12-27T16:28:22.099730+00:00"
  },
  {
   "quando_utc": "2026-12-27T18:30:00Z",
